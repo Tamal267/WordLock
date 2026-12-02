@@ -57,7 +57,6 @@ import androidx.compose.ui.text.SpanStyle
 import androidx.compose.ui.text.buildAnnotatedString
 import androidx.compose.ui.text.font.FontStyle
 import androidx.compose.ui.text.font.FontWeight
-import androidx.compose.ui.text.style.TextDecoration
 import androidx.compose.ui.text.withStyle
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
@@ -220,8 +219,9 @@ private fun highlightBlank(s: String): AnnotatedString = buildAnnotatedString {
     var last = 0
     for (m in blankRegex.findAll(s)) {
         append(s.substring(last, m.range.first))
-        withStyle(SpanStyle(color = Palette.Cyan, fontWeight = FontWeight.Bold, textDecoration = TextDecoration.Underline)) {
-            append("    ")
+        // Visible underscores: underlining blank spaces would draw nothing on Android.
+        withStyle(SpanStyle(color = Palette.Cyan, fontWeight = FontWeight.Bold)) {
+            append("_____")
         }
         last = m.range.last + 1
     }
