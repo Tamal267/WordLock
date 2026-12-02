@@ -1,24 +1,77 @@
 # WordLock
 
-Kotlin + Jetpack Compose app. Opening Facebook first shows a vocabulary MCQ; answer it (with an explanation) and continue.
+**One word before every scroll.** WordLock shows a short vocabulary question before the apps you choose
+(Facebook by default). Answer it, read the explanation, and carry on. Active recall beats re-reading notes.
 
-## Build / install
-```
-export JAVA_HOME=~/development/jdk17 ANDROID_HOME=~/development/android-sdk
+Native Android app: Kotlin + Jetpack Compose. Tested on Android 14.
+
+<p align="center">
+  <img src="docs/screenshots/quiz.png" width="23%" alt="Question" />
+  <img src="docs/screenshots/correct.png" width="23%" alt="Correct answer with explanation" />
+  <img src="docs/screenshots/wrong.png" width="23%" alt="Wrong answer with analysis" />
+  <img src="docs/screenshots/setup.png" width="23%" alt="Guided setup" />
+</p>
+
+## Features
+
+- **500 vetted MCQs** built from a personal word list: meaning, fill in the blank, synonym, antonym, context.
+  Each has one correct answer, three plausible distractors, a Bangla meaning, an example sentence, and a reason
+  every wrong option is wrong.
+- **Lock any app.** Pick the apps from a searchable list. An accessibility service detects when one opens
+  and puts the quiz on top. It only listens for window changes and never reads screen content.
+- **Spaced repetition** (Leitner boxes): words you miss come back sooner, words you know come back later.
+- **Animated, polished UI**: staggered cards, shake and pop feedback, confetti, haptics, animated background.
+- **Guided setup** that detects each permission automatically and returns you to the app when done.
+- **Configurable**: questions per unlock (1-5) and how long an app stays unlocked (always, 1, 5, 15, 30 min).
+- **Light**: ~1 MB release APK (R8 + resource shrinking), no network needed.
+
+## Install
+
+Download `WordLock-x.y.z.apk` from the [Releases](../../releases) page, open it, and allow installs from your
+browser or file manager. Then follow the in-app setup (two steps: "display over other apps" and the
+accessibility service).
+
+> Android 13+ may show a "Restricted setting" message for apps installed outside the Play Store. The setup screen
+> explains how to allow it (App info, then the three-dot menu, then "Allow restricted settings").
+
+The release APK is signed with a debug key, so it is for sideloading only.
+
+## Build
+
+Requires JDK 17 and the Android SDK (platform 35).
+
+```bash
 ./gradlew assembleRelease
 adb install -r app/build/outputs/apk/release/app-release.apk
 ```
-Phone: enable Developer options -> USB debugging, or copy the APK over and open it.
 
-## Layout
-- `domain/` models, Leitner scheduler, repository **interfaces** (UI depends only on these)
-- `data/` asset + file implementations, `QuestionRemoteSource` (HTTP), settings
-- `lock/` accessibility service (detects Facebook), `LockActivity` (the quiz overlay)
-- `ui/` theme, quiz screen + components, home screen
-- `data/mcq_part_*.json` -> `scripts/merge_mcq.py` -> `app/src/main/assets/questions.json`
+Signing uses `~/.android/debug.keystore`; create it with `keytool` if you don't have one.
+
+## Project layout
+
+```
+app/src/main/java/app/wordlock/
+  domain/   models, Leitner scheduler, repository interfaces (the UI depends only on these)
+  data/     asset + file implementations, HTTP question source, settings
+  lock/     accessibility service, LockActivity (the quiz overlay), permissions
+  ui/       theme, quiz screen + components, home, setup, app picker
+data/       the source word list and the generated MCQ parts
+scripts/    merge_mcq.py validates and merges the MCQ parts into app/src/main/assets/questions.json
+```
 
 ## Connecting a server
-Set `API_BASE_URL` in `app/build.gradle.kts`. The server returns, for `GET {base}/questions?since={version}`:
-`{"version": 2, "questions": [ ...same Question objects as assets/questions.json... ]}`.
-Questions merge by `id`; the higher `version` wins. Call `QuestionRepository.sync()` (e.g. from `AppContainer.warmUp`).
-To sync progress too, add a second implementation of `ProgressRepository` - nothing in the UI changes.
+
+The app is structured so a backend is a drop-in change. Set `API_BASE_URL` in `app/build.gradle.kts`; the server
+returns, for `GET {base}/questions?since={version}`:
+
+```json
+{ "version": 2, "questions": [ { "id": "q001", "word": "...", "options": ["..."], "answerIndex": 0, "version": 2 } ] }
+```
+
+Questions merge by `id` and the higher `version` wins. Call `QuestionRepository.sync()` to pull updates. To sync
+progress too, add another `ProgressRepository` implementation; no UI code changes.
+
+## Privacy
+
+No analytics, no ads. Progress is stored locally on the device. The accessibility service reads only the
+package name of the window that came to the front.
