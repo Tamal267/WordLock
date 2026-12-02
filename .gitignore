@@ -1,0 +1,15 @@
+# Build / IDE
+build/
+.gradle/
+.kotlin/
+.idea/
+*.iml
+local.properties
+captures/
+
+# Temp slices used only to generate the MCQs
+data/vocab_slice_*.txt
+
+# Never commit signing material
+*.jks
+*.keystore

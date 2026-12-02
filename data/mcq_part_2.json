@@ -1,0 +1,3028 @@
+[
+ {
+  "id": "p2_001",
+  "word": "dissent",
+  "type": "meaning",
+  "difficulty": 2,
+  "question": "Which word means disagreement with an official decision or the majority view?",
+  "options": [
+   "consensus",
+   "dissent",
+   "compliance",
+   "allegiance"
+  ],
+  "answerIndex": 1,
+  "explanation": {
+   "meaning_bn": "ভিন্নমত, মতবিরোধ",
+   "example": "Dissent within the party grew after the leader's controversial speech.",
+   "why_correct": "Dissent is open disagreement with a prevailing opinion or policy.",
+   "why_wrong": [
+    "\"consensus\" means general agreement, the opposite.",
+    "\"compliance\" means obeying a rule or request.",
+    "\"allegiance\" means loyalty to a leader or cause."
+   ]
+  }
+ },
+ {
+  "id": "p2_002",
+  "word": "controversial",
+  "type": "fill_blank",
+  "difficulty": 1,
+  "question": "The minister's ____ remarks about school fees sparked a heated national debate.",
+  "options": [
+   "tentative",
+   "controversial",
+   "mundane",
+   "gracious"
+  ],
+  "answerIndex": 1,
+  "explanation": {
+   "meaning_bn": "বিতর্কিত",
+   "example": "The film was controversial because of its political message.",
+   "why_correct": "Controversial describes something that causes strong public disagreement.",
+   "why_wrong": [
+    "\"tentative\" means uncertain or hesitant, not debate-provoking.",
+    "\"mundane\" means ordinary and dull.",
+    "\"gracious\" means polite and kind."
+   ]
+  }
+ },
+ {
+  "id": "p2_003",
+  "word": "perceive",
+  "type": "synonym",
+  "difficulty": 2,
+  "question": "Choose the word closest in meaning to 'perceive'.",
+  "options": [
+   "discern",
+   "deflect",
+   "deride",
+   "decline"
+  ],
+  "answerIndex": 0,
+  "explanation": {
+   "meaning_bn": "বোঝা, উপলব্ধি করা",
+   "example": "Most users perceive the new design as easier to navigate.",
+   "why_correct": "To perceive is to become aware of or understand something, like to discern.",
+   "why_wrong": [
+    "\"deflect\" means to turn aside.",
+    "\"deride\" means to mock.",
+    "\"decline\" means to refuse or decrease."
+   ]
+  }
+ },
+ {
+  "id": "p2_004",
+  "word": "grievance",
+  "type": "fill_blank",
+  "difficulty": 2,
+  "question": "Workers filed a formal ____ against the company over unpaid overtime.",
+  "options": [
+   "compliment",
+   "privilege",
+   "grievance",
+   "ceremony"
+  ],
+  "answerIndex": 2,
+  "explanation": {
+   "meaning_bn": "অভিযোগ, ক্ষোভ",
+   "example": "She raised her grievance with the manager during the meeting.",
+   "why_correct": "A grievance is a formal complaint about unfair treatment.",
+   "why_wrong": [
+    "\"compliment\" is praise, not a complaint.",
+    "\"privilege\" is a special advantage.",
+    "\"ceremony\" is a formal event."
+   ]
+  }
+ },
+ {
+  "id": "p2_005",
+  "word": "abduction",
+  "type": "meaning",
+  "difficulty": 2,
+  "question": "The unlawful taking away of a person by force or deception is called ____.",
+  "options": [
+   "extradition",
+   "abduction",
+   "deportation",
+   "incarceration"
+  ],
+  "answerIndex": 1,
+  "explanation": {
+   "meaning_bn": "অপহরণ",
+   "example": "The abduction of the child led to a nationwide search.",
+   "why_correct": "Abduction means carrying someone away illegally by force or trickery.",
+   "why_wrong": [
+    "\"extradition\" is handing a suspect to another country's authorities.",
+    "\"deportation\" is expelling a foreigner from a country.",
+    "\"incarceration\" is imprisonment."
+   ]
+  }
+ },
+ {
+  "id": "p2_006",
+  "word": "credible",
+  "type": "fill_blank",
+  "difficulty": 2,
+  "question": "Police said the tip was ____ enough to justify a full investigation.",
+  "options": [
+   "obscure",
+   "hasty",
+   "rampant",
+   "credible"
+  ],
+  "answerIndex": 3,
+  "explanation": {
+   "meaning_bn": "বিশ্বাসযোগ্য",
+   "example": "There is no credible evidence that the product is harmful.",
+   "why_correct": "Credible means believable and worthy of trust.",
+   "why_wrong": [
+    "\"obscure\" means unclear or little known.",
+    "\"hasty\" means done too quickly.",
+    "\"rampant\" means spreading unchecked."
+   ]
+  }
+ },
+ {
+  "id": "p2_007",
+  "word": "indigenous",
+  "type": "fill_blank",
+  "difficulty": 2,
+  "question": "The museum displays traditional crafts made by ____ communities of the hill region.",
+  "options": [
+   "indigenous",
+   "obsolete",
+   "destitute",
+   "furious"
+  ],
+  "answerIndex": 0,
+  "explanation": {
+   "meaning_bn": "দেশীয়, আদিবাসী",
+   "example": "Indigenous plants usually need less water than imported ones.",
+   "why_correct": "Indigenous means originating in or native to a particular place.",
+   "why_wrong": [
+    "\"obsolete\" means out of date.",
+    "\"destitute\" means extremely poor.",
+    "\"furious\" means very angry."
+   ]
+  }
+ },
+ {
+  "id": "p2_008",
+  "word": "hypocrisy",
+  "type": "meaning",
+  "difficulty": 2,
+  "question": "Which word describes claiming moral standards that you do not follow yourself?",
+  "options": [
+   "hypocrisy",
+   "sincerity",
+   "remorse",
+   "wrath"
+  ],
+  "answerIndex": 0,
+  "explanation": {
+   "meaning_bn": "ভণ্ডামি",
+   "example": "His hypocrisy was obvious when he broke the rules he had written.",
+   "why_correct": "Hypocrisy is pretending to have virtues or beliefs one does not actually practise.",
+   "why_wrong": [
+    "\"sincerity\" means honest and genuine feeling, the opposite.",
+    "\"remorse\" means deep regret.",
+    "\"wrath\" means extreme anger."
+   ]
+  }
+ },
+ {
+  "id": "p2_009",
+  "word": "implore",
+  "type": "synonym",
+  "difficulty": 2,
+  "question": "Choose the word closest in meaning to 'implore'.",
+  "options": [
+   "instruct",
+   "plead with",
+   "mock",
+   "ignore"
+  ],
+  "answerIndex": 1,
+  "explanation": {
+   "meaning_bn": "কাতরভাবে অনুরোধ করা",
+   "example": "She implored the guard to let her see her son.",
+   "why_correct": "To implore is to beg someone earnestly, which is to plead with them.",
+   "why_wrong": [
+    "\"instruct\" means to give orders or teach.",
+    "\"mock\" means to make fun of.",
+    "\"ignore\" means to pay no attention to."
+   ]
+  },
+  "note": "Learner note 'request' is too weak; implore means to beg earnestly."
+ },
+ {
+  "id": "p2_010",
+  "word": "defeat",
+  "type": "fill_blank",
+  "difficulty": 1,
+  "question": "After a narrow ____ in the final, the team promised to train even harder.",
+  "options": [
+   "tenure",
+   "dissent",
+   "defeat",
+   "bail"
+  ],
+  "answerIndex": 2,
+  "explanation": {
+   "meaning_bn": "পরাজয়",
+   "example": "The champion suffered a surprising defeat in the first round.",
+   "why_correct": "Defeat is the act of losing a contest or battle.",
+   "why_wrong": [
+    "\"tenure\" means the period of holding a post.",
+    "\"dissent\" means disagreement.",
+    "\"bail\" is money paid for release before trial."
+   ]
+  }
+ },
+ {
+  "id": "p2_011",
+  "word": "uphold",
+  "type": "fill_blank",
+  "difficulty": 2,
+  "question": "The Supreme Court voted to ____ the lower court's ruling.",
+  "options": [
+   "uphold",
+   "debunk",
+   "pamper",
+   "flee"
+  ],
+  "answerIndex": 0,
+  "explanation": {
+   "meaning_bn": "সমর্থন করা, বহাল রাখা",
+   "example": "Judges must uphold the law without fear or favour.",
+   "why_correct": "To uphold a ruling is to confirm and support it.",
+   "why_wrong": [
+    "\"debunk\" means to expose as false.",
+    "\"pamper\" means to treat with excessive indulgence.",
+    "\"flee\" means to run away."
+   ]
+  }
+ },
+ {
+  "id": "p2_012",
+  "word": "interrogation",
+  "type": "meaning",
+  "difficulty": 2,
+  "question": "The prolonged and intense questioning of a suspect by police is known as ____.",
+  "options": [
+   "interrogation",
+   "scrutiny",
+   "appraisal",
+   "dictum"
+  ],
+  "answerIndex": 0,
+  "explanation": {
+   "meaning_bn": "জিজ্ঞাসাবাদ",
+   "example": "The suspect was held for hours of interrogation.",
+   "why_correct": "Interrogation is formal, intensive questioning, usually of a suspect.",
+   "why_wrong": [
+    "\"scrutiny\" is careful examination, not questioning of a person.",
+    "\"appraisal\" is an assessment of value or quality.",
+    "\"dictum\" is an authoritative statement."
+   ]
+  }
+ },
+ {
+  "id": "p2_013",
+  "word": "rigid",
+  "type": "antonym",
+  "difficulty": 2,
+  "question": "Choose the word most nearly opposite in meaning to 'rigid'.",
+  "options": [
+   "stern",
+   "strict",
+   "unyielding",
+   "flexible"
+  ],
+  "answerIndex": 3,
+  "explanation": {
+   "meaning_bn": "অনমনীয়, কঠোর",
+   "example": "The rigid schedule left no room for changes.",
+   "why_correct": "Rigid means stiff or inflexible, so its opposite is flexible.",
+   "why_wrong": [
+    "\"stern\" means strict.",
+    "\"strict\" means demanding and inflexible.",
+    "\"unyielding\" means refusing to bend."
+   ]
+  }
+ },
+ {
+  "id": "p2_014",
+  "word": "furnace",
+  "type": "meaning",
+  "difficulty": 1,
+  "question": "Which word means an enclosed structure in which fuel is burned to produce intense heat?",
+  "options": [
+   "courtyard",
+   "cellar",
+   "pavilion",
+   "furnace"
+  ],
+  "answerIndex": 3,
+  "explanation": {
+   "meaning_bn": "অগ্নিকুণ্ড, চুল্লি",
+   "example": "The steel plant's furnace runs day and night.",
+   "why_correct": "A furnace is a closed chamber where fuel is burned for heat.",
+   "why_wrong": [
+    "\"courtyard\" is an open space surrounded by walls.",
+    "\"cellar\" is an underground storage room.",
+    "\"pavilion\" is a decorative building or tent."
+   ]
+  }
+ },
+ {
+  "id": "p2_015",
+  "word": "turmoil",
+  "type": "fill_blank",
+  "difficulty": 2,
+  "question": "The country fell into political ____ after the sudden resignation.",
+  "options": [
+   "tenure",
+   "remorse",
+   "turmoil",
+   "cue"
+  ],
+  "answerIndex": 2,
+  "explanation": {
+   "meaning_bn": "অশান্তি, বিশৃঙ্খলা",
+   "example": "Markets were in turmoil after the surprise announcement.",
+   "why_correct": "Turmoil means a state of great disorder and confusion.",
+   "why_wrong": [
+    "\"tenure\" is a period in office.",
+    "\"remorse\" is guilt over a wrong.",
+    "\"cue\" is a signal to act."
+   ]
+  }
+ },
+ {
+  "id": "p2_016",
+  "word": "furious",
+  "type": "synonym",
+  "difficulty": 1,
+  "question": "Choose the word closest in meaning to 'furious'.",
+  "options": [
+   "livid",
+   "gloomy",
+   "puzzled",
+   "weary"
+  ],
+  "answerIndex": 0,
+  "explanation": {
+   "meaning_bn": "অগ্নিশর্মা, ক্রুদ্ধ",
+   "example": "The customer was furious about the cancelled flight.",
+   "why_correct": "Furious means extremely angry, as livid does.",
+   "why_wrong": [
+    "\"gloomy\" means sad and dark in mood.",
+    "\"puzzled\" means confused.",
+    "\"weary\" means tired."
+   ]
+  }
+ },
+ {
+  "id": "p2_017",
+  "word": "invade",
+  "type": "meaning",
+  "difficulty": 1,
+  "question": "Which word means to enter a country with armed forces in order to take control?",
+  "options": [
+   "compensate",
+   "invade",
+   "disseminate",
+   "implore"
+  ],
+  "answerIndex": 1,
+  "explanation": {
+   "meaning_bn": "আক্রমণ করা",
+   "example": "The army planned to invade at dawn.",
+   "why_correct": "To invade is to enter a country with armed forces to take control.",
+   "why_wrong": [
+    "\"compensate\" means to pay for a loss.",
+    "\"disseminate\" means to spread information.",
+    "\"implore\" means to beg."
+   ]
+  }
+ },
+ {
+  "id": "p2_018",
+  "word": "flee",
+  "type": "meaning",
+  "difficulty": 1,
+  "question": "Which word means to run away from a place of danger?",
+  "options": [
+   "boast",
+   "brew",
+   "flee",
+   "splash"
+  ],
+  "answerIndex": 2,
+  "explanation": {
+   "meaning_bn": "পালানো",
+   "example": "Many families fled the village before the cyclone struck.",
+   "why_correct": "To flee is to run away from danger.",
+   "why_wrong": [
+    "\"boast\" means to brag.",
+    "\"brew\" means to prepare a drink or develop a threat.",
+    "\"splash\" means to scatter liquid noisily."
+   ]
+  }
+ },
+ {
+  "id": "p2_019",
+  "word": "amputation",
+  "type": "meaning",
+  "difficulty": 2,
+  "question": "The surgical removal of a limb such as an arm or leg is called ____.",
+  "options": [
+   "amputation",
+   "transplant",
+   "vaccination",
+   "dissection"
+  ],
+  "answerIndex": 0,
+  "explanation": {
+   "meaning_bn": "অঙ্গচ্ছেদ",
+   "example": "The accident led to the amputation of his left foot.",
+   "why_correct": "Amputation is the cutting off of a limb, usually by surgery.",
+   "why_wrong": [
+    "\"transplant\" is moving an organ into another body.",
+    "\"vaccination\" is giving a vaccine.",
+    "\"dissection\" is cutting a body apart to study it."
+   ]
+  }
+ },
+ {
+  "id": "p2_020",
+  "word": "escalate",
+  "type": "meaning",
+  "difficulty": 2,
+  "question": "Which word means to increase rapidly in intensity or seriousness?",
+  "options": [
+   "compensate",
+   "uphold",
+   "implore",
+   "escalate"
+  ],
+  "answerIndex": 3,
+  "explanation": {
+   "meaning_bn": "দ্রুত বৃদ্ধি পাওয়া",
+   "example": "Small arguments can escalate into serious fights.",
+   "why_correct": "To escalate is to increase rapidly in intensity or seriousness.",
+   "why_wrong": [
+    "\"compensate\" means to make up for a loss.",
+    "\"uphold\" means to support.",
+    "\"implore\" means to beg."
+   ]
+  }
+ },
+ {
+  "id": "p2_021",
+  "word": "refuse",
+  "type": "synonym",
+  "difficulty": 1,
+  "question": "Choose the word closest in meaning to the verb 'refuse'.",
+  "options": [
+   "accept",
+   "decline",
+   "delay",
+   "examine"
+  ],
+  "answerIndex": 1,
+  "explanation": {
+   "meaning_bn": "অস্বীকার করা, প্রত্যাখ্যান করা",
+   "example": "He refused the offer of a lift.",
+   "why_correct": "To refuse is to say no to something, as in decline.",
+   "why_wrong": [
+    "\"accept\" means to agree to take.",
+    "\"delay\" means to postpone.",
+    "\"examine\" means to inspect."
+   ]
+  }
+ },
+ {
+  "id": "p2_022",
+  "word": "exacerbate",
+  "type": "meaning",
+  "difficulty": 3,
+  "question": "Which word means to make a problem or bad situation worse?",
+  "options": [
+   "alleviate",
+   "perceive",
+   "exacerbate",
+   "uphold"
+  ],
+  "answerIndex": 2,
+  "explanation": {
+   "meaning_bn": "আরও খারাপ করা, তীব্র করা",
+   "example": "Fatty food can exacerbate heart problems.",
+   "why_correct": "Exacerbate means to make something already bad even worse.",
+   "why_wrong": [
+    "\"alleviate\" means to make a problem less severe.",
+    "\"perceive\" means to notice.",
+    "\"uphold\" means to support."
+   ]
+  },
+  "note": "Learner note 'enhance, increase' is misleading; exacerbate applies to negative things and means to worsen."
+ },
+ {
+  "id": "p2_023",
+  "word": "deteriorate",
+  "type": "antonym",
+  "difficulty": 2,
+  "question": "Choose the word most nearly opposite in meaning to 'deteriorate'.",
+  "options": [
+   "decline",
+   "worsen",
+   "collapse",
+   "improve"
+  ],
+  "answerIndex": 3,
+  "explanation": {
+   "meaning_bn": "অবনতি হওয়া, ক্ষয়ে যাওয়া",
+   "example": "The road will deteriorate if it is not repaired.",
+   "why_correct": "Deteriorate means to become worse over time, so its opposite is improve.",
+   "why_wrong": [
+    "\"decline\" means to become worse or fall.",
+    "\"worsen\" means to become worse.",
+    "\"collapse\" means to fall down suddenly."
+   ]
+  },
+  "note": "Deteriorate means to gradually get worse; 'collapse' is only a rough match."
+ },
+ {
+  "id": "p2_024",
+  "word": "devastate",
+  "type": "synonym",
+  "difficulty": 2,
+  "question": "Choose the word closest in meaning to 'devastate'.",
+  "options": [
+   "ravage",
+   "restore",
+   "disclose",
+   "pamper"
+  ],
+  "answerIndex": 0,
+  "explanation": {
+   "meaning_bn": "ধ্বংস করা, তছনছ করা",
+   "example": "The war devastated large parts of the city.",
+   "why_correct": "To devastate is to cause severe destruction, as ravage does.",
+   "why_wrong": [
+    "\"restore\" means to bring back to good condition.",
+    "\"disclose\" means to reveal.",
+    "\"pamper\" means to indulge."
+   ]
+  }
+ },
+ {
+  "id": "p2_025",
+  "word": "reveal",
+  "type": "meaning",
+  "difficulty": 1,
+  "question": "Which word means to make something secret or unknown become known?",
+  "options": [
+   "conceal",
+   "hasten",
+   "reveal",
+   "rescue"
+  ],
+  "answerIndex": 2,
+  "explanation": {
+   "meaning_bn": "প্রকাশ করা, উন্মোচন করা",
+   "example": "The test results revealed a hidden problem.",
+   "why_correct": "To reveal is to make something secret or unknown become known.",
+   "why_wrong": [
+    "\"conceal\" means to hide.",
+    "\"hasten\" means to speed up.",
+    "\"rescue\" means to save from danger."
+   ]
+  },
+  "note": "Learner note 'publish' is too narrow; reveal means to disclose or make known."
+ },
+ {
+  "id": "p2_026",
+  "word": "brutal",
+  "type": "fill_blank",
+  "difficulty": 2,
+  "question": "Residents were shocked by the ____ attack on the elderly shopkeeper.",
+  "options": [
+   "neat",
+   "tremendous",
+   "sincere",
+   "brutal"
+  ],
+  "answerIndex": 3,
+  "explanation": {
+   "meaning_bn": "বর্বর, নিষ্ঠুর",
+   "example": "The prisoners endured brutal treatment.",
+   "why_correct": "Brutal means savagely cruel and violent.",
+   "why_wrong": [
+    "\"neat\" means tidy.",
+    "\"tremendous\" means very great.",
+    "\"sincere\" means genuine."
+   ]
+  }
+ },
+ {
+  "id": "p2_027",
+  "word": "starve",
+  "type": "meaning",
+  "difficulty": 2,
+  "question": "Which word means to suffer or die from lack of food?",
+  "options": [
+   "boast",
+   "starve",
+   "pamper",
+   "brew"
+  ],
+  "answerIndex": 1,
+  "explanation": {
+   "meaning_bn": "অনাহারে থাকা বা মরা",
+   "example": "Animals in the drought-hit area began to starve.",
+   "why_correct": "To starve is to suffer or die from lack of food.",
+   "why_wrong": [
+    "\"boast\" means to brag.",
+    "\"pamper\" means to indulge.",
+    "\"brew\" means to prepare or develop."
+   ]
+  }
+ },
+ {
+  "id": "p2_028",
+  "word": "courtyards",
+  "type": "fill_blank",
+  "difficulty": 1,
+  "question": "The old palace has two quiet ____ surrounded by arched walkways.",
+  "options": [
+   "furnaces",
+   "courtyards",
+   "pilgrims",
+   "closures"
+  ],
+  "answerIndex": 1,
+  "explanation": {
+   "meaning_bn": "উঠান, চত্বর",
+   "example": "Children played in the courtyard of the mosque.",
+   "why_correct": "Courtyards are open areas enclosed by buildings or walls.",
+   "why_wrong": [
+    "\"furnaces\" are chambers for heat.",
+    "\"pilgrims\" are religious travellers.",
+    "\"closures\" are shutdowns."
+   ]
+  }
+ },
+ {
+  "id": "p2_029",
+  "word": "sought",
+  "type": "fill_blank",
+  "difficulty": 2,
+  "question": "After the storm, refugees ____ shelter in the school building.",
+  "options": [
+   "boasted",
+   "sought",
+   "chased",
+   "exaggerated"
+  ],
+  "answerIndex": 1,
+  "explanation": {
+   "meaning_bn": "খোঁজা, চাওয়া (seek-এর অতীত)",
+   "example": "He sought advice from a senior colleague.",
+   "why_correct": "Sought is the past form of seek, meaning looked for.",
+   "why_wrong": [
+    "\"boasted\" means bragged.",
+    "\"chased\" means ran after.",
+    "\"exaggerated\" means overstated."
+   ]
+  }
+ },
+ {
+  "id": "p2_030",
+  "word": "accuse",
+  "type": "collocation",
+  "difficulty": 1,
+  "question": "Which preposition correctly completes the sentence: 'They accused him ____ stealing the funds'?",
+  "options": [
+   "for",
+   "of",
+   "by",
+   "at"
+  ],
+  "answerIndex": 1,
+  "explanation": {
+   "meaning_bn": "অভিযুক্ত করা",
+   "example": "The neighbour accused the boy of breaking the window.",
+   "why_correct": "The correct collocation is 'accuse someone of' a wrongdoing.",
+   "why_wrong": [
+    "\"for\" is not used after accuse.",
+    "\"by\" is not used after accuse.",
+    "\"at\" is not used after accuse."
+   ]
+  },
+  "note": "Learner note 'prosecute' is a different word: accuse means to claim someone did wrong, prosecute means to take legal action."
+ },
+ {
+  "id": "p2_031",
+  "word": "destitute",
+  "type": "meaning",
+  "difficulty": 2,
+  "question": "Which word describes someone who lacks money, food and shelter?",
+  "options": [
+   "indigenous",
+   "desperate",
+   "destitute",
+   "stern"
+  ],
+  "answerIndex": 2,
+  "explanation": {
+   "meaning_bn": "নিঃস্ব, অভাবগ্রস্ত",
+   "example": "The flood left hundreds of families destitute.",
+   "why_correct": "Destitute means so poor that one lacks basic necessities.",
+   "why_wrong": [
+    "\"indigenous\" means native to a place.",
+    "\"desperate\" means in great need of a solution, not necessarily poor.",
+    "\"stern\" means strict."
+   ]
+  }
+ },
+ {
+  "id": "p2_032",
+  "word": "intricate",
+  "type": "meaning",
+  "difficulty": 2,
+  "question": "Which word describes something with many small, carefully arranged parts?",
+  "options": [
+   "intricate",
+   "obsolete",
+   "myopic",
+   "dicey"
+  ],
+  "answerIndex": 0,
+  "explanation": {
+   "meaning_bn": "জটিল, সূক্ষ্ম কারুকাজযুক্ত",
+   "example": "The weaver created an intricate pattern on the shawl.",
+   "why_correct": "Intricate means very detailed and complicated in design.",
+   "why_wrong": [
+    "\"obsolete\" means out of date.",
+    "\"myopic\" means short-sighted.",
+    "\"dicey\" means risky."
+   ]
+  }
+ },
+ {
+  "id": "p2_033",
+  "word": "collateral",
+  "type": "fill_blank",
+  "difficulty": 3,
+  "question": "The bank asked for the family's land as ____ for the business loan.",
+  "options": [
+   "tenure",
+   "grievance",
+   "scrutiny",
+   "collateral"
+  ],
+  "answerIndex": 3,
+  "explanation": {
+   "meaning_bn": "জামানত, বন্ধক",
+   "example": "He offered his car as collateral for the loan.",
+   "why_correct": "Collateral is property pledged as security for a loan.",
+   "why_wrong": [
+    "\"tenure\" is a term of office.",
+    "\"grievance\" is a complaint.",
+    "\"scrutiny\" is close examination."
+   ]
+  },
+  "note": "Learner note 'সমান্তরাল' (parallel) is misleading; here collateral means security pledged for a loan."
+ },
+ {
+  "id": "p2_034",
+  "word": "tremendous",
+  "type": "synonym",
+  "difficulty": 1,
+  "question": "Choose the word closest in meaning to 'tremendous'.",
+  "options": [
+   "enormous",
+   "trivial",
+   "tentative",
+   "tedious"
+  ],
+  "answerIndex": 0,
+  "explanation": {
+   "meaning_bn": "অসাধারণ, বিপুল",
+   "example": "The fire caused tremendous damage.",
+   "why_correct": "Tremendous means extremely great, as enormous does.",
+   "why_wrong": [
+    "\"trivial\" means unimportant.",
+    "\"tentative\" means uncertain.",
+    "\"tedious\" means boring."
+   ]
+  }
+ },
+ {
+  "id": "p2_035",
+  "word": "steadfast",
+  "type": "antonym",
+  "difficulty": 2,
+  "question": "Choose the word most nearly opposite in meaning to 'steadfast'.",
+  "options": [
+   "wavering",
+   "loyal",
+   "resolute",
+   "unwavering"
+  ],
+  "answerIndex": 0,
+  "explanation": {
+   "meaning_bn": "অবিচল, দৃঢ়",
+   "example": "She remained steadfast in her support of the plan.",
+   "why_correct": "Steadfast means firm and unchanging, the opposite of wavering.",
+   "why_wrong": [
+    "\"loyal\" means faithful, similar to steadfast.",
+    "\"resolute\" means determined, similar to steadfast.",
+    "\"unwavering\" means not changing, similar to steadfast."
+   ]
+  }
+ },
+ {
+  "id": "p2_036",
+  "word": "stern",
+  "type": "fill_blank",
+  "difficulty": 2,
+  "question": "The headmaster gave the students a ____ warning about cheating in exams.",
+  "options": [
+   "absurd",
+   "messy",
+   "myopic",
+   "stern"
+  ],
+  "answerIndex": 3,
+  "explanation": {
+   "meaning_bn": "কড়া, কঠোর",
+   "example": "Her stern look silenced the whole class.",
+   "why_correct": "Stern means serious and strict.",
+   "why_wrong": [
+    "\"absurd\" means ridiculous.",
+    "\"messy\" means untidy.",
+    "\"myopic\" means short-sighted."
+   ]
+  }
+ },
+ {
+  "id": "p2_037",
+  "word": "derail",
+  "type": "meaning",
+  "difficulty": 2,
+  "question": "Which word means to stop a plan or process from continuing as intended?",
+  "options": [
+   "boast",
+   "derail",
+   "scream",
+   "starve"
+  ],
+  "answerIndex": 1,
+  "explanation": {
+   "meaning_bn": "লাইনচ্যুত করা, ব্যাহত করা",
+   "example": "Bad weather derailed our travel plans.",
+   "why_correct": "To derail is to stop a plan or process from continuing as intended.",
+   "why_wrong": [
+    "\"boast\" means to brag.",
+    "\"scream\" means to cry out loudly.",
+    "\"starve\" means to suffer from hunger."
+   ]
+  }
+ },
+ {
+  "id": "p2_038",
+  "word": "eagerly",
+  "type": "fill_blank",
+  "difficulty": 1,
+  "question": "The children waited ____ for the school trip to begin.",
+  "options": [
+   "rigidly",
+   "eagerly",
+   "brutally",
+   "obscurely"
+  ],
+  "answerIndex": 1,
+  "explanation": {
+   "meaning_bn": "আগ্রহের সঙ্গে",
+   "example": "The fans eagerly awaited the singer's arrival.",
+   "why_correct": "Eagerly means with keen enthusiasm and excitement.",
+   "why_wrong": [
+    "\"rigidly\" means in a stiff, inflexible way.",
+    "\"brutally\" means in a cruel way.",
+    "\"obscurely\" means in an unclear way."
+   ]
+  }
+ },
+ {
+  "id": "p2_039",
+  "word": "guise",
+  "type": "meaning",
+  "difficulty": 3,
+  "question": "Which word means an outward appearance that hides the true nature of something?",
+  "options": [
+   "guise",
+   "cue",
+   "quirk",
+   "dictum"
+  ],
+  "answerIndex": 0,
+  "explanation": {
+   "meaning_bn": "ছদ্মবেশ, ভান",
+   "example": "He entered the building in the guise of a technician.",
+   "why_correct": "Guise is a false outward appearance used to conceal something.",
+   "why_wrong": [
+    "\"cue\" is a signal for action.",
+    "\"quirk\" is an odd habit.",
+    "\"dictum\" is an authoritative saying."
+   ]
+  }
+ },
+ {
+  "id": "p2_040",
+  "word": "pilgrim",
+  "type": "meaning",
+  "difficulty": 2,
+  "question": "Which word means a person who travels to a sacred place for religious reasons?",
+  "options": [
+   "immigrant",
+   "hermit",
+   "perpetrator",
+   "pilgrim"
+  ],
+  "answerIndex": 3,
+  "explanation": {
+   "meaning_bn": "তীর্থযাত্রী",
+   "example": "Millions of pilgrims gather in Makkah every year.",
+   "why_correct": "A pilgrim is a religious traveller to a holy site.",
+   "why_wrong": [
+    "\"immigrant\" is someone who settles in a foreign country.",
+    "\"hermit\" is someone who lives alone.",
+    "\"perpetrator\" is someone who commits a crime."
+   ]
+  },
+  "note": "Learner note 'পথিক' (traveller) is too general; a pilgrim travels for religious reasons."
+ },
+ {
+  "id": "p2_041",
+  "word": "overseas",
+  "type": "fill_blank",
+  "difficulty": 1,
+  "question": "After graduation, she moved ____ to study medicine.",
+  "options": [
+   "overhead",
+   "overseas",
+   "overdue",
+   "overnight"
+  ],
+  "answerIndex": 1,
+  "explanation": {
+   "meaning_bn": "বিদেশে, সমুদ্রপারে",
+   "example": "Many workers send money from overseas to their families.",
+   "why_correct": "Overseas means abroad, in or to a foreign country across the sea.",
+   "why_wrong": [
+    "\"overhead\" means above one's head.",
+    "\"overdue\" means late.",
+    "\"overnight\" means during the night."
+   ]
+  },
+  "note": "Learner note 'বিদেশী' is the adjective sense; overseas means abroad."
+ },
+ {
+  "id": "p2_042",
+  "word": "reputations",
+  "type": "fill_blank",
+  "difficulty": 2,
+  "question": "Several politicians saw their ____ damaged by the leaked emails.",
+  "options": [
+   "closures",
+   "quirks",
+   "disposals",
+   "reputations"
+  ],
+  "answerIndex": 3,
+  "explanation": {
+   "meaning_bn": "খ্যাতি, সুনাম",
+   "example": "Careers can end when reputations are ruined.",
+   "why_correct": "Reputations are the general opinions people hold about someone.",
+   "why_wrong": [
+    "\"closures\" are shutdowns.",
+    "\"quirks\" are odd habits.",
+    "\"disposals\" are acts of getting rid of things."
+   ]
+  }
+ },
+ {
+  "id": "p2_043",
+  "word": "scream",
+  "type": "synonym",
+  "difficulty": 1,
+  "question": "Choose the word closest in meaning to 'scream' (verb).",
+  "options": [
+   "whisper",
+   "mumble",
+   "sigh",
+   "shriek"
+  ],
+  "answerIndex": 3,
+  "explanation": {
+   "meaning_bn": "চিৎকার করা",
+   "example": "The crowd screamed when the band came on stage.",
+   "why_correct": "To scream is to cry out loudly and sharply, like shriek.",
+   "why_wrong": [
+    "\"whisper\" means to speak very softly.",
+    "\"mumble\" means to speak unclearly.",
+    "\"sigh\" means to breathe out audibly."
+   ]
+  },
+  "note": "Learner note 'cry' is ambiguous; here scream means a loud, sharp shout."
+ },
+ {
+  "id": "p2_044",
+  "word": "sincere",
+  "type": "antonym",
+  "difficulty": 1,
+  "question": "Choose the word most nearly opposite in meaning to 'sincere'.",
+  "options": [
+   "genuine",
+   "insincere",
+   "earnest",
+   "candid"
+  ],
+  "answerIndex": 1,
+  "explanation": {
+   "meaning_bn": "আন্তরিক",
+   "example": "Please accept our sincere apologies.",
+   "why_correct": "Sincere means honest and genuine, so its opposite is insincere.",
+   "why_wrong": [
+    "\"genuine\" means real, similar to sincere.",
+    "\"earnest\" means serious and honest.",
+    "\"candid\" means frank and honest."
+   ]
+  }
+ },
+ {
+  "id": "p2_045",
+  "word": "pervert",
+  "type": "fill_blank",
+  "difficulty": 3,
+  "question": "Extremists try to ____ religious teachings to justify violence.",
+  "options": [
+   "pervert",
+   "reveal",
+   "compensate",
+   "escalate"
+  ],
+  "answerIndex": 0,
+  "explanation": {
+   "meaning_bn": "বিকৃত করা, অপব্যবহার করা",
+   "example": "Corrupt officials can pervert the course of justice.",
+   "why_correct": "As a verb, pervert means to twist something away from its proper meaning or purpose.",
+   "why_wrong": [
+    "\"reveal\" means to disclose.",
+    "\"compensate\" means to pay back.",
+    "\"escalate\" means to intensify."
+   ]
+  },
+  "note": "Learner note 'বিকৃত' fits the verb sense (to distort); the noun is offensive and best avoided."
+ },
+ {
+  "id": "p2_046",
+  "word": "instil",
+  "type": "meaning",
+  "difficulty": 3,
+  "question": "Which word means to gradually put an idea or feeling into someone's mind?",
+  "options": [
+   "exaggerate",
+   "confiscate",
+   "instil",
+   "deport"
+  ],
+  "answerIndex": 2,
+  "explanation": {
+   "meaning_bn": "ধীরে ধীরে মনে গেঁথে দেওয়া",
+   "example": "Parents try to instil good manners in their children.",
+   "why_correct": "To instil is to gradually put an idea or feeling into someone's mind.",
+   "why_wrong": [
+    "\"exaggerate\" means to overstate.",
+    "\"confiscate\" means to seize officially.",
+    "\"deport\" means to expel from a country."
+   ]
+  }
+ },
+ {
+  "id": "p2_047",
+  "word": "reminiscent",
+  "type": "fill_blank",
+  "difficulty": 3,
+  "question": "The smell of fresh bread was ____ of my grandmother's kitchen.",
+  "options": [
+   "oblivious",
+   "reminiscent",
+   "contrary",
+   "wary"
+  ],
+  "answerIndex": 1,
+  "explanation": {
+   "meaning_bn": "স্মৃতি জাগানো",
+   "example": "The old building is reminiscent of colonial architecture.",
+   "why_correct": "Reminiscent means suggesting or reminding one of something.",
+   "why_wrong": [
+    "\"oblivious\" means unaware, not recalling.",
+    "\"contrary\" means opposed.",
+    "\"wary\" means cautious."
+   ]
+  }
+ },
+ {
+  "id": "p2_048",
+  "word": "sinister",
+  "type": "synonym",
+  "difficulty": 2,
+  "question": "Choose the word closest in meaning to 'sinister'.",
+  "options": [
+   "cheerful",
+   "trivial",
+   "menacing",
+   "modest"
+  ],
+  "answerIndex": 2,
+  "explanation": {
+   "meaning_bn": "অশুভ, অমঙ্গলজনক",
+   "example": "A sinister figure watched from the shadows.",
+   "why_correct": "Sinister means seeming evil or threatening, like menacing.",
+   "why_wrong": [
+    "\"cheerful\" means happy.",
+    "\"trivial\" means unimportant.",
+    "\"modest\" means humble."
+   ]
+  }
+ },
+ {
+  "id": "p2_049",
+  "word": "malevolent",
+  "type": "meaning",
+  "difficulty": 3,
+  "question": "Which word describes someone who wishes to do harm to others?",
+  "options": [
+   "benevolent",
+   "indifferent",
+   "hesitant",
+   "malevolent"
+  ],
+  "answerIndex": 3,
+  "explanation": {
+   "meaning_bn": "দুষ্টপ্রকৃতির, অনিষ্টকামী",
+   "example": "The villain gave a malevolent smile.",
+   "why_correct": "Malevolent means having or showing a wish to do evil.",
+   "why_wrong": [
+    "\"benevolent\" means kind and well-meaning, the opposite.",
+    "\"indifferent\" means not caring either way.",
+    "\"hesitant\" means slow to act."
+   ]
+  }
+ },
+ {
+  "id": "p2_050",
+  "word": "cue",
+  "type": "fill_blank",
+  "difficulty": 2,
+  "question": "The actor missed his ____ and walked onto the stage late.",
+  "options": [
+   "quirk",
+   "dictum",
+   "cue",
+   "blot"
+  ],
+  "answerIndex": 2,
+  "explanation": {
+   "meaning_bn": "ইঙ্গিত, সংকেত",
+   "example": "The bell was the cue for students to leave the hall.",
+   "why_correct": "A cue is a signal that tells someone when to start doing something.",
+   "why_wrong": [
+    "\"quirk\" is an odd habit.",
+    "\"dictum\" is an authoritative saying.",
+    "\"blot\" is a stain."
+   ]
+  }
+ },
+ {
+  "id": "p2_051",
+  "word": "pamper",
+  "type": "meaning",
+  "difficulty": 2,
+  "question": "Which word means to treat someone with excessive care and indulgence?",
+  "options": [
+   "starve",
+   "chase",
+   "pamper",
+   "derail"
+  ],
+  "answerIndex": 2,
+  "explanation": {
+   "meaning_bn": "আদর দিয়ে নষ্ট করা, লাই দেওয়া",
+   "example": "Don't pamper children by giving them everything they ask for.",
+   "why_correct": "To pamper is to treat with excessive care, comfort or indulgence.",
+   "why_wrong": [
+    "\"starve\" means to deprive of food.",
+    "\"chase\" means to run after.",
+    "\"derail\" means to disrupt."
+   ]
+  }
+ },
+ {
+  "id": "p2_052",
+  "word": "confiscating",
+  "type": "meaning",
+  "difficulty": 2,
+  "question": "Which word means officially taking away someone's property as a penalty?",
+  "options": [
+   "compensating",
+   "confiscating",
+   "delegating",
+   "exaggerating"
+  ],
+  "answerIndex": 1,
+  "explanation": {
+   "meaning_bn": "বাজেয়াপ্ত করা",
+   "example": "The teacher confiscated his phone during the exam.",
+   "why_correct": "Confiscating means officially taking away something as a penalty.",
+   "why_wrong": [
+    "\"compensating\" means paying someone back.",
+    "\"delegating\" means handing over duties.",
+    "\"exaggerating\" means overstating."
+   ]
+  }
+ },
+ {
+  "id": "p2_053",
+  "word": "misdeed",
+  "type": "meaning",
+  "difficulty": 2,
+  "question": "Which word means a wrongful or illegal act?",
+  "options": [
+   "remorse",
+   "grievance",
+   "misdeed",
+   "tenure"
+  ],
+  "answerIndex": 2,
+  "explanation": {
+   "meaning_bn": "অপকর্ম, দুষ্কর্ম",
+   "example": "He paid dearly for his youthful misdeeds.",
+   "why_correct": "A misdeed is a bad or illegal act.",
+   "why_wrong": [
+    "\"remorse\" means regret over a wrong.",
+    "\"grievance\" means a complaint.",
+    "\"tenure\" means a period in office."
+   ]
+  }
+ },
+ {
+  "id": "p2_054",
+  "word": "descend",
+  "type": "antonym",
+  "difficulty": 1,
+  "question": "Choose the word most nearly opposite in meaning to 'descend'.",
+  "options": [
+   "ascend",
+   "plunge",
+   "sink",
+   "drop"
+  ],
+  "answerIndex": 0,
+  "explanation": {
+   "meaning_bn": "অবতরণ করা, নামা",
+   "example": "The plane began to descend towards Dhaka.",
+   "why_correct": "Descend means to go down, so its opposite is ascend.",
+   "why_wrong": [
+    "\"plunge\" means to fall steeply, similar to descend.",
+    "\"sink\" means to go down.",
+    "\"drop\" means to fall."
+   ]
+  }
+ },
+ {
+  "id": "p2_055",
+  "word": "immigrant",
+  "type": "meaning",
+  "difficulty": 1,
+  "question": "Which word describes a person who comes to live permanently in a foreign country?",
+  "options": [
+   "pilgrim",
+   "immigrant",
+   "tourist",
+   "fugitive"
+  ],
+  "answerIndex": 1,
+  "explanation": {
+   "meaning_bn": "অভিবাসী",
+   "example": "The immigrant opened a small bakery in the city.",
+   "why_correct": "An immigrant is someone who moves permanently to another country.",
+   "why_wrong": [
+    "\"pilgrim\" travels to a holy place.",
+    "\"tourist\" visits only temporarily.",
+    "\"fugitive\" is someone escaping the law."
+   ]
+  }
+ },
+ {
+  "id": "p2_056",
+  "word": "deport",
+  "type": "meaning",
+  "difficulty": 2,
+  "question": "Which word means to send a foreigner out of a country by official order?",
+  "options": [
+   "evade",
+   "deport",
+   "invade",
+   "derail"
+  ],
+  "answerIndex": 1,
+  "explanation": {
+   "meaning_bn": "বিতাড়িত করা, দেশ থেকে বহিষ্কার করা",
+   "example": "The government decided to deport the illegal workers.",
+   "why_correct": "To deport is to officially send a foreigner out of a country.",
+   "why_wrong": [
+    "\"evade\" means to avoid.",
+    "\"invade\" means to attack and enter.",
+    "\"derail\" means to disrupt."
+   ]
+  }
+ },
+ {
+  "id": "p2_057",
+  "word": "remorse",
+  "type": "meaning",
+  "difficulty": 2,
+  "question": "Which word means deep regret or guilt for a wrong one has done?",
+  "options": [
+   "wrath",
+   "pride",
+   "remorse",
+   "scrutiny"
+  ],
+  "answerIndex": 2,
+  "explanation": {
+   "meaning_bn": "অনুতাপ",
+   "example": "He felt no remorse for what he had done.",
+   "why_correct": "Remorse is deep regret for a wrong one has done.",
+   "why_wrong": [
+    "\"wrath\" is extreme anger.",
+    "\"pride\" is satisfaction in oneself.",
+    "\"scrutiny\" is close examination."
+   ]
+  }
+ },
+ {
+  "id": "p2_058",
+  "word": "grip",
+  "type": "collocation",
+  "difficulty": 2,
+  "question": "Which word best completes the phrase: 'The country remains in the ____ of a severe drought'?",
+  "options": [
+   "guise",
+   "cue",
+   "grip",
+   "quirk"
+  ],
+  "answerIndex": 2,
+  "explanation": {
+   "meaning_bn": "খপ্পর, মুঠো",
+   "example": "The city was in the grip of a heatwave.",
+   "why_correct": "'In the grip of' is a fixed phrase meaning under the strong control of something.",
+   "why_wrong": [
+    "\"guise\" is a false appearance.",
+    "\"cue\" is a signal.",
+    "\"quirk\" is an odd habit."
+   ]
+  }
+ },
+ {
+  "id": "p2_059",
+  "word": "perpetrator",
+  "type": "meaning",
+  "difficulty": 2,
+  "question": "Which word means a person who commits a crime or harmful act?",
+  "options": [
+   "bystander",
+   "witness",
+   "victim",
+   "perpetrator"
+  ],
+  "answerIndex": 3,
+  "explanation": {
+   "meaning_bn": "অপরাধী, কুকর্মী",
+   "example": "Police are still searching for the perpetrator of the robbery.",
+   "why_correct": "A perpetrator is the person who carries out a crime.",
+   "why_wrong": [
+    "\"bystander\" is someone who watches without taking part.",
+    "\"witness\" is someone who sees an event.",
+    "\"victim\" is someone harmed by the act."
+   ]
+  }
+ },
+ {
+  "id": "p2_060",
+  "word": "obscure",
+  "type": "fill_blank",
+  "difficulty": 2,
+  "question": "He is an ____ poet whose work few people have ever read.",
+  "options": [
+   "rampant",
+   "brutal",
+   "obscure",
+   "furious"
+  ],
+  "answerIndex": 2,
+  "explanation": {
+   "meaning_bn": "অস্পষ্ট, অখ্যাত",
+   "example": "The origin of the custom is obscure.",
+   "why_correct": "Obscure means not well known or not clear.",
+   "why_wrong": [
+    "\"rampant\" means spreading unchecked.",
+    "\"brutal\" means savagely cruel.",
+    "\"furious\" means very angry."
+   ]
+  }
+ },
+ {
+  "id": "p2_061",
+  "word": "embarrassing",
+  "type": "fill_blank",
+  "difficulty": 1,
+  "question": "It was ____ to forget my own sister's name at the party.",
+  "options": [
+   "embarrassing",
+   "vile",
+   "rigid",
+   "intricate"
+  ],
+  "answerIndex": 0,
+  "explanation": {
+   "meaning_bn": "লজ্জাজনক",
+   "example": "He told an embarrassing story about his school days.",
+   "why_correct": "Embarrassing means causing awkwardness or shame.",
+   "why_wrong": [
+    "\"vile\" means extremely unpleasant or wicked.",
+    "\"rigid\" means stiff.",
+    "\"intricate\" means complex."
+   ]
+  },
+  "note": "Learner note 'হতবুদ্ধিকর' is closer to 'bewildering'; embarrassing means লজ্জাজনক."
+ },
+ {
+  "id": "p2_062",
+  "word": "tenure",
+  "type": "fill_blank",
+  "difficulty": 2,
+  "question": "During his ____ as mayor, the city built three new bridges.",
+  "options": [
+   "grievance",
+   "tenure",
+   "remorse",
+   "scrutiny"
+  ],
+  "answerIndex": 1,
+  "explanation": {
+   "meaning_bn": "কার্যকাল, মেয়াদ",
+   "example": "Her tenure as principal lasted ten years.",
+   "why_correct": "Tenure is the period during which someone holds a position.",
+   "why_wrong": [
+    "\"grievance\" is a complaint.",
+    "\"remorse\" is regret.",
+    "\"scrutiny\" is careful examination."
+   ]
+  }
+ },
+ {
+  "id": "p2_063",
+  "word": "deceptive",
+  "type": "synonym",
+  "difficulty": 2,
+  "question": "Choose the word closest in meaning to 'deceptive'.",
+  "options": [
+   "revealing",
+   "candid",
+   "misleading",
+   "trivial"
+  ],
+  "answerIndex": 2,
+  "explanation": {
+   "meaning_bn": "বিভ্রান্তিকর, প্রতারণাপূর্ণ",
+   "example": "The advertisement was deceptive about the price.",
+   "why_correct": "Deceptive describes something that gives a false impression, like misleading.",
+   "why_wrong": [
+    "\"revealing\" means showing something clearly.",
+    "\"candid\" means frank.",
+    "\"trivial\" means unimportant."
+   ]
+  }
+ },
+ {
+  "id": "p2_064",
+  "word": "fabricate",
+  "type": "meaning",
+  "difficulty": 3,
+  "question": "Which word means to invent something false in order to deceive?",
+  "options": [
+   "confiscate",
+   "fabricate",
+   "exaggerate",
+   "scrutinise"
+  ],
+  "answerIndex": 1,
+  "explanation": {
+   "meaning_bn": "বানিয়ে বলা, জাল করা",
+   "example": "The witness was caught trying to fabricate an alibi.",
+   "why_correct": "To fabricate is to make up false information or evidence.",
+   "why_wrong": [
+    "\"confiscate\" means to seize officially.",
+    "\"exaggerate\" means to overstate something real.",
+    "\"scrutinise\" means to examine closely."
+   ]
+  },
+  "note": "Learner note 'build' is only the literal sense; in this context fabricate means to invent falsely."
+ },
+ {
+  "id": "p2_065",
+  "word": "filth",
+  "type": "fill_blank",
+  "difficulty": 2,
+  "question": "The river was choked with plastic and industrial ____.",
+  "options": [
+   "turmoil",
+   "dictum",
+   "tenure",
+   "filth"
+  ],
+  "answerIndex": 3,
+  "explanation": {
+   "meaning_bn": "নোংরামি, আবর্জনা",
+   "example": "The streets were covered in filth after the festival.",
+   "why_correct": "Filth is disgusting dirt or waste.",
+   "why_wrong": [
+    "\"turmoil\" is disorder.",
+    "\"dictum\" is a saying.",
+    "\"tenure\" is a term of office."
+   ]
+  },
+  "note": "Learner note 'অশ্লীলতা' is a secondary sense; the main meaning is disgusting dirt."
+ },
+ {
+  "id": "p2_066",
+  "word": "indeed",
+  "type": "context",
+  "difficulty": 2,
+  "question": "Which word best fills the gap: 'The job is hard. ____, it may be the hardest I have ever done.'",
+  "options": [
+   "However",
+   "Indeed",
+   "Otherwise",
+   "Nevertheless"
+  ],
+  "answerIndex": 1,
+  "explanation": {
+   "meaning_bn": "প্রকৃতপক্ষে, সত্যিই",
+   "example": "It was a difficult exam, indeed the hardest of the year.",
+   "why_correct": "Indeed adds emphasis and strengthens the previous statement.",
+   "why_wrong": [
+    "\"However\" signals contrast, which does not fit.",
+    "\"Otherwise\" means 'if not' and does not fit.",
+    "\"Nevertheless\" signals contrast, which does not fit."
+   ]
+  }
+ },
+ {
+  "id": "p2_067",
+  "word": "enraged",
+  "type": "meaning",
+  "difficulty": 2,
+  "question": "Which word means made extremely angry?",
+  "options": [
+   "relieved",
+   "enraged",
+   "amused",
+   "grateful"
+  ],
+  "answerIndex": 1,
+  "explanation": {
+   "meaning_bn": "ক্ষুব্ধ, ক্রোধান্বিত",
+   "example": "The enraged crowd shouted outside the stadium.",
+   "why_correct": "Enraged means made extremely angry.",
+   "why_wrong": [
+    "\"relieved\" means freed from worry.",
+    "\"amused\" means entertained.",
+    "\"grateful\" means thankful."
+   ]
+  }
+ },
+ {
+  "id": "p2_068",
+  "word": "deliberate",
+  "type": "antonym",
+  "difficulty": 2,
+  "question": "Choose the word most nearly opposite in meaning to 'deliberate' (adjective, as in 'a deliberate insult').",
+  "options": [
+   "intentional",
+   "accidental",
+   "calculated",
+   "planned"
+  ],
+  "answerIndex": 1,
+  "explanation": {
+   "meaning_bn": "ইচ্ছাকৃত",
+   "example": "The fire was a deliberate act of arson.",
+   "why_correct": "Deliberate means done on purpose, so its opposite is accidental.",
+   "why_wrong": [
+    "\"intentional\" means done on purpose, the same sense.",
+    "\"calculated\" means planned carefully.",
+    "\"planned\" means arranged beforehand."
+   ]
+  },
+  "note": "Deliberate can also be a verb meaning to think carefully; here the adjective is meant."
+ },
+ {
+  "id": "p2_069",
+  "word": "deterioration",
+  "type": "fill_blank",
+  "difficulty": 2,
+  "question": "Doctors are worried about the rapid ____ in the patient's condition.",
+  "options": [
+   "deterioration",
+   "disposal",
+   "closure",
+   "appraisal"
+  ],
+  "answerIndex": 0,
+  "explanation": {
+   "meaning_bn": "অবনতি, ক্ষয়",
+   "example": "There has been a steady deterioration in air quality.",
+   "why_correct": "Deterioration is the process of becoming worse.",
+   "why_wrong": [
+    "\"disposal\" is getting rid of something.",
+    "\"closure\" is a shutdown or ending.",
+    "\"appraisal\" is an assessment."
+   ]
+  },
+  "note": "Better Bangla: অবনতি (worsening); ক্ষয় is only partly right."
+ },
+ {
+  "id": "p2_070",
+  "word": "desperate",
+  "type": "fill_blank",
+  "difficulty": 2,
+  "question": "The flood victims made a ____ appeal for food and clean water.",
+  "options": [
+   "desperate",
+   "obsolete",
+   "neat",
+   "rigid"
+  ],
+  "answerIndex": 0,
+  "explanation": {
+   "meaning_bn": "মরিয়া, মরণাপন্ন",
+   "example": "The desperate man begged for help.",
+   "why_correct": "Desperate means feeling or showing an urgent need or hopelessness.",
+   "why_wrong": [
+    "\"obsolete\" means out of date.",
+    "\"neat\" means tidy.",
+    "\"rigid\" means stiff."
+   ]
+  }
+ },
+ {
+  "id": "p2_071",
+  "word": "slipping",
+  "type": "fill_blank",
+  "difficulty": 2,
+  "question": "Her grades have been ____ since she started working night shifts.",
+  "options": [
+   "soaring",
+   "thriving",
+   "slipping",
+   "climbing"
+  ],
+  "answerIndex": 2,
+  "explanation": {
+   "meaning_bn": "অবনতি হওয়া, নিচে নামা",
+   "example": "Standards are slipping in the school.",
+   "why_correct": "To slip, in this sense, means to gradually get worse or decline.",
+   "why_wrong": [
+    "\"soaring\" means rising sharply.",
+    "\"thriving\" means growing successfully.",
+    "\"climbing\" means going up."
+   ]
+  }
+ },
+ {
+  "id": "p2_072",
+  "word": "boast",
+  "type": "synonym",
+  "difficulty": 2,
+  "question": "Choose the word closest in meaning to 'boast' (verb).",
+  "options": [
+   "confess",
+   "brag",
+   "whisper",
+   "apologise"
+  ],
+  "answerIndex": 1,
+  "explanation": {
+   "meaning_bn": "গর্ব করা, বড়াই করা",
+   "example": "He likes to boast about his wealth.",
+   "why_correct": "To boast is to talk with excessive pride, as brag does.",
+   "why_wrong": [
+    "\"confess\" means to admit.",
+    "\"whisper\" means to speak softly.",
+    "\"apologise\" means to say sorry."
+   ]
+  }
+ },
+ {
+  "id": "p2_073",
+  "word": "atrocity",
+  "type": "meaning",
+  "difficulty": 2,
+  "question": "Which word means an extremely cruel or wicked act?",
+  "options": [
+   "atrocity",
+   "anomaly",
+   "blunder",
+   "dispute"
+  ],
+  "answerIndex": 0,
+  "explanation": {
+   "meaning_bn": "নৃশংসতা, বর্বরতা",
+   "example": "The report documented wartime atrocities.",
+   "why_correct": "An atrocity is a shockingly cruel act, usually causing great suffering.",
+   "why_wrong": [
+    "\"anomaly\" means something unusual.",
+    "\"blunder\" means a careless mistake.",
+    "\"dispute\" means an argument."
+   ]
+  }
+ },
+ {
+  "id": "p2_074",
+  "word": "sovereign",
+  "type": "fill_blank",
+  "difficulty": 3,
+  "question": "Bangladesh became a ____ state in 1971.",
+  "options": [
+   "dependent",
+   "obscure",
+   "sovereign",
+   "rampant"
+  ],
+  "answerIndex": 2,
+  "explanation": {
+   "meaning_bn": "সার্বভৌম, স্বাধীন",
+   "example": "Sovereign nations make their own laws.",
+   "why_correct": "Sovereign means having full independent authority over itself.",
+   "why_wrong": [
+    "\"dependent\" means relying on another, which is the opposite.",
+    "\"obscure\" means unclear.",
+    "\"rampant\" means unchecked."
+   ]
+  },
+  "note": "Learner note 'কার্যকর' (effective) is wrong; sovereign means সার্বভৌম."
+ },
+ {
+  "id": "p2_075",
+  "word": "hasty",
+  "type": "antonym",
+  "difficulty": 2,
+  "question": "Choose the word most nearly opposite in meaning to 'hasty'.",
+  "options": [
+   "cautious",
+   "rash",
+   "impulsive",
+   "reckless"
+  ],
+  "answerIndex": 0,
+  "explanation": {
+   "meaning_bn": "ত্বরিত, তাড়াহুড়ো করা",
+   "example": "Don't make a hasty decision about your future.",
+   "why_correct": "Hasty means done too quickly without thought, so its opposite is cautious.",
+   "why_wrong": [
+    "\"rash\" means acting without thinking, similar to hasty.",
+    "\"impulsive\" means acting on sudden urges, similar.",
+    "\"reckless\" means careless of danger, similar."
+   ]
+  }
+ },
+ {
+  "id": "p2_076",
+  "word": "retaliatory",
+  "type": "fill_blank",
+  "difficulty": 3,
+  "question": "The country imposed ____ tariffs in response to the new trade barriers.",
+  "options": [
+   "collateral",
+   "sovereign",
+   "deceptive",
+   "retaliatory"
+  ],
+  "answerIndex": 3,
+  "explanation": {
+   "meaning_bn": "প্রতিশোধমূলক",
+   "example": "The attack was seen as a retaliatory strike.",
+   "why_correct": "Retaliatory describes action taken in return for a previous harmful act.",
+   "why_wrong": [
+    "\"collateral\" relates to security for a loan.",
+    "\"sovereign\" means self-governing.",
+    "\"deceptive\" means misleading."
+   ]
+  }
+ },
+ {
+  "id": "p2_077",
+  "word": "intimidate",
+  "type": "meaning",
+  "difficulty": 2,
+  "question": "Which word means to frighten someone so that they will do what you want?",
+  "options": [
+   "compensate",
+   "intimidate",
+   "pamper",
+   "flee"
+  ],
+  "answerIndex": 1,
+  "explanation": {
+   "meaning_bn": "ভয় দেখানো",
+   "example": "Bullies often intimidate younger students.",
+   "why_correct": "To intimidate is to frighten someone so that they do what you want.",
+   "why_wrong": [
+    "\"compensate\" means to pay back.",
+    "\"pamper\" means to indulge.",
+    "\"flee\" means to run away."
+   ]
+  }
+ },
+ {
+  "id": "p2_078",
+  "word": "chased",
+  "type": "fill_blank",
+  "difficulty": 1,
+  "question": "The dog ____ the cyclist down the lane.",
+  "options": [
+   "boasted",
+   "chased",
+   "starved",
+   "descended"
+  ],
+  "answerIndex": 1,
+  "explanation": {
+   "meaning_bn": "ধাওয়া করা",
+   "example": "Police chased the car through the busy streets.",
+   "why_correct": "Chased is the past form of chase, meaning ran after to catch.",
+   "why_wrong": [
+    "\"boasted\" means bragged.",
+    "\"starved\" means went hungry.",
+    "\"descended\" means went down."
+   ]
+  }
+ },
+ {
+  "id": "p2_079",
+  "word": "rampant",
+  "type": "fill_blank",
+  "difficulty": 3,
+  "question": "Corruption was ____ in the department before the reforms.",
+  "options": [
+   "sovereign",
+   "steadfast",
+   "hasty",
+   "rampant"
+  ],
+  "answerIndex": 3,
+  "explanation": {
+   "meaning_bn": "ব্যাপক, লাগামহীন",
+   "example": "Rumours were rampant in the town.",
+   "why_correct": "Rampant means spreading or occurring in an uncontrolled way.",
+   "why_wrong": [
+    "\"sovereign\" means self-governing.",
+    "\"steadfast\" means firmly loyal.",
+    "\"hasty\" means too quick."
+   ]
+  },
+  "note": "Learner note 'প্রচণ্ড' is partial; rampant means widespread and unchecked."
+ },
+ {
+  "id": "p2_080",
+  "word": "debunk",
+  "type": "meaning",
+  "difficulty": 3,
+  "question": "Which word means to show that a belief or claim is false?",
+  "options": [
+   "debunk",
+   "fabricate",
+   "disseminate",
+   "exaggerate"
+  ],
+  "answerIndex": 0,
+  "explanation": {
+   "meaning_bn": "ভুল প্রমাণ করা, মিথ্যা ফাঁস করা",
+   "example": "Scientists worked to debunk the myth.",
+   "why_correct": "To debunk is to expose a claim or myth as untrue.",
+   "why_wrong": [
+    "\"fabricate\" means to invent falsely.",
+    "\"disseminate\" means to spread widely.",
+    "\"exaggerate\" means to overstate."
+   ]
+  }
+ },
+ {
+  "id": "p2_081",
+  "word": "contrary",
+  "type": "collocation",
+  "difficulty": 2,
+  "question": "Which word completes the phrase: 'Contrary ____ popular belief, the Great Wall cannot be seen from space'?",
+  "options": [
+   "of",
+   "with",
+   "on",
+   "to"
+  ],
+  "answerIndex": 3,
+  "explanation": {
+   "meaning_bn": "বিপরীত",
+   "example": "Contrary to expectations, the team won easily.",
+   "why_correct": "'Contrary to' is the correct fixed phrase meaning opposite to.",
+   "why_wrong": [
+    "\"of\" is not used in this phrase.",
+    "\"with\" is not used in this phrase.",
+    "\"on\" is not used in this phrase."
+   ]
+  }
+ },
+ {
+  "id": "p2_082",
+  "word": "compensate",
+  "type": "meaning",
+  "difficulty": 2,
+  "question": "Which word means to pay someone to make up for a loss or injury?",
+  "options": [
+   "compensate",
+   "confiscate",
+   "intimidate",
+   "exacerbate"
+  ],
+  "answerIndex": 0,
+  "explanation": {
+   "meaning_bn": "ক্ষতিপূরণ দেওয়া",
+   "example": "The company will compensate farmers for lost crops.",
+   "why_correct": "To compensate is to pay someone to make up for a loss.",
+   "why_wrong": [
+    "\"confiscate\" means to seize.",
+    "\"intimidate\" means to frighten.",
+    "\"exacerbate\" means to worsen."
+   ]
+  }
+ },
+ {
+  "id": "p2_083",
+  "word": "splash",
+  "type": "fill_blank",
+  "difficulty": 1,
+  "question": "Children love to ____ in puddles after the rain.",
+  "options": [
+   "brew",
+   "deport",
+   "fabricate",
+   "splash"
+  ],
+  "answerIndex": 3,
+  "explanation": {
+   "meaning_bn": "ছিটানো, ছিটিয়ে দেওয়া",
+   "example": "The boat made a big splash as it hit the water.",
+   "why_correct": "To splash is to cause liquid to fly about in drops.",
+   "why_wrong": [
+    "\"brew\" means to prepare tea or beer.",
+    "\"deport\" means to expel.",
+    "\"fabricate\" means to invent falsely."
+   ]
+  }
+ },
+ {
+  "id": "p2_084",
+  "word": "exaggerate",
+  "type": "antonym",
+  "difficulty": 2,
+  "question": "Choose the word most nearly opposite in meaning to 'exaggerate'.",
+  "options": [
+   "understate",
+   "boast",
+   "magnify",
+   "inflate"
+  ],
+  "answerIndex": 0,
+  "explanation": {
+   "meaning_bn": "অতিরঞ্জিত করা",
+   "example": "Do not exaggerate the risks.",
+   "why_correct": "Exaggerate means to overstate, so its opposite is understate.",
+   "why_wrong": [
+    "\"boast\" means to brag.",
+    "\"magnify\" means to make larger.",
+    "\"inflate\" means to make bigger."
+   ]
+  }
+ },
+ {
+  "id": "p2_085",
+  "word": "brew",
+  "type": "fill_blank",
+  "difficulty": 2,
+  "question": "Trouble is ____ in the neighbourhood after the dispute over the land.",
+  "options": [
+   "brewing",
+   "chasing",
+   "slipping",
+   "screaming"
+  ],
+  "answerIndex": 0,
+  "explanation": {
+   "meaning_bn": "ফন্দি আঁটা, ঘনিয়ে ওঠা",
+   "example": "A storm is brewing over the Bay of Bengal.",
+   "why_correct": "Brewing is used for trouble or a storm that is developing.",
+   "why_wrong": [
+    "\"chasing\" means running after.",
+    "\"slipping\" means getting worse slowly.",
+    "\"screaming\" means crying out loudly."
+   ]
+  }
+ },
+ {
+  "id": "p2_086",
+  "word": "vile",
+  "type": "synonym",
+  "difficulty": 2,
+  "question": "Choose the word closest in meaning to 'vile'.",
+  "options": [
+   "despicable",
+   "pleasant",
+   "mild",
+   "charming"
+  ],
+  "answerIndex": 0,
+  "explanation": {
+   "meaning_bn": "জঘন্য, ঘৃণ্য",
+   "example": "The vile smell filled the room.",
+   "why_correct": "Vile means extremely unpleasant or morally bad, like despicable.",
+   "why_wrong": [
+    "\"pleasant\" means enjoyable.",
+    "\"mild\" means gentle.",
+    "\"charming\" means delightful."
+   ]
+  }
+ },
+ {
+  "id": "p2_087",
+  "word": "extradite",
+  "type": "meaning",
+  "difficulty": 3,
+  "question": "Which word means to hand over a person accused of a crime to the country where it was committed?",
+  "options": [
+   "exile",
+   "evict",
+   "extradite",
+   "abduct"
+  ],
+  "answerIndex": 2,
+  "explanation": {
+   "meaning_bn": "অপরাধীকে অন্য দেশে হস্তান্তর করা",
+   "example": "The suspect was extradited to face trial.",
+   "why_correct": "To extradite is to send an accused person to another state under a treaty.",
+   "why_wrong": [
+    "\"exile\" means to force someone to live outside the homeland.",
+    "\"evict\" means to remove a tenant from a property.",
+    "\"abduct\" means to take away by force."
+   ]
+  }
+ },
+ {
+  "id": "p2_088",
+  "word": "absurd",
+  "type": "synonym",
+  "difficulty": 2,
+  "question": "Choose the word closest in meaning to 'absurd'.",
+  "options": [
+   "preposterous",
+   "sensible",
+   "plausible",
+   "routine"
+  ],
+  "answerIndex": 0,
+  "explanation": {
+   "meaning_bn": "হাস্যকর, উদ্ভট",
+   "example": "It is absurd to expect results without any effort.",
+   "why_correct": "Absurd means ridiculously unreasonable, like preposterous.",
+   "why_wrong": [
+    "\"sensible\" means reasonable.",
+    "\"plausible\" means believable.",
+    "\"routine\" means ordinary."
+   ]
+  },
+  "note": "Learner note 'ridiculous' is correct; absurd means ridiculous or illogical."
+ },
+ {
+  "id": "p2_089",
+  "word": "dictum",
+  "type": "meaning",
+  "difficulty": 3,
+  "question": "Which word means a short statement expressing a general truth, or an authoritative pronouncement?",
+  "options": [
+   "dilemma",
+   "quirk",
+   "dictum",
+   "tenure"
+  ],
+  "answerIndex": 2,
+  "explanation": {
+   "meaning_bn": "বাণী, উক্তি",
+   "example": "The old dictum 'practice makes perfect' still holds.",
+   "why_correct": "A dictum is a formal statement or a saying that expresses a principle.",
+   "why_wrong": [
+    "\"dilemma\" means a hard choice.",
+    "\"quirk\" means an odd habit.",
+    "\"tenure\" means a term in office."
+   ]
+  }
+ },
+ {
+  "id": "p2_090",
+  "word": "bail",
+  "type": "meaning",
+  "difficulty": 2,
+  "question": "Which word means money paid to release an accused person from custody until the trial?",
+  "options": [
+   "bail",
+   "fine",
+   "bribe",
+   "parole"
+  ],
+  "answerIndex": 0,
+  "explanation": {
+   "meaning_bn": "জামিন",
+   "example": "The court granted him bail.",
+   "why_correct": "Bail is a payment that secures a suspect's temporary release before trial.",
+   "why_wrong": [
+    "\"fine\" is a penalty paid after conviction.",
+    "\"bribe\" is an illegal payment.",
+    "\"parole\" is early release of a convicted prisoner."
+   ]
+  }
+ },
+ {
+  "id": "p2_091",
+  "word": "blot",
+  "type": "collocation",
+  "difficulty": 3,
+  "question": "Which word completes the phrase: 'The scandal was a ____ on the company's reputation'?",
+  "options": [
+   "cue",
+   "grip",
+   "blot",
+   "quirk"
+  ],
+  "answerIndex": 2,
+  "explanation": {
+   "meaning_bn": "কলঙ্ক, দাগ",
+   "example": "Corruption remains a blot on public life.",
+   "why_correct": "A 'blot on' something is a stain on its good name.",
+   "why_wrong": [
+    "\"cue\" is a signal.",
+    "\"grip\" is a firm hold.",
+    "\"quirk\" is an odd habit."
+   ]
+  }
+ },
+ {
+  "id": "p2_092",
+  "word": "incarceration",
+  "type": "fill_blank",
+  "difficulty": 3,
+  "question": "His ____ lasted twelve years before the conviction was overturned.",
+  "options": [
+   "scrutiny",
+   "remorse",
+   "appraisal",
+   "incarceration"
+  ],
+  "answerIndex": 3,
+  "explanation": {
+   "meaning_bn": "কারাবাস, কারারোধ",
+   "example": "Mass incarceration is a social concern.",
+   "why_correct": "Incarceration means the state of being imprisoned.",
+   "why_wrong": [
+    "\"scrutiny\" is close examination.",
+    "\"remorse\" is regret.",
+    "\"appraisal\" is an evaluation."
+   ]
+  }
+ },
+ {
+  "id": "p2_093",
+  "word": "scrutiny",
+  "type": "fill_blank",
+  "difficulty": 3,
+  "question": "The new budget came under intense ____ from opposition MPs.",
+  "options": [
+   "bail",
+   "guise",
+   "scrutiny",
+   "tenure"
+  ],
+  "answerIndex": 2,
+  "explanation": {
+   "meaning_bn": "সূক্ষ্ম পরীক্ষা, নিবিড় যাচাই",
+   "example": "The company's accounts are under public scrutiny.",
+   "why_correct": "Scrutiny is careful and critical examination.",
+   "why_wrong": [
+    "\"bail\" is release before trial.",
+    "\"guise\" is a false appearance.",
+    "\"tenure\" is time in office."
+   ]
+  },
+  "note": "Learner note 'সুবিবেচনা' is off; scrutiny means নিবিড় পরীক্ষা (close examination)."
+ },
+ {
+  "id": "p2_094",
+  "word": "closures",
+  "type": "fill_blank",
+  "difficulty": 2,
+  "question": "Several rural schools face ____ because of falling enrolment.",
+  "options": [
+   "tenures",
+   "cues",
+   "guises",
+   "closures"
+  ],
+  "answerIndex": 3,
+  "explanation": {
+   "meaning_bn": "বন্ধ হয়ে যাওয়া",
+   "example": "Factory closures led to many job losses.",
+   "why_correct": "Closures are instances of a place or business shutting down.",
+   "why_wrong": [
+    "\"tenures\" are terms in office.",
+    "\"cues\" are signals.",
+    "\"guises\" are false appearances."
+   ]
+  }
+ },
+ {
+  "id": "p2_095",
+  "word": "dicey",
+  "type": "fill_blank",
+  "difficulty": 3,
+  "question": "Driving through the flooded road felt ____, so we turned back.",
+  "options": [
+   "neat",
+   "dicey",
+   "trivial",
+   "sincere"
+  ],
+  "answerIndex": 1,
+  "explanation": {
+   "meaning_bn": "ঝুঁকিপূর্ণ, অনিশ্চিত",
+   "example": "The weather looks dicey for the trip.",
+   "why_correct": "Dicey is informal and means risky or uncertain.",
+   "why_wrong": [
+    "\"neat\" means tidy.",
+    "\"trivial\" means unimportant.",
+    "\"sincere\" means genuine."
+   ]
+  },
+  "note": "Learner note 'অনির্ভরযোগ্য' is partial; dicey mainly means risky or uncertain."
+ },
+ {
+  "id": "p2_096",
+  "word": "messy",
+  "type": "fill_blank",
+  "difficulty": 1,
+  "question": "Her desk was so ____ that she could not find her keys.",
+  "options": [
+   "neat",
+   "stern",
+   "messy",
+   "rigid"
+  ],
+  "answerIndex": 2,
+  "explanation": {
+   "meaning_bn": "অগোছালো, নোংরা",
+   "example": "The kitchen was messy after the party.",
+   "why_correct": "Messy means untidy or disordered.",
+   "why_wrong": [
+    "\"neat\" means tidy, the opposite.",
+    "\"stern\" means strict.",
+    "\"rigid\" means stiff."
+   ]
+  },
+  "note": "Learner note 'বিশৃঙ্খল করা' is a verb form; messy is an adjective meaning untidy."
+ },
+ {
+  "id": "p2_097",
+  "word": "snuck",
+  "type": "fill_blank",
+  "difficulty": 2,
+  "question": "The children ____ out of the house while their parents were asleep.",
+  "options": [
+   "snuck",
+   "chased",
+   "sought",
+   "splashed"
+  ],
+  "answerIndex": 0,
+  "explanation": {
+   "meaning_bn": "লুকিয়ে যাওয়া, চুপিসারে ঢোকা/বেরোনো",
+   "example": "He snuck into the cinema without a ticket.",
+   "why_correct": "Snuck is the informal past form of sneak, meaning moved secretly.",
+   "why_wrong": [
+    "\"chased\" means ran after.",
+    "\"sought\" means looked for.",
+    "\"splashed\" means scattered liquid."
+   ]
+  }
+ },
+ {
+  "id": "p2_098",
+  "word": "unprovoked",
+  "type": "fill_blank",
+  "difficulty": 3,
+  "question": "Witnesses described the assault as completely ____; the victim had said nothing to the attacker.",
+  "options": [
+   "retaliatory",
+   "unannounced",
+   "unprovoked",
+   "unnoticed"
+  ],
+  "answerIndex": 2,
+  "explanation": {
+   "meaning_bn": "বিনা উস্কানিতে",
+   "example": "The unprovoked attack surprised everyone.",
+   "why_correct": "Unprovoked means not caused by any earlier action or provocation.",
+   "why_wrong": [
+    "\"retaliatory\" means done in return for an earlier act.",
+    "\"unannounced\" means without warning of arrival.",
+    "\"unnoticed\" means not seen."
+   ]
+  },
+  "note": "Learner note 'অপ্রকাশিত' (unpublished) is wrong; unprovoked means বিনা উসকানিতে."
+ },
+ {
+  "id": "p2_099",
+  "word": "disseminate",
+  "type": "synonym",
+  "difficulty": 3,
+  "question": "Choose the word closest in meaning to 'disseminate'.",
+  "options": [
+   "suppress",
+   "conceal",
+   "circulate",
+   "withhold"
+  ],
+  "answerIndex": 2,
+  "explanation": {
+   "meaning_bn": "ছড়িয়ে দেওয়া, প্রচার করা",
+   "example": "The agency disseminates health information through radio.",
+   "why_correct": "To disseminate is to spread information widely, like circulate.",
+   "why_wrong": [
+    "\"suppress\" means to stop or hide.",
+    "\"conceal\" means to hide.",
+    "\"withhold\" means to keep back."
+   ]
+  }
+ },
+ {
+  "id": "p2_100",
+  "word": "stripped out",
+  "type": "synonym",
+  "difficulty": 3,
+  "question": "Choose the word closest in meaning to 'stripped out' (as in 'details were stripped out of the report').",
+  "options": [
+   "added",
+   "inserted",
+   "removed",
+   "preserved"
+  ],
+  "answerIndex": 2,
+  "explanation": {
+   "meaning_bn": "বাদ দেওয়া, সরিয়ে ফেলা",
+   "example": "All brand names were stripped out of the report.",
+   "why_correct": "Stripped out means taken away completely, i.e. removed.",
+   "why_wrong": [
+    "\"added\" means put in, the opposite.",
+    "\"inserted\" means put in.",
+    "\"preserved\" means kept intact."
+   ]
+  }
+ },
+ {
+  "id": "p2_101",
+  "word": "inadverted",
+  "type": "context",
+  "difficulty": 3,
+  "question": "Which word best fills the gap: 'The file was deleted ____ when she cleared her inbox.'",
+  "options": [
+   "inadvertently",
+   "deliberately",
+   "eagerly",
+   "rigidly"
+  ],
+  "answerIndex": 0,
+  "explanation": {
+   "meaning_bn": "অনিচ্ছাকৃতভাবে",
+   "example": "He inadvertently left the door unlocked.",
+   "why_correct": "Inadvertently means by accident, without intending to.",
+   "why_wrong": [
+    "\"deliberately\" means on purpose, the opposite.",
+    "\"eagerly\" means with enthusiasm.",
+    "\"rigidly\" means stiffly."
+   ]
+  },
+  "note": "'Inadverted' is not standard English; the correct word is 'inadvertent' (adv. 'inadvertently')."
+ },
+ {
+  "id": "p2_102",
+  "word": "adverse",
+  "type": "fill_blank",
+  "difficulty": 3,
+  "question": "The medicine can cause ____ effects such as nausea and dizziness.",
+  "options": [
+   "adverse",
+   "averse",
+   "deliberate",
+   "sincere"
+  ],
+  "answerIndex": 0,
+  "explanation": {
+   "meaning_bn": "প্রতিকূল, ক্ষতিকর",
+   "example": "Adverse weather delayed the flight.",
+   "why_correct": "Adverse means harmful or unfavourable.",
+   "why_wrong": [
+    "\"averse\" means opposed or unwilling, often confused with adverse.",
+    "\"deliberate\" means done on purpose.",
+    "\"sincere\" means genuine."
+   ]
+  }
+ },
+ {
+  "id": "p2_103",
+  "word": "horrifying",
+  "type": "meaning",
+  "difficulty": 2,
+  "question": "Which word describes something that causes intense shock and fear?",
+  "options": [
+   "delightful",
+   "horrifying",
+   "modest",
+   "routine"
+  ],
+  "answerIndex": 1,
+  "explanation": {
+   "meaning_bn": "ভয়াবহ, আতঙ্কজনক",
+   "example": "The horrifying images spread quickly online.",
+   "why_correct": "Horrifying means causing shock and fear.",
+   "why_wrong": [
+    "\"delightful\" means very pleasing.",
+    "\"modest\" means humble.",
+    "\"routine\" means ordinary."
+   ]
+  }
+ },
+ {
+  "id": "p2_104",
+  "word": "retaliate",
+  "type": "meaning",
+  "difficulty": 3,
+  "question": "Which word means to strike back after being attacked or harmed?",
+  "options": [
+   "descend",
+   "compensate",
+   "perceive",
+   "retaliate"
+  ],
+  "answerIndex": 3,
+  "explanation": {
+   "meaning_bn": "প্রতিশোধ নেওয়া",
+   "example": "Do not retaliate when someone insults you.",
+   "why_correct": "To retaliate is to strike back in response to an attack.",
+   "why_wrong": [
+    "\"descend\" means to go down.",
+    "\"compensate\" means to pay back.",
+    "\"perceive\" means to notice."
+   ]
+  }
+ },
+ {
+  "id": "p2_105",
+  "word": "wrath",
+  "type": "synonym",
+  "difficulty": 3,
+  "question": "Choose the word closest in meaning to 'wrath'.",
+  "options": [
+   "fury",
+   "pity",
+   "joy",
+   "calm"
+  ],
+  "answerIndex": 0,
+  "explanation": {
+   "meaning_bn": "রাগ, ক্রোধ",
+   "example": "The storm brought the wrath of nature.",
+   "why_correct": "Wrath is extreme, intense anger, like fury.",
+   "why_wrong": [
+    "\"pity\" means sympathy.",
+    "\"joy\" means happiness.",
+    "\"calm\" means peacefulness."
+   ]
+  }
+ },
+ {
+  "id": "p2_106",
+  "word": "disposal",
+  "type": "fill_blank",
+  "difficulty": 2,
+  "question": "The city is struggling with the safe ____ of hospital waste.",
+  "options": [
+   "appraisal",
+   "scrutiny",
+   "tenure",
+   "disposal"
+  ],
+  "answerIndex": 3,
+  "explanation": {
+   "meaning_bn": "নিষ্পত্তি, অপসারণ",
+   "example": "The disposal of plastic bags is now regulated.",
+   "why_correct": "Disposal is the act of getting rid of something.",
+   "why_wrong": [
+    "\"appraisal\" is an assessment.",
+    "\"scrutiny\" is close examination.",
+    "\"tenure\" is a period in office."
+   ]
+  },
+  "note": "Learner note 'adjustment' is not the usual sense; disposal means getting rid of something, and 'at your disposal' means available to use."
+ },
+ {
+  "id": "p2_107",
+  "word": "quirks",
+  "type": "fill_blank",
+  "difficulty": 2,
+  "question": "Every old house has its own ____, such as doors that stick in the rain.",
+  "options": [
+   "grievances",
+   "closures",
+   "atrocities",
+   "quirks"
+  ],
+  "answerIndex": 3,
+  "explanation": {
+   "meaning_bn": "খামখেয়ালি, বিশেষ বৈশিষ্ট্য",
+   "example": "My grandfather had many odd quirks.",
+   "why_correct": "Quirks are peculiar habits or features.",
+   "why_wrong": [
+    "\"grievances\" are complaints.",
+    "\"closures\" are shutdowns.",
+    "\"atrocities\" are cruel acts."
+   ]
+  }
+ },
+ {
+  "id": "p2_108",
+  "word": "censoring",
+  "type": "meaning",
+  "difficulty": 2,
+  "question": "Which word means removing parts of books, films or news that authorities find objectionable?",
+  "options": [
+   "debunking",
+   "fabricating",
+   "censoring",
+   "disseminating"
+  ],
+  "answerIndex": 2,
+  "explanation": {
+   "meaning_bn": "আপত্তিকর অংশ কেটে বাদ দেওয়া",
+   "example": "The state was criticised for censoring the press.",
+   "why_correct": "Censoring means suppressing material considered unacceptable.",
+   "why_wrong": [
+    "\"debunking\" means exposing something false.",
+    "\"fabricating\" means inventing falsely.",
+    "\"disseminating\" means spreading widely."
+   ]
+  }
+ },
+ {
+  "id": "p2_109",
+  "word": "neat",
+  "type": "synonym",
+  "difficulty": 1,
+  "question": "Choose the word closest in meaning to 'neat' (as in 'a neat room').",
+  "options": [
+   "cluttered",
+   "careless",
+   "orderly",
+   "rowdy"
+  ],
+  "answerIndex": 2,
+  "explanation": {
+   "meaning_bn": "পরিপাটি, গোছানো",
+   "example": "She keeps her notes neat and organised.",
+   "why_correct": "Neat means tidy and in good order, like orderly.",
+   "why_wrong": [
+    "\"cluttered\" means full of untidy things.",
+    "\"careless\" means not taking care.",
+    "\"rowdy\" means noisy and disorderly."
+   ]
+  },
+  "note": "Learner note 'pure' fits only drinks such as 'neat whisky'; the common sense is tidy."
+ },
+ {
+  "id": "p2_110",
+  "word": "chameleon",
+  "type": "context",
+  "difficulty": 3,
+  "question": "Which word best fills the gap: 'He is a political ____, changing his views to suit every audience.'",
+  "options": [
+   "pilgrim",
+   "chameleon",
+   "immigrant",
+   "sovereign"
+  ],
+  "answerIndex": 1,
+  "explanation": {
+   "meaning_bn": "গিরগিটি, বহুরূপী",
+   "example": "A chameleon changes colour to blend in.",
+   "why_correct": "A chameleon is a lizard that changes colour, used for a person who adapts easily.",
+   "why_wrong": [
+    "\"pilgrim\" is a religious traveller.",
+    "\"immigrant\" is someone who moves country.",
+    "\"sovereign\" is a ruler."
+   ]
+  }
+ },
+ {
+  "id": "p2_111",
+  "word": "squiggle",
+  "type": "meaning",
+  "difficulty": 3,
+  "question": "Which word means a short, wavy or curly line drawn quickly?",
+  "options": [
+   "dot",
+   "grid",
+   "blot",
+   "squiggle"
+  ],
+  "answerIndex": 3,
+  "explanation": {
+   "meaning_bn": "আঁকাবাঁকা দাগ",
+   "example": "She drew a squiggle in the margin.",
+   "why_correct": "A squiggle is a wavy, irregular line.",
+   "why_wrong": [
+    "\"dot\" is a tiny round mark.",
+    "\"grid\" is a pattern of crossing lines.",
+    "\"blot\" is an ink stain."
+   ]
+  },
+  "note": "Learner note 'জটিল' (complex) is off; squiggle means আঁকাবাঁকা দাগ."
+ },
+ {
+  "id": "p2_112",
+  "word": "obsolete",
+  "type": "meaning",
+  "difficulty": 2,
+  "question": "Which word describes something no longer used because something newer has replaced it?",
+  "options": [
+   "indigenous",
+   "rampant",
+   "sinister",
+   "obsolete"
+  ],
+  "answerIndex": 3,
+  "explanation": {
+   "meaning_bn": "অপ্রচলিত, অচল",
+   "example": "Typewriters have become obsolete.",
+   "why_correct": "Obsolete means no longer used because something newer exists.",
+   "why_wrong": [
+    "\"indigenous\" means native.",
+    "\"rampant\" means unchecked.",
+    "\"sinister\" means threatening."
+   ]
+  }
+ },
+ {
+  "id": "p2_113",
+  "word": "myopic",
+  "type": "fill_blank",
+  "difficulty": 3,
+  "question": "The company's ____ focus on quarterly profit ignored long-term risks.",
+  "options": [
+   "myopic",
+   "obscure",
+   "stern",
+   "sincere"
+  ],
+  "answerIndex": 0,
+  "explanation": {
+   "meaning_bn": "ক্ষীণদৃষ্টি, অদূরদর্শী",
+   "example": "A myopic policy may harm future generations.",
+   "why_correct": "Myopic means short-sighted, lacking foresight.",
+   "why_wrong": [
+    "\"obscure\" means unclear.",
+    "\"stern\" means strict.",
+    "\"sincere\" means genuine."
+   ]
+  }
+ },
+ {
+  "id": "p2_114",
+  "word": "appraisal",
+  "type": "fill_blank",
+  "difficulty": 3,
+  "question": "The surveyor's ____ valued the house at fifty lakh taka.",
+  "options": [
+   "appraisal",
+   "dictum",
+   "grip",
+   "blot"
+  ],
+  "answerIndex": 0,
+  "explanation": {
+   "meaning_bn": "মূল্যায়ন",
+   "example": "Employees receive an annual performance appraisal.",
+   "why_correct": "Appraisal is a formal assessment of value or quality.",
+   "why_wrong": [
+    "\"dictum\" is an authoritative saying.",
+    "\"grip\" is a tight hold.",
+    "\"blot\" is a stain."
+   ]
+  }
+ },
+ {
+  "id": "p2_115",
+  "word": "delegating",
+  "type": "meaning",
+  "difficulty": 2,
+  "question": "Which word means assigning tasks or authority to other people?",
+  "options": [
+   "confiscating",
+   "retaliating",
+   "delegating",
+   "fabricating"
+  ],
+  "answerIndex": 2,
+  "explanation": {
+   "meaning_bn": "দায়িত্ব অর্পণ করা",
+   "example": "Delegating work saves time and builds trust.",
+   "why_correct": "Delegating means assigning tasks or authority to others.",
+   "why_wrong": [
+    "\"confiscating\" means seizing.",
+    "\"retaliating\" means striking back.",
+    "\"fabricating\" means inventing falsely."
+   ]
+  }
+ },
+ {
+  "id": "p2_116",
+  "word": "exacerbate",
+  "type": "fill_blank",
+  "difficulty": 3,
+  "question": "Heavy rain is likely to ____ the flooding in low-lying areas.",
+  "options": [
+   "alleviate",
+   "uphold",
+   "reveal",
+   "exacerbate"
+  ],
+  "answerIndex": 3,
+  "explanation": {
+   "meaning_bn": "আরও খারাপ করা",
+   "example": "Stress can exacerbate many health problems.",
+   "why_correct": "Exacerbate means to make an existing problem worse.",
+   "why_wrong": [
+    "\"alleviate\" means to reduce.",
+    "\"uphold\" means to support.",
+    "\"reveal\" means to disclose."
+   ]
+  }
+ },
+ {
+  "id": "p2_117",
+  "word": "extradite",
+  "type": "fill_blank",
+  "difficulty": 3,
+  "question": "The two countries signed a treaty allowing them to ____ suspects wanted for serious crimes.",
+  "options": [
+   "chase",
+   "pamper",
+   "extradite",
+   "boast"
+  ],
+  "answerIndex": 2,
+  "explanation": {
+   "meaning_bn": "অপরাধীকে হস্তান্তর করা",
+   "example": "The UK refused to extradite the businessman.",
+   "why_correct": "To extradite is to hand an accused person to another country for trial.",
+   "why_wrong": [
+    "\"chase\" means to run after.",
+    "\"pamper\" means to indulge.",
+    "\"boast\" means to brag."
+   ]
+  }
+ },
+ {
+  "id": "p2_118",
+  "word": "dicey",
+  "type": "synonym",
+  "difficulty": 3,
+  "question": "Choose the word closest in meaning to 'dicey'.",
+  "options": [
+   "reliable",
+   "tidy",
+   "sincere",
+   "risky"
+  ],
+  "answerIndex": 3,
+  "explanation": {
+   "meaning_bn": "ঝুঁকিপূর্ণ",
+   "example": "The plan is dicey, so we need a backup.",
+   "why_correct": "Dicey is informal for risky or uncertain.",
+   "why_wrong": [
+    "\"reliable\" means dependable.",
+    "\"tidy\" means neat.",
+    "\"sincere\" means genuine."
+   ]
+  }
+ },
+ {
+  "id": "p2_119",
+  "word": "malevolent",
+  "type": "antonym",
+  "difficulty": 3,
+  "question": "Choose the word most nearly opposite in meaning to 'malevolent'.",
+  "options": [
+   "sinister",
+   "benevolent",
+   "vile",
+   "spiteful"
+  ],
+  "answerIndex": 1,
+  "explanation": {
+   "meaning_bn": "অনিষ্টকামী",
+   "example": "The benevolent donor funded the school.",
+   "why_correct": "Malevolent means wishing harm; benevolent means wishing good.",
+   "why_wrong": [
+    "\"sinister\" means threatening, similar to malevolent.",
+    "\"vile\" means wicked, similar to malevolent.",
+    "\"spiteful\" means wanting to hurt, similar to malevolent."
+   ]
+  }
+ },
+ {
+  "id": "p2_120",
+  "word": "myopic",
+  "type": "synonym",
+  "difficulty": 3,
+  "question": "Choose the word closest in meaning to 'myopic' (figurative sense).",
+  "options": [
+   "far-sighted",
+   "visionary",
+   "thorough",
+   "short-sighted"
+  ],
+  "answerIndex": 3,
+  "explanation": {
+   "meaning_bn": "অদূরদর্শী",
+   "example": "Cutting the training budget was a myopic choice.",
+   "why_correct": "Figuratively, myopic means lacking foresight, i.e. short-sighted.",
+   "why_wrong": [
+    "\"far-sighted\" means planning for the future, the opposite.",
+    "\"visionary\" means having imaginative foresight.",
+    "\"thorough\" means complete and careful."
+   ]
+  }
+ },
+ {
+  "id": "p2_121",
+  "word": "hypocrisy",
+  "type": "fill_blank",
+  "difficulty": 2,
+  "question": "Critics accused the senator of ____ for lecturing others about honesty while hiding his own debts.",
+  "options": [
+   "remorse",
+   "tenure",
+   "wrath",
+   "hypocrisy"
+  ],
+  "answerIndex": 3,
+  "explanation": {
+   "meaning_bn": "ভণ্ডামি",
+   "example": "It is hypocrisy to demand rules you ignore yourself.",
+   "why_correct": "Hypocrisy is pretending to hold standards you do not follow.",
+   "why_wrong": [
+    "\"remorse\" means regret.",
+    "\"tenure\" means time in office.",
+    "\"wrath\" means fury."
+   ]
+  }
+ },
+ {
+  "id": "p2_122",
+  "word": "dissent",
+  "type": "antonym",
+  "difficulty": 3,
+  "question": "Choose the word most nearly opposite in meaning to the noun 'dissent'.",
+  "options": [
+   "protest",
+   "objection",
+   "defiance",
+   "assent"
+  ],
+  "answerIndex": 3,
+  "explanation": {
+   "meaning_bn": "মতবিরোধ",
+   "example": "The proposal passed with no dissent.",
+   "why_correct": "Dissent is disagreement; assent is agreement.",
+   "why_wrong": [
+    "\"protest\" is a form of disagreement, similar to dissent.",
+    "\"objection\" is a form of disagreement, similar.",
+    "\"defiance\" is open refusal to obey, similar."
+   ]
+  }
+ },
+ {
+  "id": "p2_123",
+  "word": "guise",
+  "type": "collocation",
+  "difficulty": 3,
+  "question": "Which word completes the phrase: 'Under the ____ of friendship, he spied on his colleagues'?",
+  "options": [
+   "cue",
+   "grip",
+   "guise",
+   "blot"
+  ],
+  "answerIndex": 2,
+  "explanation": {
+   "meaning_bn": "ছদ্মবেশ",
+   "example": "The thief entered under the guise of a delivery man.",
+   "why_correct": "'Under the guise of' means pretending to be something else.",
+   "why_wrong": [
+    "\"cue\" is a signal.",
+    "\"grip\" is a firm hold.",
+    "\"blot\" is a stain."
+   ]
+  }
+ },
+ {
+  "id": "p2_124",
+  "word": "obscure",
+  "type": "synonym",
+  "difficulty": 3,
+  "question": "Choose the word closest in meaning to 'obscure' (adjective, as in 'an obscure message').",
+  "options": [
+   "famous",
+   "blatant",
+   "vivid",
+   "unclear"
+  ],
+  "answerIndex": 3,
+  "explanation": {
+   "meaning_bn": "অস্পষ্ট",
+   "example": "The instructions were obscure.",
+   "why_correct": "Obscure can mean not clear or hard to understand.",
+   "why_wrong": [
+    "\"famous\" means well known.",
+    "\"blatant\" means obvious.",
+    "\"vivid\" means bright and clear."
+   ]
+  }
+ },
+ {
+  "id": "p2_125",
+  "word": "collateral",
+  "type": "meaning",
+  "difficulty": 3,
+  "question": "Which word means something valuable pledged to a lender as security for a loan?",
+  "options": [
+   "bail",
+   "collateral",
+   "tenure",
+   "dividend"
+  ],
+  "answerIndex": 1,
+  "explanation": {
+   "meaning_bn": "জামানত",
+   "example": "The house served as collateral for the loan.",
+   "why_correct": "Collateral is an asset a borrower pledges to a lender as security.",
+   "why_wrong": [
+    "\"bail\" is money paid for release before trial.",
+    "\"tenure\" is a period in office.",
+    "\"dividend\" is a share of profit paid to shareholders."
+   ]
+  }
+ }
+]

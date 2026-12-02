@@ -1,0 +1,3013 @@
+[
+ {
+  "id": "p4_001",
+  "word": "pledge",
+  "type": "fill_blank",
+  "difficulty": 1,
+  "question": "The company made a public ____ to cut its carbon emissions by half before 2035.",
+  "options": [
+   "rumour",
+   "loophole",
+   "verdict",
+   "pledge"
+  ],
+  "answerIndex": 3,
+  "explanation": {
+   "meaning_bn": "অঙ্গীকার",
+   "example": "The minister made a pledge to build ten new schools.",
+   "why_correct": "A pledge is a serious promise or commitment.",
+   "why_wrong": [
+    "A rumour is unverified gossip, not a commitment.",
+    "A loophole is a gap in a rule.",
+    "A verdict is a court's decision."
+   ]
+  }
+ },
+ {
+  "id": "p4_002",
+  "word": "errant",
+  "type": "meaning",
+  "difficulty": 2,
+  "question": "Which word means 'straying from the proper course; behaving wrongly'?",
+  "options": [
+   "prudent",
+   "errant",
+   "cosy",
+   "ample"
+  ],
+  "answerIndex": 1,
+  "explanation": {
+   "meaning_bn": "ভ্রান্ত, পথভ্রষ্ট",
+   "example": "The coach disciplined an errant player who skipped training.",
+   "why_correct": "Errant describes someone or something that strays or errs.",
+   "why_wrong": [
+    "Prudent means wise and careful.",
+    "Cosy means warm and comfortable.",
+    "Ample means more than enough."
+   ]
+  }
+ },
+ {
+  "id": "p4_003",
+  "word": "undermine",
+  "type": "synonym",
+  "difficulty": 2,
+  "question": "Which word is closest in meaning to 'undermine'?",
+  "options": [
+   "reinforce",
+   "reward",
+   "announce",
+   "weaken"
+  ],
+  "answerIndex": 3,
+  "explanation": {
+   "meaning_bn": "দুর্বল করা",
+   "example": "Constant rumours can undermine trust in a leader.",
+   "why_correct": "To undermine is to weaken gradually or secretly.",
+   "why_wrong": [
+    "Reinforce means to strengthen, the opposite.",
+    "Reward means to give a prize or benefit.",
+    "Announce means to make publicly known."
+   ]
+  }
+ },
+ {
+  "id": "p4_004",
+  "word": "screwed up",
+  "type": "context",
+  "difficulty": 1,
+  "question": "If a colleague says, 'I really screwed up the presentation,' what does she mean?",
+  "options": [
+   "She delivered it brilliantly.",
+   "She postponed it to next week.",
+   "She made a bad mistake with it.",
+   "She asked someone else to give it."
+  ],
+  "answerIndex": 2,
+  "explanation": {
+   "meaning_bn": "ভুল করা, গড়বড় করা",
+   "example": "I screwed up my exam by misreading the question.",
+   "why_correct": "'Screw up' is informal for making a serious mistake.",
+   "why_wrong": [
+    "That would be the opposite meaning.",
+    "Postponing is unrelated to the idiom.",
+    "Delegating is unrelated to the idiom."
+   ]
+  }
+ },
+ {
+  "id": "p4_005",
+  "word": "delegation",
+  "type": "fill_blank",
+  "difficulty": 1,
+  "question": "A ____ from the ministry visited the flood-hit district to assess the damage.",
+  "options": [
+   "confrontation",
+   "testimony",
+   "detention",
+   "delegation"
+  ],
+  "answerIndex": 3,
+  "explanation": {
+   "meaning_bn": "প্রতিনিধি দল",
+   "example": "A trade delegation arrived in Dhaka on Monday.",
+   "why_correct": "A delegation is a group sent to represent others.",
+   "why_wrong": [
+    "A confrontation is an angry clash.",
+    "Testimony is a witness's statement.",
+    "Detention is being held in custody."
+   ]
+  }
+ },
+ {
+  "id": "p4_006",
+  "word": "retaliation",
+  "type": "meaning",
+  "difficulty": 2,
+  "question": "Which word refers to harming someone in return for harm they caused you?",
+  "options": [
+   "cohesion",
+   "respite",
+   "retaliation",
+   "perception"
+  ],
+  "answerIndex": 2,
+  "explanation": {
+   "meaning_bn": "প্রতিশোধ",
+   "example": "The country feared retaliation after the sanctions.",
+   "why_correct": "Retaliation is revenge or a counter-attack.",
+   "why_wrong": [
+    "Cohesion is unity.",
+    "Respite is a short rest.",
+    "Perception is the way something is understood."
+   ]
+  }
+ },
+ {
+  "id": "p4_007",
+  "word": "devise",
+  "type": "fill_blank",
+  "difficulty": 1,
+  "question": "Engineers worked overnight to ____ a cheaper way of purifying water.",
+  "options": [
+   "evade",
+   "retain",
+   "meddle",
+   "devise"
+  ],
+  "answerIndex": 3,
+  "explanation": {
+   "meaning_bn": "উদ্ভাবন করা",
+   "example": "She devised a simple system to track expenses.",
+   "why_correct": "Devise means to invent or plan something.",
+   "why_wrong": [
+    "Evade means to avoid.",
+    "Retain means to keep.",
+    "Meddle means to interfere."
+   ]
+  }
+ },
+ {
+  "id": "p4_008",
+  "word": "inevitable",
+  "type": "antonym",
+  "difficulty": 2,
+  "question": "Which word is opposite in meaning to 'inevitable'?",
+  "options": [
+   "unavoidable",
+   "certain",
+   "avoidable",
+   "imminent"
+  ],
+  "answerIndex": 2,
+  "explanation": {
+   "meaning_bn": "অনিবার্য",
+   "example": "With such heavy rain, flooding seemed inevitable.",
+   "why_correct": "Avoidable means able to be prevented, the opposite of inevitable.",
+   "why_wrong": [
+    "Unavoidable is a synonym.",
+    "Certain is close in meaning, not opposite.",
+    "Imminent means about to happen."
+   ]
+  }
+ },
+ {
+  "id": "p4_009",
+  "word": "emotionally bruised",
+  "type": "meaning",
+  "difficulty": 2,
+  "question": "After the harsh feedback, she felt emotionally bruised. This means she felt ____.",
+  "options": [
+   "hurt and sensitive",
+   "physically injured",
+   "relieved and calm",
+   "angry and violent"
+  ],
+  "answerIndex": 0,
+  "explanation": {
+   "meaning_bn": "মানসিকভাবে আঘাতপ্রাপ্ত",
+   "example": "He was emotionally bruised after the break-up.",
+   "why_correct": "'Bruised' is used figuratively for hurt feelings.",
+   "why_wrong": [
+    "The injury is emotional, not physical.",
+    "Relief is the opposite feeling.",
+    "Anger is not what the phrase implies."
+   ]
+  }
+ },
+ {
+  "id": "p4_010",
+  "word": "pumped",
+  "type": "fill_blank",
+  "difficulty": 1,
+  "question": "The whole team was ____ before the final match and could hardly sit still.",
+  "options": [
+   "pumped",
+   "groggy",
+   "standoffish",
+   "downbeat"
+  ],
+  "answerIndex": 0,
+  "explanation": {
+   "meaning_bn": "উত্তেজিত, উদ্দীপ্ত",
+   "example": "I'm so pumped for the concert tonight!",
+   "why_correct": "Pumped means very excited and energised.",
+   "why_wrong": [
+    "Groggy means weak or dizzy.",
+    "Standoffish means cold and distant.",
+    "Downbeat means gloomy."
+   ]
+  }
+ },
+ {
+  "id": "p4_011",
+  "word": "nitty gritty",
+  "type": "meaning",
+  "difficulty": 2,
+  "question": "What does 'the nitty-gritty' of a contract refer to?",
+  "options": [
+   "the basic practical details",
+   "its final signature page",
+   "a minor typing error",
+   "its legal penalty"
+  ],
+  "answerIndex": 0,
+  "explanation": {
+   "meaning_bn": "আসল ব্যাপার, খুঁটিনাটি",
+   "example": "Let's skip the intro and get down to the nitty-gritty.",
+   "why_correct": "The nitty-gritty is the essential, practical detail of a matter.",
+   "why_wrong": [
+    "A signature page is just one part.",
+    "A typo is not the core detail.",
+    "Penalties are only one element."
+   ]
+  }
+ },
+ {
+  "id": "p4_012",
+  "word": "confrontation",
+  "type": "fill_blank",
+  "difficulty": 1,
+  "question": "The meeting ended in an angry ____ between the two managers.",
+  "options": [
+   "delegation",
+   "mobilisation",
+   "cohesion",
+   "confrontation"
+  ],
+  "answerIndex": 3,
+  "explanation": {
+   "meaning_bn": "সংঘাত, মুখোমুখি বিবাদ",
+   "example": "The protest led to a tense confrontation with police.",
+   "why_correct": "A confrontation is a hostile face-to-face clash.",
+   "why_wrong": [
+    "A delegation is a group of representatives.",
+    "Mobilisation is gathering people or resources.",
+    "Cohesion is unity."
+   ]
+  }
+ },
+ {
+  "id": "p4_013",
+  "word": "bummer",
+  "type": "tone",
+  "difficulty": 1,
+  "question": "If a friend says 'Oh, what a bummer!' on hearing your trip is cancelled, the tone is one of ____.",
+  "options": [
+   "sympathy about a disappointment",
+   "excitement",
+   "anger at you",
+   "indifference"
+  ],
+  "answerIndex": 0,
+  "explanation": {
+   "meaning_bn": "হতাশাজনক ব্যাপার",
+   "example": "It's a bummer that the match got rained out.",
+   "why_correct": "'Bummer' is informal for a disappointing situation.",
+   "why_wrong": [
+    "Excitement does not fit a cancellation.",
+    "The comment is not aimed at you.",
+    "It expresses concern, not indifference."
+   ]
+  },
+  "note": "Learner's note 'ধাক্কাধাক্কি' is wrong; bummer means a disappointing or unlucky thing."
+ },
+ {
+  "id": "p4_014",
+  "word": "sibling rivalry",
+  "type": "context",
+  "difficulty": 1,
+  "question": "Which situation is an example of 'sibling rivalry'?",
+  "options": [
+   "Two firms merge into one company.",
+   "Two brothers constantly compete for their parents' attention.",
+   "Two friends plan a holiday together.",
+   "Two neighbours share a garden."
+  ],
+  "answerIndex": 1,
+  "explanation": {
+   "meaning_bn": "ভাইবোনের প্রতিদ্বন্দ্বিতা",
+   "example": "Their sibling rivalry began over a single toy.",
+   "why_correct": "Sibling rivalry is competition between brothers and sisters.",
+   "why_wrong": [
+    "A merger is not rivalry.",
+    "Planning together is cooperation.",
+    "Sharing is cooperation, not competition."
+   ]
+  }
+ },
+ {
+  "id": "p4_015",
+  "word": "adamant",
+  "type": "fill_blank",
+  "difficulty": 2,
+  "question": "Despite repeated pleas, he was ____ in his refusal to apologise.",
+  "options": [
+   "flexible",
+   "adamant",
+   "tentative",
+   "lenient"
+  ],
+  "answerIndex": 1,
+  "explanation": {
+   "meaning_bn": "অনমনীয়, অটল",
+   "example": "She was adamant that she would not sell the house.",
+   "why_correct": "Adamant means refusing to change one's mind.",
+   "why_wrong": [
+    "Flexible is the opposite.",
+    "Tentative means uncertain.",
+    "Lenient means not strict."
+   ]
+  }
+ },
+ {
+  "id": "p4_016",
+  "word": "ironic",
+  "type": "meaning",
+  "difficulty": 2,
+  "question": "Which best describes an 'ironic' situation, such as a fire station burning down?",
+  "options": [
+   "The outcome is very sad but predictable.",
+   "The outcome is the opposite of what one would expect.",
+   "The outcome was carefully planned.",
+   "The outcome is lucky for everyone."
+  ],
+  "answerIndex": 1,
+  "explanation": {
+   "meaning_bn": "বিদ্রূপাত্মক, বিপরীত ফলের",
+   "example": "It is ironic that the doctor fell ill the day of the health fair.",
+   "why_correct": "Irony is when events turn out opposite to expectations.",
+   "why_wrong": [
+    "Predictable sadness is not irony.",
+    "Irony is not about planning.",
+    "Luck is not the point of irony."
+   ]
+  },
+  "note": "'হাস্যকর' is only partly right; ironic means contrary to expectation, not simply funny."
+ },
+ {
+  "id": "p4_017",
+  "word": "bumpy",
+  "type": "meaning",
+  "difficulty": 1,
+  "question": "Which describes a 'bumpy' road?",
+  "options": [
+   "Freshly paved and smooth",
+   "Narrow and winding",
+   "Steep and icy",
+   "Uneven, with lumps and holes"
+  ],
+  "answerIndex": 3,
+  "explanation": {
+   "meaning_bn": "অসমতল, ঝাঁকুনিপূর্ণ",
+   "example": "The bus ride over the bumpy road made me dizzy.",
+   "why_correct": "Bumpy means having an uneven, rough surface.",
+   "why_wrong": [
+    "Smooth is the opposite.",
+    "Narrow roads need not be bumpy.",
+    "Steep and icy is a different hazard."
+   ]
+  }
+ },
+ {
+  "id": "p4_018",
+  "word": "curate",
+  "type": "meaning",
+  "difficulty": 3,
+  "question": "In the sentence 'She curates the museum's photography exhibits', what does 'curate' mean?",
+  "options": [
+   "select, organise and present content",
+   "repair damaged objects",
+   "sell items to collectors",
+   "remove errors from a text"
+  ],
+  "answerIndex": 0,
+  "explanation": {
+   "meaning_bn": "বাছাই ও সাজিয়ে উপস্থাপন করা",
+   "example": "He curates a weekly playlist for his followers.",
+   "why_correct": "To curate is to select and organise items or content for presentation.",
+   "why_wrong": [
+    "Repairing is conservation, not curating.",
+    "Selling is not curating.",
+    "Removing errors is editing."
+   ]
+  },
+  "note": "Learner's 'filter' is too narrow; curate = select and organise with care."
+ },
+ {
+  "id": "p4_019",
+  "word": "fate",
+  "type": "fill_blank",
+  "difficulty": 1,
+  "question": "Nobody knows what ____ awaits the stranded sailors.",
+  "options": [
+   "trait",
+   "fate",
+   "clout",
+   "surge"
+  ],
+  "answerIndex": 1,
+  "explanation": {
+   "meaning_bn": "ভাগ্য, নিয়তি",
+   "example": "He accepted his fate with a calm smile.",
+   "why_correct": "Fate is the course of events beyond one's control.",
+   "why_wrong": [
+    "A trait is a characteristic.",
+    "Clout is influence.",
+    "A surge is a sudden increase."
+   ]
+  }
+ },
+ {
+  "id": "p4_020",
+  "word": "scramble",
+  "type": "fill_blank",
+  "difficulty": 1,
+  "question": "There was a mad ____ for the last few tickets.",
+  "options": [
+   "scramble",
+   "respite",
+   "testimony",
+   "conduit"
+  ],
+  "answerIndex": 0,
+  "explanation": {
+   "meaning_bn": "হুড়োহুড়ি",
+   "example": "A scramble broke out when the doors opened.",
+   "why_correct": "A scramble is a hurried, disorderly rush.",
+   "why_wrong": [
+    "Respite is a short rest.",
+    "Testimony is a formal statement.",
+    "A conduit is a channel."
+   ]
+  }
+ },
+ {
+  "id": "p4_021",
+  "word": "unprecedented",
+  "type": "meaning",
+  "difficulty": 2,
+  "question": "Which word describes something that has never happened or been known before?",
+  "options": [
+   "inevitable",
+   "ironic",
+   "unprecedented",
+   "errant"
+  ],
+  "answerIndex": 2,
+  "explanation": {
+   "meaning_bn": "অভূতপূর্ব",
+   "example": "The floods caused unprecedented damage.",
+   "why_correct": "Unprecedented means without earlier example.",
+   "why_wrong": [
+    "Inevitable means certain to happen.",
+    "Ironic means contrary to expectation.",
+    "Errant means straying."
+   ]
+  },
+  "note": "Learner's 'amazing' is not the meaning; unprecedented means never seen before."
+ },
+ {
+  "id": "p4_022",
+  "word": "digress",
+  "type": "fill_blank",
+  "difficulty": 2,
+  "question": "The lecturer began to ____ from the topic and told a story about his dog.",
+  "options": [
+   "devise",
+   "digress",
+   "embark",
+   "erupt"
+  ],
+  "answerIndex": 1,
+  "explanation": {
+   "meaning_bn": "প্রসঙ্গ থেকে সরে যাওয়া",
+   "example": "Sorry, I digressed; back to the main point.",
+   "why_correct": "To digress is to stray from the main subject.",
+   "why_wrong": [
+    "Devise means to plan.",
+    "Embark means to start a journey.",
+    "Erupt means to burst out."
+   ]
+  }
+ },
+ {
+  "id": "p4_023",
+  "word": "spell out",
+  "type": "fill_blank",
+  "difficulty": 2,
+  "question": "Could you ____ the instructions step by step so nobody is confused?",
+  "options": [
+   "set off",
+   "spell out",
+   "roll out",
+   "fade out"
+  ],
+  "answerIndex": 1,
+  "explanation": {
+   "meaning_bn": "সহজ করে বুঝিয়ে দেওয়া",
+   "example": "Let me spell out the plan clearly.",
+   "why_correct": "To spell out is to explain something in clear detail.",
+   "why_wrong": [
+    "Set off means to start a journey.",
+    "Roll out means to launch.",
+    "Fade out means to disappear gradually."
+   ]
+  }
+ },
+ {
+  "id": "p4_024",
+  "word": "strike it rich",
+  "type": "meaning",
+  "difficulty": 2,
+  "question": "If the founders 'struck it rich' after selling their app, they ____.",
+  "options": [
+   "suddenly became very wealthy",
+   "lost all their savings",
+   "retired early by choice",
+   "won a legal case"
+  ],
+  "answerIndex": 0,
+  "explanation": {
+   "meaning_bn": "হঠাৎ ধনী হওয়া",
+   "example": "He struck it rich when oil was found on his land.",
+   "why_correct": "'Strike it rich' means to suddenly gain a lot of money.",
+   "why_wrong": [
+    "That would be the opposite.",
+    "Retirement is not implied.",
+    "Legal wins are not implied."
+   ]
+  }
+ },
+ {
+  "id": "p4_025",
+  "word": "on a whim",
+  "type": "fill_blank",
+  "difficulty": 1,
+  "question": "They booked a trip to Cox's Bazar ____, without any planning.",
+  "options": [
+   "in advance",
+   "by schedule",
+   "on a whim",
+   "under oath"
+  ],
+  "answerIndex": 2,
+  "explanation": {
+   "meaning_bn": "হঠাৎ খেয়ালের বশে",
+   "example": "I bought the guitar on a whim.",
+   "why_correct": "'On a whim' means from a sudden impulse.",
+   "why_wrong": [
+    "In advance is the opposite of unplanned.",
+    "By schedule implies planning.",
+    "Under oath is a legal phrase."
+   ]
+  }
+ },
+ {
+  "id": "p4_026",
+  "word": "hit the jackpot",
+  "type": "context",
+  "difficulty": 2,
+  "question": "Which situation could be described as 'hitting the jackpot'?",
+  "options": [
+   "A student carefully revises for ten years.",
+   "A shop owner unexpectedly lands a hugely profitable deal.",
+   "A worker loses his job after a mistake.",
+   "A driver is stuck in traffic."
+  ],
+  "answerIndex": 1,
+  "explanation": {
+   "meaning_bn": "বড় সুযোগ পাওয়া, দাঁও মারা",
+   "example": "She hit the jackpot when a famous chef ordered her pickles.",
+   "why_correct": "To hit the jackpot is to gain a big, unexpected success.",
+   "why_wrong": [
+    "Careful revision is not sudden luck.",
+    "Losing a job is the opposite.",
+    "Traffic is not a stroke of luck."
+   ]
+  }
+ },
+ {
+  "id": "p4_027",
+  "word": "dull",
+  "type": "antonym",
+  "difficulty": 1,
+  "question": "Which word is opposite in meaning to 'dull' in 'a dull colour'?",
+  "options": [
+   "vivid",
+   "faded",
+   "muted",
+   "drab"
+  ],
+  "answerIndex": 0,
+  "explanation": {
+   "meaning_bn": "নিস্তেজ, ম্লান",
+   "example": "The dull sky made the day feel gloomy.",
+   "why_correct": "Vivid means bright and intense, opposite of dull.",
+   "why_wrong": [
+    "Faded is similar to dull.",
+    "Muted is similar to dull.",
+    "Drab is similar to dull."
+   ]
+  }
+ },
+ {
+  "id": "p4_028",
+  "word": "stark",
+  "type": "fill_blank",
+  "difficulty": 2,
+  "question": "The report paints a ____ picture of poverty in the region.",
+  "options": [
+   "stark",
+   "cosy",
+   "spectacular",
+   "ample"
+  ],
+  "answerIndex": 0,
+  "explanation": {
+   "meaning_bn": "কঠোর, নগ্ন",
+   "example": "There is a stark contrast between rich and poor areas.",
+   "why_correct": "Stark means harsh and unsoftened.",
+   "why_wrong": [
+    "Cosy suggests comfort.",
+    "Spectacular suggests something impressive.",
+    "Ample means plentiful."
+   ]
+  }
+ },
+ {
+  "id": "p4_029",
+  "word": "well-off",
+  "type": "synonym",
+  "difficulty": 1,
+  "question": "Which is closest in meaning to 'well-off'?",
+  "options": [
+   "destitute",
+   "stingy",
+   "frugal",
+   "prosperous"
+  ],
+  "answerIndex": 3,
+  "explanation": {
+   "meaning_bn": "সচ্ছল",
+   "example": "They are a well-off family with two cars.",
+   "why_correct": "Prosperous means financially comfortable.",
+   "why_wrong": [
+    "Destitute means extremely poor.",
+    "Stingy means unwilling to spend.",
+    "Frugal means careful with money."
+   ]
+  }
+ },
+ {
+  "id": "p4_030",
+  "word": "affluent",
+  "type": "antonym",
+  "difficulty": 2,
+  "question": "Which word is opposite in meaning to 'affluent'?",
+  "options": [
+   "thriving",
+   "opulent",
+   "impoverished",
+   "comfortable"
+  ],
+  "answerIndex": 2,
+  "explanation": {
+   "meaning_bn": "সমৃদ্ধ, বিত্তশালী",
+   "example": "He grew up in an affluent neighbourhood.",
+   "why_correct": "Impoverished means made poor; affluent means wealthy.",
+   "why_wrong": [
+    "Thriving means doing very well.",
+    "Opulent means richly luxurious.",
+    "Comfortable can mean well-off."
+   ]
+  }
+ },
+ {
+  "id": "p4_031",
+  "word": "snoring",
+  "type": "fill_blank",
+  "difficulty": 1,
+  "question": "Her husband's loud ____ kept her awake all night.",
+  "options": [
+   "sneezing",
+   "yawning",
+   "sighing",
+   "snoring"
+  ],
+  "answerIndex": 3,
+  "explanation": {
+   "meaning_bn": "নাক ডাকা",
+   "example": "His snoring echoed through the thin walls.",
+   "why_correct": "Snoring is noisy breathing during sleep.",
+   "why_wrong": [
+    "Sneezing is brief and sudden.",
+    "Yawning is quiet.",
+    "Sighing is a single breath."
+   ]
+  }
+ },
+ {
+  "id": "p4_032",
+  "word": "arsenal",
+  "type": "fill_blank",
+  "difficulty": 2,
+  "question": "The army displayed its growing ____ of missiles and drones.",
+  "options": [
+   "arsenal",
+   "conduit",
+   "delegation",
+   "detention"
+  ],
+  "answerIndex": 0,
+  "explanation": {
+   "meaning_bn": "অস্ত্রভাণ্ডার",
+   "example": "The rebels seized a large arsenal.",
+   "why_correct": "An arsenal is a store of weapons.",
+   "why_wrong": [
+    "A conduit is a channel.",
+    "A delegation is a group of representatives.",
+    "Detention is custody."
+   ]
+  }
+ },
+ {
+  "id": "p4_033",
+  "word": "anticipate",
+  "type": "fill_blank",
+  "difficulty": 2,
+  "question": "Analysts ____ that fuel prices will rise next quarter.",
+  "options": [
+   "devise",
+   "replenish",
+   "anticipate",
+   "digress"
+  ],
+  "answerIndex": 2,
+  "explanation": {
+   "meaning_bn": "আগে থেকে আশা বা অনুমান করা",
+   "example": "We anticipate heavy traffic on Friday.",
+   "why_correct": "Anticipate means to expect or foresee.",
+   "why_wrong": [
+    "Devise means to invent.",
+    "Replenish means to refill.",
+    "Digress means to stray from the topic."
+   ]
+  },
+  "note": "Learner's 'infer' is different; anticipate means expect or foresee."
+ },
+ {
+  "id": "p4_034",
+  "word": "pervasive",
+  "type": "meaning",
+  "difficulty": 2,
+  "question": "Which word describes something that spreads through every part of a place or society?",
+  "options": [
+   "cramped",
+   "errant",
+   "pervasive",
+   "adamant"
+  ],
+  "answerIndex": 2,
+  "explanation": {
+   "meaning_bn": "ব্যাপক, সর্বব্যাপী",
+   "example": "Corruption was pervasive in the old system.",
+   "why_correct": "Pervasive means present everywhere.",
+   "why_wrong": [
+    "Cramped means lacking space.",
+    "Errant means straying.",
+    "Adamant means unyielding."
+   ]
+  }
+ },
+ {
+  "id": "p4_035",
+  "word": "cramped",
+  "type": "synonym",
+  "difficulty": 2,
+  "question": "Which word is closest in meaning to 'cramped'?",
+  "options": [
+   "spacious",
+   "ample",
+   "confined",
+   "tranquil"
+  ],
+  "answerIndex": 2,
+  "explanation": {
+   "meaning_bn": "সংকীর্ণ, ঠাসাঠাসি",
+   "example": "Six people lived in a cramped flat.",
+   "why_correct": "Cramped means too small and restricted in space.",
+   "why_wrong": [
+    "Spacious is the opposite.",
+    "Ample means plentiful.",
+    "Tranquil means peaceful."
+   ]
+  }
+ },
+ {
+  "id": "p4_036",
+  "word": "conduit",
+  "type": "fill_blank",
+  "difficulty": 3,
+  "question": "The charity acts as a ____ between donors and villages in need.",
+  "options": [
+   "arsenal",
+   "conduit",
+   "trait",
+   "clout"
+  ],
+  "answerIndex": 1,
+  "explanation": {
+   "meaning_bn": "মাধ্যম, প্রণালী",
+   "example": "The agency is a conduit for foreign aid.",
+   "why_correct": "A conduit is a channel through which something passes.",
+   "why_wrong": [
+    "An arsenal is a store of weapons.",
+    "A trait is a characteristic.",
+    "Clout is influence."
+   ]
+  }
+ },
+ {
+  "id": "p4_037",
+  "word": "cosy",
+  "type": "meaning",
+  "difficulty": 1,
+  "question": "Which word best describes a small, warm room that feels comfortable?",
+  "options": [
+   "stark",
+   "cramped",
+   "cosy",
+   "dull"
+  ],
+  "answerIndex": 2,
+  "explanation": {
+   "meaning_bn": "আরামদায়ক",
+   "example": "We spent a cosy evening by the fire.",
+   "why_correct": "Cosy means warm, snug and comfortable.",
+   "why_wrong": [
+    "Stark means bare and harsh.",
+    "Cramped means uncomfortably small.",
+    "Dull means boring."
+   ]
+  }
+ },
+ {
+  "id": "p4_038",
+  "word": "cohesion",
+  "type": "fill_blank",
+  "difficulty": 2,
+  "question": "Shared goals improved team ____ and reduced conflict.",
+  "options": [
+   "retaliation",
+   "confrontation",
+   "cohesion",
+   "tribulation"
+  ],
+  "answerIndex": 2,
+  "explanation": {
+   "meaning_bn": "একতা, সংহতি",
+   "example": "Social cohesion is vital in diverse cities.",
+   "why_correct": "Cohesion is the state of sticking together.",
+   "why_wrong": [
+    "Retaliation is revenge.",
+    "Confrontation is a clash.",
+    "Tribulation is suffering."
+   ]
+  }
+ },
+ {
+  "id": "p4_039",
+  "word": "eclectic",
+  "type": "fill_blank",
+  "difficulty": 3,
+  "question": "Her taste in music is ____, ranging from jazz to folk to hip-hop.",
+  "options": [
+   "narrow",
+   "uniform",
+   "eclectic",
+   "predictable"
+  ],
+  "answerIndex": 2,
+  "explanation": {
+   "meaning_bn": "বিচিত্র উৎস থেকে নেওয়া",
+   "example": "The cafe has an eclectic mix of furniture.",
+   "why_correct": "Eclectic means drawing from many different sources.",
+   "why_wrong": [
+    "Narrow is the opposite.",
+    "Uniform means all the same.",
+    "Predictable does not fit a wide range."
+   ]
+  },
+  "note": "Learner's 'বহুমুখী' (versatile) is close; eclectic = drawing from diverse styles or sources."
+ },
+ {
+  "id": "p4_040",
+  "word": "replenished",
+  "type": "fill_blank",
+  "difficulty": 2,
+  "question": "After the flood, the relief camp's food stocks were quickly ____.",
+  "options": [
+   "digressed",
+   "undermined",
+   "evaded",
+   "replenished"
+  ],
+  "answerIndex": 3,
+  "explanation": {
+   "meaning_bn": "পুনরায় পূরণ করা",
+   "example": "The shelves were replenished every morning.",
+   "why_correct": "Replenished means filled up again.",
+   "why_wrong": [
+    "Digressed means strayed from a topic.",
+    "Undermined means weakened.",
+    "Evaded means avoided."
+   ]
+  }
+ },
+ {
+  "id": "p4_041",
+  "word": "cronyism",
+  "type": "meaning",
+  "difficulty": 3,
+  "question": "Which word names the practice of giving jobs to friends regardless of their ability?",
+  "options": [
+   "cronyism",
+   "testimony",
+   "perception",
+   "mobilisation"
+  ],
+  "answerIndex": 0,
+  "explanation": {
+   "meaning_bn": "স্বজনপ্রীতি",
+   "example": "Cronyism ruined morale in the department.",
+   "why_correct": "Cronyism is favouring friends in appointments.",
+   "why_wrong": [
+    "Testimony is a witness statement.",
+    "Perception is understanding of something.",
+    "Mobilisation is gathering resources."
+   ]
+  }
+ },
+ {
+  "id": "p4_042",
+  "word": "perilous",
+  "type": "synonym",
+  "difficulty": 2,
+  "question": "Which is closest in meaning to 'perilous'?",
+  "options": [
+   "dangerous",
+   "secure",
+   "trivial",
+   "tedious"
+  ],
+  "answerIndex": 0,
+  "explanation": {
+   "meaning_bn": "বিপজ্জনক",
+   "example": "The perilous mountain path claimed many lives.",
+   "why_correct": "Perilous means full of danger.",
+   "why_wrong": [
+    "Secure means safe.",
+    "Trivial means unimportant.",
+    "Tedious means boring."
+   ]
+  }
+ },
+ {
+  "id": "p4_043",
+  "word": "testimony",
+  "type": "fill_blank",
+  "difficulty": 2,
+  "question": "The witness's ____ was crucial in the trial.",
+  "options": [
+   "clout",
+   "testimony",
+   "glimmer",
+   "outcry"
+  ],
+  "answerIndex": 1,
+  "explanation": {
+   "meaning_bn": "সাক্ষ্য",
+   "example": "Her testimony convinced the jury.",
+   "why_correct": "Testimony is a formal statement given as evidence.",
+   "why_wrong": [
+    "Clout is influence.",
+    "A glimmer is a faint light.",
+    "An outcry is public protest."
+   ]
+  }
+ },
+ {
+  "id": "p4_044",
+  "word": "perception",
+  "type": "fill_blank",
+  "difficulty": 2,
+  "question": "Public ____ of the police has improved after the reforms.",
+  "options": [
+   "detention",
+   "respite",
+   "perception",
+   "outcry"
+  ],
+  "answerIndex": 2,
+  "explanation": {
+   "meaning_bn": "ধারণা, উপলব্ধি",
+   "example": "Customer perception of the brand changed after the ad.",
+   "why_correct": "Perception is how something is seen or understood.",
+   "why_wrong": [
+    "Detention is custody.",
+    "Respite is a short rest.",
+    "Outcry is loud protest."
+   ]
+  }
+ },
+ {
+  "id": "p4_045",
+  "word": "staunch",
+  "type": "fill_blank",
+  "difficulty": 2,
+  "question": "He is a ____ supporter of free education and has never wavered.",
+  "options": [
+   "errant",
+   "dull",
+   "staunch",
+   "perilous"
+  ],
+  "answerIndex": 2,
+  "explanation": {
+   "meaning_bn": "দৃঢ়, অবিচল",
+   "example": "She remains a staunch defender of press freedom.",
+   "why_correct": "Staunch means loyal and firm.",
+   "why_wrong": [
+    "Errant means straying.",
+    "Dull means boring.",
+    "Perilous means dangerous."
+   ]
+  }
+ },
+ {
+  "id": "p4_046",
+  "word": "coercive",
+  "type": "meaning",
+  "difficulty": 3,
+  "question": "Which word describes methods that force people to obey through threats or pressure?",
+  "options": [
+   "coercive",
+   "persuasive",
+   "advisory",
+   "cooperative"
+  ],
+  "answerIndex": 0,
+  "explanation": {
+   "meaning_bn": "জবরদস্তিমূলক",
+   "example": "The group used coercive tactics to collect money.",
+   "why_correct": "Coercive means using force or threats.",
+   "why_wrong": [
+    "Persuasive uses argument, not force.",
+    "Advisory only gives advice.",
+    "Cooperative means working together."
+   ]
+  }
+ },
+ {
+  "id": "p4_047",
+  "word": "feel the burn",
+  "type": "context",
+  "difficulty": 2,
+  "question": "After the third set of squats, she began to 'feel the burn'. This means she ____.",
+  "options": [
+   "got sunburned",
+   "felt muscle fatigue from hard exercise",
+   "became very angry",
+   "wasted her money"
+  ],
+  "answerIndex": 1,
+  "explanation": {
+   "meaning_bn": "ব্যায়ামে পেশিতে জ্বালা অনুভব করা",
+   "example": "No pain, no gain: I felt the burn in my thighs.",
+   "why_correct": "'Feel the burn' means feeling muscle strain from intense exercise.",
+   "why_wrong": [
+    "It is not about the sun.",
+    "It is not about anger.",
+    "It is not about money."
+   ]
+  }
+ },
+ {
+  "id": "p4_048",
+  "word": "throw in the towel",
+  "type": "synonym",
+  "difficulty": 2,
+  "question": "Which is closest in meaning to 'throw in the towel'?",
+  "options": [
+   "persevere",
+   "negotiate",
+   "celebrate",
+   "surrender"
+  ],
+  "answerIndex": 3,
+  "explanation": {
+   "meaning_bn": "হাল ছেড়ে দেওয়া",
+   "example": "After three failed attempts, he threw in the towel.",
+   "why_correct": "The idiom means to give up.",
+   "why_wrong": [
+    "Persevere is the opposite.",
+    "Negotiate means to bargain.",
+    "Celebrate means to mark an occasion."
+   ]
+  }
+ },
+ {
+  "id": "p4_049",
+  "word": "ramification",
+  "type": "fill_blank",
+  "difficulty": 3,
+  "question": "Experts warned about the economic ____ of the new tariffs.",
+  "options": [
+   "glimmers",
+   "ramifications",
+   "arsenals",
+   "infancies"
+  ],
+  "answerIndex": 1,
+  "explanation": {
+   "meaning_bn": "পরিণতি, জটিল ফল",
+   "example": "The ramifications of the decision are still unclear.",
+   "why_correct": "Ramifications are complicated consequences.",
+   "why_wrong": [
+    "Glimmers are faint lights.",
+    "Arsenals are weapon stores.",
+    "Infancies are early stages."
+   ]
+  }
+ },
+ {
+  "id": "p4_050",
+  "word": "drift",
+  "type": "fill_blank",
+  "difficulty": 2,
+  "question": "Without clear goals, many students simply ____ through university.",
+  "options": [
+   "dazzle",
+   "erupt",
+   "drift",
+   "devise"
+  ],
+  "answerIndex": 2,
+  "explanation": {
+   "meaning_bn": "লক্ষ্যহীনভাবে ভেসে চলা",
+   "example": "The boat began to drift away from the shore.",
+   "why_correct": "To drift is to move without direction or purpose.",
+   "why_wrong": [
+    "Dazzle means to amaze with brightness.",
+    "Erupt means to burst out.",
+    "Devise means to plan."
+   ]
+  }
+ },
+ {
+  "id": "p4_051",
+  "word": "reconcile",
+  "type": "fill_blank",
+  "difficulty": 2,
+  "question": "The two brothers finally ____ after ten years of silence.",
+  "options": [
+   "reconciled",
+   "retaliated",
+   "evaded",
+   "digressed"
+  ],
+  "answerIndex": 0,
+  "explanation": {
+   "meaning_bn": "মিটমাট করা",
+   "example": "The families reconciled at the wedding.",
+   "why_correct": "Reconcile means to restore friendly relations.",
+   "why_wrong": [
+    "Retaliated means took revenge.",
+    "Evaded means avoided.",
+    "Digressed means strayed from a topic."
+   ]
+  }
+ },
+ {
+  "id": "p4_052",
+  "word": "ostensibly",
+  "type": "fill_blank",
+  "difficulty": 3,
+  "question": "He travelled to the city ____ for work, but actually went to meet an old friend.",
+  "options": [
+   "reluctantly",
+   "inevitably",
+   "recklessly",
+   "ostensibly"
+  ],
+  "answerIndex": 3,
+  "explanation": {
+   "meaning_bn": "বাহ্যত, দৃশ্যত",
+   "example": "Ostensibly a charity, the group was a front.",
+   "why_correct": "Ostensibly means apparently, but not necessarily truly.",
+   "why_wrong": [
+    "Reluctantly means unwillingly.",
+    "Inevitably means unavoidably.",
+    "Recklessly means carelessly."
+   ]
+  }
+ },
+ {
+  "id": "p4_053",
+  "word": "surge",
+  "type": "fill_blank",
+  "difficulty": 2,
+  "question": "There was a sudden ____ in demand for face masks.",
+  "options": [
+   "respite",
+   "surge",
+   "trait",
+   "fate"
+  ],
+  "answerIndex": 1,
+  "explanation": {
+   "meaning_bn": "হঠাৎ বৃদ্ধি, ঢেউ",
+   "example": "A surge of anger swept through the crowd.",
+   "why_correct": "A surge is a sudden, strong increase.",
+   "why_wrong": [
+    "Respite is a break.",
+    "A trait is a characteristic.",
+    "Fate is destiny."
+   ]
+  }
+ },
+ {
+  "id": "p4_054",
+  "word": "intriguing",
+  "type": "synonym",
+  "difficulty": 2,
+  "question": "Which is closest in meaning to 'intriguing'?",
+  "options": [
+   "boring",
+   "fascinating",
+   "dreadful",
+   "ordinary"
+  ],
+  "answerIndex": 1,
+  "explanation": {
+   "meaning_bn": "কৌতূহলোদ্দীপক",
+   "example": "It was an intriguing idea that made me think.",
+   "why_correct": "Intriguing means arousing curiosity or interest.",
+   "why_wrong": [
+    "Boring is the opposite.",
+    "Dreadful means very bad.",
+    "Ordinary lacks interest."
+   ]
+  }
+ },
+ {
+  "id": "p4_055",
+  "word": "conscience",
+  "type": "fill_blank",
+  "difficulty": 1,
+  "question": "His ____ troubled him after he lied to his friend.",
+  "options": [
+   "conscience",
+   "perception",
+   "testimony",
+   "clout"
+  ],
+  "answerIndex": 0,
+  "explanation": {
+   "meaning_bn": "বিবেক",
+   "example": "She has a clear conscience.",
+   "why_correct": "Conscience is one's inner sense of right and wrong.",
+   "why_wrong": [
+    "Perception is understanding.",
+    "Testimony is a statement.",
+    "Clout is influence."
+   ]
+  }
+ },
+ {
+  "id": "p4_056",
+  "word": "keen",
+  "type": "meaning",
+  "difficulty": 2,
+  "question": "In 'a keen sense of smell', the word 'keen' means ____.",
+  "options": [
+   "weak",
+   "unusual",
+   "polite",
+   "sharp"
+  ],
+  "answerIndex": 3,
+  "explanation": {
+   "meaning_bn": "প্রখর, তীক্ষ্ণ",
+   "example": "She has a keen eye for detail.",
+   "why_correct": "Keen means sharp or highly developed.",
+   "why_wrong": [
+    "Weak is the opposite.",
+    "Unusual is not implied.",
+    "Polite is not implied."
+   ]
+  }
+ },
+ {
+  "id": "p4_057",
+  "word": "dispel",
+  "type": "fill_blank",
+  "difficulty": 2,
+  "question": "The minister tried to ____ rumours of his resignation.",
+  "options": [
+   "replenish",
+   "retain",
+   "dispel",
+   "embark"
+  ],
+  "answerIndex": 2,
+  "explanation": {
+   "meaning_bn": "দূর করা, দূরীভূত করা",
+   "example": "The report helped dispel fears about the vaccine.",
+   "why_correct": "To dispel is to make doubts or fears disappear.",
+   "why_wrong": [
+    "Replenish means to refill.",
+    "Retain means to keep.",
+    "Embark means to begin a journey."
+   ]
+  }
+ },
+ {
+  "id": "p4_058",
+  "word": "infancy",
+  "type": "fill_blank",
+  "difficulty": 2,
+  "question": "In its ____, the internet was used mostly by academics.",
+  "options": [
+   "detention",
+   "arsenal",
+   "fate",
+   "infancy"
+  ],
+  "answerIndex": 3,
+  "explanation": {
+   "meaning_bn": "শৈশব, প্রাথমিক পর্যায়",
+   "example": "Space tourism is still in its infancy.",
+   "why_correct": "'In its infancy' means at an early stage of development.",
+   "why_wrong": [
+    "Detention is custody.",
+    "Arsenal is a weapons store.",
+    "Fate is destiny."
+   ]
+  }
+ },
+ {
+  "id": "p4_059",
+  "word": "drowned",
+  "type": "context",
+  "difficulty": 2,
+  "question": "In 'The loud siren drowned out his words', what happened?",
+  "options": [
+   "His words were written down.",
+   "He stopped speaking by choice.",
+   "The noise made his words impossible to hear.",
+   "He was submerged in water."
+  ],
+  "answerIndex": 2,
+  "explanation": {
+   "meaning_bn": "ডুবিয়ে দেওয়া, ঢেকে ফেলা",
+   "example": "The cheers drowned out the speaker.",
+   "why_correct": "'Drown out' means to overpower a sound with a louder one.",
+   "why_wrong": [
+    "Writing is unrelated.",
+    "The siren, not his choice, stopped it.",
+    "The meaning is figurative, not literal."
+   ]
+  }
+ },
+ {
+  "id": "p4_060",
+  "word": "clung",
+  "type": "fill_blank",
+  "difficulty": 2,
+  "question": "The child ____ to her mother's hand in the crowd.",
+  "options": [
+   "clung",
+   "spared",
+   "drifted",
+   "erupted"
+  ],
+  "answerIndex": 0,
+  "explanation": {
+   "meaning_bn": "আঁকড়ে ধরা",
+   "example": "He clung to the rope with both hands.",
+   "why_correct": "Clung is the past of cling: held on tightly.",
+   "why_wrong": [
+    "Spared means saved from harm.",
+    "Drifted means moved aimlessly.",
+    "Erupted means burst."
+   ]
+  }
+ },
+ {
+  "id": "p4_061",
+  "word": "spared",
+  "type": "fill_blank",
+  "difficulty": 2,
+  "question": "The old mosque was ____ in the fire, though the houses nearby burned down.",
+  "options": [
+   "clung",
+   "spared",
+   "grappled",
+   "exiled"
+  ],
+  "answerIndex": 1,
+  "explanation": {
+   "meaning_bn": "রক্ষা পাওয়া, বাদ যাওয়া",
+   "example": "The village was spared by the storm.",
+   "why_correct": "Spared means left unharmed.",
+   "why_wrong": [
+    "Clung means held tightly.",
+    "Grappled means struggled.",
+    "Exiled means forced out of a country."
+   ]
+  }
+ },
+ {
+  "id": "p4_062",
+  "word": "grappling",
+  "type": "fill_blank",
+  "difficulty": 2,
+  "question": "Many small firms are ____ with rising costs.",
+  "options": [
+   "perusing",
+   "embarking",
+   "grappling",
+   "erupting"
+  ],
+  "answerIndex": 2,
+  "explanation": {
+   "meaning_bn": "মোকাবিলা করা, লড়াই করা",
+   "example": "The city is grappling with a water shortage.",
+   "why_correct": "Grappling means struggling to deal with a problem.",
+   "why_wrong": [
+    "Perusing means reading carefully.",
+    "Embarking means beginning.",
+    "Erupting means bursting out."
+   ]
+  }
+ },
+ {
+  "id": "p4_063",
+  "word": "perusing",
+  "type": "fill_blank",
+  "difficulty": 3,
+  "question": "He spent the evening ____ the contract before signing it.",
+  "options": [
+   "perusing",
+   "meddling",
+   "evading",
+   "dangling"
+  ],
+  "answerIndex": 0,
+  "explanation": {
+   "meaning_bn": "মনোযোগ দিয়ে পড়া",
+   "example": "She was perusing the menu when the waiter came.",
+   "why_correct": "To peruse is to read carefully.",
+   "why_wrong": [
+    "Meddling means interfering.",
+    "Evading means avoiding.",
+    "Dangling means hanging loosely."
+   ]
+  }
+ },
+ {
+  "id": "p4_064",
+  "word": "works up the courage",
+  "type": "meaning",
+  "difficulty": 2,
+  "question": "What does it mean to 'work up the courage' to do something?",
+  "options": [
+   "to practise a skill daily",
+   "to complain loudly",
+   "to get tired from effort",
+   "to gather the nerve to do something scary"
+  ],
+  "answerIndex": 3,
+  "explanation": {
+   "meaning_bn": "সাহস সঞ্চয় করা",
+   "example": "He worked up the courage to speak to her.",
+   "why_correct": "It means to build enough bravery to act.",
+   "why_wrong": [
+    "Practice is not the point.",
+    "Complaining is unrelated.",
+    "Tiredness is unrelated."
+   ]
+  }
+ },
+ {
+  "id": "p4_065",
+  "word": "on the edge of my seat",
+  "type": "tone",
+  "difficulty": 1,
+  "question": "'The final chapter had me on the edge of my seat.' The reader felt ____.",
+  "options": [
+   "tense and eager to know what happens",
+   "bored and sleepy",
+   "physically uncomfortable",
+   "angry at the author"
+  ],
+  "answerIndex": 0,
+  "explanation": {
+   "meaning_bn": "চরম উত্তেজনায় থাকা",
+   "example": "The thriller kept us on the edge of our seats.",
+   "why_correct": "The idiom means gripped by suspense.",
+   "why_wrong": [
+    "Bored is the opposite.",
+    "It is figurative, not literal.",
+    "Anger is not implied."
+   ]
+  }
+ },
+ {
+  "id": "p4_066",
+  "word": "hit it off",
+  "type": "fill_blank",
+  "difficulty": 2,
+  "question": "When Rina met Karim at the workshop, they ____ immediately and talked for hours.",
+  "options": [
+   "set it off",
+   "hit it off",
+   "blew it off",
+   "spelled it out"
+  ],
+  "answerIndex": 1,
+  "explanation": {
+   "meaning_bn": "প্রথম দেখাতেই জমে যাওয়া",
+   "example": "The two hit it off at the party.",
+   "why_correct": "'Hit it off' means to get along well at once.",
+   "why_wrong": [
+    "'Set it off' means to trigger.",
+    "'Blew it off' means ignored.",
+    "'Spelled it out' means explained."
+   ]
+  }
+ },
+ {
+  "id": "p4_067",
+  "word": "standoffish",
+  "type": "meaning",
+  "difficulty": 2,
+  "question": "Which word describes someone who is cold and keeps a distance from others?",
+  "options": [
+   "amiable",
+   "cordial",
+   "chatty",
+   "standoffish"
+  ],
+  "answerIndex": 3,
+  "explanation": {
+   "meaning_bn": "দূরত্ব বজায় রাখা, আলগা",
+   "example": "He seemed standoffish at first but was just shy.",
+   "why_correct": "Standoffish means aloof and unfriendly.",
+   "why_wrong": [
+    "Amiable means friendly.",
+    "Cordial means warm.",
+    "Chatty means talkative."
+   ]
+  }
+ },
+ {
+  "id": "p4_068",
+  "word": "bemused",
+  "type": "meaning",
+  "difficulty": 3,
+  "question": "What does 'bemused' mean in 'He wore a bemused expression'?",
+  "options": [
+   "entertained",
+   "furious",
+   "puzzled",
+   "relieved"
+  ],
+  "answerIndex": 2,
+  "explanation": {
+   "meaning_bn": "হতবুদ্ধি, বিভ্রান্ত",
+   "example": "She looked bemused by the strange instructions.",
+   "why_correct": "Bemused means confused or puzzled.",
+   "why_wrong": [
+    "Entertained is the commonly confused 'amused'.",
+    "Furious means very angry.",
+    "Relieved means freed from worry."
+   ]
+  },
+  "note": "Learner's 'হতবাক' (speechless) is not exact; bemused = puzzled and confused."
+ },
+ {
+  "id": "p4_069",
+  "word": "glimmer of hope",
+  "type": "fill_blank",
+  "difficulty": 2,
+  "question": "Despite the bad news, there was still a ____ of hope.",
+  "options": [
+   "testimony",
+   "glimmer",
+   "arsenal",
+   "detention"
+  ],
+  "answerIndex": 1,
+  "explanation": {
+   "meaning_bn": "আশার ক্ষীণ আলো",
+   "example": "A glimmer of hope appeared when the rescuers arrived.",
+   "why_correct": "A glimmer is a faint, small sign.",
+   "why_wrong": [
+    "Testimony is a statement.",
+    "Arsenal is a weapons store.",
+    "Detention is custody."
+   ]
+  }
+ },
+ {
+  "id": "p4_070",
+  "word": "driven to the brink",
+  "type": "meaning",
+  "difficulty": 3,
+  "question": "If the scandal 'drove him to the brink', it ____.",
+  "options": [
+   "made him very famous",
+   "pushed him close to ruin or breaking point",
+   "helped him retire peacefully",
+   "gave him a promotion"
+  ],
+  "answerIndex": 1,
+  "explanation": {
+   "meaning_bn": "চরম সীমায় ঠেলে দেওয়া",
+   "example": "Years of debt drove her to the brink.",
+   "why_correct": "'The brink' is the edge; he was nearly at the breaking point.",
+   "why_wrong": [
+    "Fame is not implied.",
+    "Peaceful retirement is the opposite.",
+    "A promotion is the opposite."
+   ]
+  }
+ },
+ {
+  "id": "p4_071",
+  "word": "feral pests",
+  "type": "meaning",
+  "difficulty": 3,
+  "question": "In 'feral pests', the word 'feral' means ____.",
+  "options": [
+   "imported from abroad",
+   "kept as pets",
+   "harmless",
+   "living wild, not tamed"
+  ],
+  "answerIndex": 3,
+  "explanation": {
+   "meaning_bn": "বন্য, অবন্য হয়ে যাওয়া",
+   "example": "Feral cats roam the abandoned docks.",
+   "why_correct": "Feral describes animals living in a wild state.",
+   "why_wrong": [
+    "Origin abroad is not implied.",
+    "Pets are the opposite of feral.",
+    "Pests are by definition harmful."
+   ]
+  }
+ },
+ {
+  "id": "p4_072",
+  "word": "perils",
+  "type": "fill_blank",
+  "difficulty": 2,
+  "question": "Mountaineers must understand the ____ of climbing without oxygen.",
+  "options": [
+   "surges",
+   "gleams",
+   "clouts",
+   "perils"
+  ],
+  "answerIndex": 3,
+  "explanation": {
+   "meaning_bn": "বিপদ",
+   "example": "The perils of the sea frightened early sailors.",
+   "why_correct": "Perils are serious dangers.",
+   "why_wrong": [
+    "Surges are sudden increases.",
+    "Gleams are small lights.",
+    "Clouts are influences."
+   ]
+  }
+ },
+ {
+  "id": "p4_073",
+  "word": "carry out",
+  "type": "fill_blank",
+  "difficulty": 1,
+  "question": "Police will ____ a full investigation into the fire.",
+  "options": [
+   "carry out",
+   "set off",
+   "spell out",
+   "die out"
+  ],
+  "answerIndex": 0,
+  "explanation": {
+   "meaning_bn": "সম্পাদন করা",
+   "example": "Scientists carried out the experiment twice.",
+   "why_correct": "To carry out is to perform or complete a task.",
+   "why_wrong": [
+    "Set off means to start a journey.",
+    "Spell out means to explain clearly.",
+    "Die out means to become extinct."
+   ]
+  }
+ },
+ {
+  "id": "p4_074",
+  "word": "groggy",
+  "type": "fill_blank",
+  "difficulty": 2,
+  "question": "I felt ____ after waking from a deep afternoon nap.",
+  "options": [
+   "keen",
+   "adamant",
+   "prudent",
+   "groggy"
+  ],
+  "answerIndex": 3,
+  "explanation": {
+   "meaning_bn": "ঘুমঘুম, দুর্বল",
+   "example": "He was groggy after the operation.",
+   "why_correct": "Groggy means dazed and weak.",
+   "why_wrong": [
+    "Keen means eager.",
+    "Adamant means unyielding.",
+    "Prudent means careful."
+   ]
+  }
+ },
+ {
+  "id": "p4_075",
+  "word": "ample",
+  "type": "synonym",
+  "difficulty": 1,
+  "question": "Which is closest in meaning to 'ample'?",
+  "options": [
+   "scarce",
+   "modest",
+   "cramped",
+   "plentiful"
+  ],
+  "answerIndex": 3,
+  "explanation": {
+   "meaning_bn": "পর্যাপ্ত, প্রচুর",
+   "example": "There is ample parking behind the mall.",
+   "why_correct": "Ample means more than enough.",
+   "why_wrong": [
+    "Scarce is the opposite.",
+    "Modest means moderate.",
+    "Cramped means lacking space."
+   ]
+  }
+ },
+ {
+  "id": "p4_076",
+  "word": "torrent of water",
+  "type": "meaning",
+  "difficulty": 2,
+  "question": "A 'torrent of water' is water that is ____.",
+  "options": [
+   "dripping slowly",
+   "rushing in a violent, fast stream",
+   "frozen solid",
+   "perfectly still"
+  ],
+  "answerIndex": 1,
+  "explanation": {
+   "meaning_bn": "প্রবল জলস্রোত",
+   "example": "A torrent of water swept the bridge away.",
+   "why_correct": "A torrent is a strong, fast-flowing stream.",
+   "why_wrong": [
+    "Slow dripping is a trickle.",
+    "Frozen water is not a torrent.",
+    "Still water is the opposite."
+   ]
+  }
+ },
+ {
+  "id": "p4_077",
+  "word": "exiled",
+  "type": "fill_blank",
+  "difficulty": 2,
+  "question": "The poet was ____ from his homeland for criticising the government and lived abroad for twenty years.",
+  "options": [
+   "evaded",
+   "spared",
+   "retained",
+   "exiled"
+  ],
+  "answerIndex": 3,
+  "explanation": {
+   "meaning_bn": "নির্বাসিত",
+   "example": "The king was exiled after the revolution.",
+   "why_correct": "Exiled means forced to live outside one's country.",
+   "why_wrong": [
+    "Evaded means avoided.",
+    "Spared means left unharmed.",
+    "Retained means kept."
+   ]
+  }
+ },
+ {
+  "id": "p4_078",
+  "word": "separatist",
+  "type": "meaning",
+  "difficulty": 2,
+  "question": "Which word names a person who wants a region to break away from a country?",
+  "options": [
+   "delegate",
+   "crony",
+   "separatist",
+   "sibling"
+  ],
+  "answerIndex": 2,
+  "explanation": {
+   "meaning_bn": "বিচ্ছিন্নতাবাদী",
+   "example": "The government held talks with separatist leaders.",
+   "why_correct": "A separatist supports political separation.",
+   "why_wrong": [
+    "A delegate is a representative.",
+    "A crony is a close friend favoured for jobs.",
+    "A sibling is a brother or sister."
+   ]
+  }
+ },
+ {
+  "id": "p4_079",
+  "word": "evade",
+  "type": "synonym",
+  "difficulty": 2,
+  "question": "Which is closest in meaning to 'evade'?",
+  "options": [
+   "confront",
+   "admit",
+   "pursue",
+   "avoid"
+  ],
+  "answerIndex": 3,
+  "explanation": {
+   "meaning_bn": "এড়িয়ে যাওয়া",
+   "example": "He evaded the question by changing the subject.",
+   "why_correct": "To evade is to avoid or escape.",
+   "why_wrong": [
+    "Confront is the opposite.",
+    "Admit means to acknowledge.",
+    "Pursue means to chase."
+   ]
+  }
+ },
+ {
+  "id": "p4_080",
+  "word": "reckless",
+  "type": "antonym",
+  "difficulty": 2,
+  "question": "Which word is opposite in meaning to 'reckless'?",
+  "options": [
+   "cautious",
+   "bold",
+   "impulsive",
+   "foolhardy"
+  ],
+  "answerIndex": 0,
+  "explanation": {
+   "meaning_bn": "বেপরোয়া",
+   "example": "His reckless driving caused the crash.",
+   "why_correct": "Cautious means careful, the opposite of reckless.",
+   "why_wrong": [
+    "Bold is not opposite.",
+    "Impulsive is similar.",
+    "Foolhardy is similar."
+   ]
+  }
+ },
+ {
+  "id": "p4_081",
+  "word": "meddle",
+  "type": "fill_blank",
+  "difficulty": 2,
+  "question": "Please don't ____ in my personal affairs.",
+  "options": [
+   "embark",
+   "erupt",
+   "meddle",
+   "retain"
+  ],
+  "answerIndex": 2,
+  "explanation": {
+   "meaning_bn": "নাক গলানো",
+   "example": "Parents should not meddle in their children's marriages.",
+   "why_correct": "To meddle is to interfere in what is not your business.",
+   "why_wrong": [
+    "Embark means to begin a journey.",
+    "Erupt means to burst.",
+    "Retain means to keep."
+   ]
+  }
+ },
+ {
+  "id": "p4_082",
+  "word": "overt",
+  "type": "antonym",
+  "difficulty": 3,
+  "question": "Which word is opposite in meaning to 'overt' (as in 'overt hostility')?",
+  "options": [
+   "open",
+   "covert",
+   "blatant",
+   "obvious"
+  ],
+  "answerIndex": 1,
+  "explanation": {
+   "meaning_bn": "প্রকাশ্য, স্পষ্ট",
+   "example": "There was overt support for the strike.",
+   "why_correct": "Covert means hidden, the opposite of overt.",
+   "why_wrong": [
+    "Open is a synonym.",
+    "Blatant is a synonym.",
+    "Obvious is a synonym."
+   ]
+  },
+  "note": "Learner's entry gave an adverb; 'overt' is an adjective meaning open and plain to see."
+ },
+ {
+  "id": "p4_083",
+  "word": "imitates",
+  "type": "fill_blank",
+  "difficulty": 1,
+  "question": "The parrot perfectly ____ its owner's voice.",
+  "options": [
+   "undermines",
+   "regulates",
+   "imitates",
+   "evades"
+  ],
+  "answerIndex": 2,
+  "explanation": {
+   "meaning_bn": "অনুকরণ করে",
+   "example": "The comedian imitates famous politicians.",
+   "why_correct": "To imitate is to copy.",
+   "why_wrong": [
+    "Undermines means weakens.",
+    "Regulates means controls.",
+    "Evades means avoids."
+   ]
+  }
+ },
+ {
+  "id": "p4_084",
+  "word": "dazzling",
+  "type": "synonym",
+  "difficulty": 2,
+  "question": "Which is closest in meaning to 'dazzling'?",
+  "options": [
+   "dim",
+   "ordinary",
+   "brilliant",
+   "gloomy"
+  ],
+  "answerIndex": 2,
+  "explanation": {
+   "meaning_bn": "চোখ ধাঁধানো",
+   "example": "She wore a dazzling smile.",
+   "why_correct": "Dazzling means strikingly bright or impressive.",
+   "why_wrong": [
+    "Dim is the opposite.",
+    "Ordinary lacks brilliance.",
+    "Gloomy is dark and sad."
+   ]
+  }
+ },
+ {
+  "id": "p4_085",
+  "word": "prudent",
+  "type": "fill_blank",
+  "difficulty": 2,
+  "question": "It is ____ to back up your files before updating the system.",
+  "options": [
+   "perilous",
+   "prudent",
+   "dull",
+   "jarring"
+  ],
+  "answerIndex": 1,
+  "explanation": {
+   "meaning_bn": "বিচক্ষণ",
+   "example": "A prudent investor spreads the risk.",
+   "why_correct": "Prudent means sensible and careful.",
+   "why_wrong": [
+    "Perilous means dangerous.",
+    "Dull means boring.",
+    "Jarring means harsh or clashing."
+   ]
+  }
+ },
+ {
+  "id": "p4_086",
+  "word": "irritate",
+  "type": "fill_blank",
+  "difficulty": 1,
+  "question": "The constant buzzing began to ____ the passengers.",
+  "options": [
+   "replenish",
+   "irritate",
+   "dispel",
+   "reconcile"
+  ],
+  "answerIndex": 1,
+  "explanation": {
+   "meaning_bn": "বিরক্ত করা",
+   "example": "Loud chewing irritates me.",
+   "why_correct": "To irritate is to annoy.",
+   "why_wrong": [
+    "Replenish means to refill.",
+    "Dispel means to drive away.",
+    "Reconcile means to bring back to harmony."
+   ]
+  }
+ },
+ {
+  "id": "p4_087",
+  "word": "blown off",
+  "type": "meaning",
+  "difficulty": 2,
+  "question": "'The residents' warnings were blown off by officials.' This means the warnings were ____.",
+  "options": [
+   "carefully studied",
+   "publicly praised",
+   "quickly accepted",
+   "dismissed casually"
+  ],
+  "answerIndex": 3,
+  "explanation": {
+   "meaning_bn": "উড়িয়ে দেওয়া",
+   "example": "He blew off my advice and failed the test.",
+   "why_correct": "'Blow off' means to dismiss or ignore.",
+   "why_wrong": [
+    "Studying is the opposite.",
+    "Praise is not implied.",
+    "Acceptance is the opposite."
+   ]
+  }
+ },
+ {
+  "id": "p4_088",
+  "word": "mobilisation",
+  "type": "fill_blank",
+  "difficulty": 3,
+  "question": "The government ordered the ____ of thousands of volunteers for flood relief.",
+  "options": [
+   "detention",
+   "mobilisation",
+   "retaliation",
+   "testimony"
+  ],
+  "answerIndex": 1,
+  "explanation": {
+   "meaning_bn": "সংঘবদ্ধকরণ, প্রস্তুতি",
+   "example": "Rapid mobilisation saved many lives.",
+   "why_correct": "Mobilisation is organising people or resources for action.",
+   "why_wrong": [
+    "Detention is custody.",
+    "Retaliation is revenge.",
+    "Testimony is a statement."
+   ]
+  },
+  "note": "Learner's 'সংহতি' (solidarity) is off; mobilisation = organising and readying people or resources."
+ },
+ {
+  "id": "p4_089",
+  "word": "prosecuted",
+  "type": "fill_blank",
+  "difficulty": 2,
+  "question": "Anyone who breaks the law will be ____ in court.",
+  "options": [
+   "replenished",
+   "prosecuted",
+   "curated",
+   "drifted"
+  ],
+  "answerIndex": 1,
+  "explanation": {
+   "meaning_bn": "আইনি অভিযোগে বিচার করা",
+   "example": "The company was prosecuted for fraud.",
+   "why_correct": "Prosecuted means formally taken to court on criminal charges.",
+   "why_wrong": [
+    "Replenished means refilled.",
+    "Curated means selected and arranged.",
+    "Drifted means moved aimlessly."
+   ]
+  },
+  "note": "Prosecuted means legally charged and tried, not just accused."
+ },
+ {
+  "id": "p4_090",
+  "word": "haemorrhaging",
+  "type": "meaning",
+  "difficulty": 3,
+  "question": "'The company is haemorrhaging money' means it is ____.",
+  "options": [
+   "saving carefully",
+   "borrowing cautiously",
+   "investing wisely",
+   "losing large amounts very quickly"
+  ],
+  "answerIndex": 3,
+  "explanation": {
+   "meaning_bn": "দ্রুত ক্ষয় হওয়া",
+   "example": "The airline is haemorrhaging cash every month.",
+   "why_correct": "Haemorrhage means heavy bleeding; figuratively, rapid loss.",
+   "why_wrong": [
+    "Saving is the opposite.",
+    "Borrowing is not implied.",
+    "Investing is not implied."
+   ]
+  }
+ },
+ {
+  "id": "p4_091",
+  "word": "debut",
+  "type": "fill_blank",
+  "difficulty": 1,
+  "question": "The singer will make her ____ at the national theatre next week.",
+  "options": [
+   "detention",
+   "ramification",
+   "respite",
+   "debut"
+  ],
+  "answerIndex": 3,
+  "explanation": {
+   "meaning_bn": "অভিষেক",
+   "example": "He made his debut for the national team.",
+   "why_correct": "A debut is a first public appearance.",
+   "why_wrong": [
+    "Detention is custody.",
+    "A ramification is a consequence.",
+    "Respite is a break."
+   ]
+  }
+ },
+ {
+  "id": "p4_092",
+  "word": "embark",
+  "type": "fill_blank",
+  "difficulty": 2,
+  "question": "They will ____ on a three-year research project.",
+  "options": [
+   "erupt",
+   "meddle",
+   "embark",
+   "digress"
+  ],
+  "answerIndex": 2,
+  "explanation": {
+   "meaning_bn": "শুরু করা",
+   "example": "She embarked on a new career.",
+   "why_correct": "To embark on is to start something new.",
+   "why_wrong": [
+    "Erupt means to burst.",
+    "Meddle means to interfere.",
+    "Digress means to stray from a topic."
+   ]
+  }
+ },
+ {
+  "id": "p4_093",
+  "word": "erupt",
+  "type": "fill_blank",
+  "difficulty": 1,
+  "question": "The volcano began to ____ at dawn.",
+  "options": [
+   "evade",
+   "erupt",
+   "dangle",
+   "replenish"
+  ],
+  "answerIndex": 1,
+  "explanation": {
+   "meaning_bn": "ফেটে বের হওয়া",
+   "example": "Violence erupted after the match.",
+   "why_correct": "To erupt is to burst out suddenly.",
+   "why_wrong": [
+    "Evade means avoid.",
+    "Dangle means hang loosely.",
+    "Replenish means refill."
+   ]
+  }
+ },
+ {
+  "id": "p4_094",
+  "word": "regulates",
+  "type": "synonym",
+  "difficulty": 2,
+  "question": "Which is closest in meaning to 'regulates' in 'a thermostat regulates the temperature'?",
+  "options": [
+   "controls",
+   "ignores",
+   "damages",
+   "copies"
+  ],
+  "answerIndex": 0,
+  "explanation": {
+   "meaning_bn": "নিয়ন্ত্রণ করে",
+   "example": "The agency regulates food safety.",
+   "why_correct": "To regulate is to control or adjust.",
+   "why_wrong": [
+    "Ignores is the opposite.",
+    "Damages is not implied.",
+    "Copies is not implied."
+   ]
+  }
+ },
+ {
+  "id": "p4_095",
+  "word": "set off",
+  "type": "fill_blank",
+  "difficulty": 1,
+  "question": "They ____ at dawn to avoid the traffic.",
+  "options": [
+   "spelled out",
+   "set off",
+   "rolled out",
+   "dried out"
+  ],
+  "answerIndex": 1,
+  "explanation": {
+   "meaning_bn": "যাত্রা শুরু করা",
+   "example": "We set off for the hills at six.",
+   "why_correct": "'Set off' means to begin a journey.",
+   "why_wrong": [
+    "'Spelled out' means explained.",
+    "'Rolled out' means launched.",
+    "'Dried out' means lost moisture."
+   ]
+  }
+ },
+ {
+  "id": "p4_096",
+  "word": "jarring",
+  "type": "fill_blank",
+  "difficulty": 3,
+  "question": "The bright orange sofa looked ____ in the elegant grey room.",
+  "options": [
+   "jarring",
+   "cosy",
+   "ample",
+   "prudent"
+  ],
+  "answerIndex": 0,
+  "explanation": {
+   "meaning_bn": "বেমানান, কর্কশ",
+   "example": "The jarring noise woke the baby.",
+   "why_correct": "Jarring means clashing or unpleasantly harsh.",
+   "why_wrong": [
+    "Cosy means comfortable.",
+    "Ample means plentiful.",
+    "Prudent means careful."
+   ]
+  }
+ },
+ {
+  "id": "p4_097",
+  "word": "tribulation",
+  "type": "meaning",
+  "difficulty": 3,
+  "question": "Which word means a period of severe hardship or suffering?",
+  "options": [
+   "tribulation",
+   "debut",
+   "surge",
+   "cohesion"
+  ],
+  "answerIndex": 0,
+  "explanation": {
+   "meaning_bn": "কঠোর দুর্দশা",
+   "example": "They endured years of tribulation.",
+   "why_correct": "Tribulation is severe trouble or suffering.",
+   "why_wrong": [
+    "Debut is a first appearance.",
+    "Surge is a sudden increase.",
+    "Cohesion is unity."
+   ]
+  }
+ },
+ {
+  "id": "p4_098",
+  "word": "doomsday",
+  "type": "fill_blank",
+  "difficulty": 2,
+  "question": "Scientists rejected the ____ predictions that the experiment would destroy Earth.",
+  "options": [
+   "doomsday",
+   "cosy",
+   "ample",
+   "staunch"
+  ],
+  "answerIndex": 0,
+  "explanation": {
+   "meaning_bn": "শেষ বিচারের দিন",
+   "example": "Doomsday scenarios fill disaster movies.",
+   "why_correct": "Doomsday refers to the end of the world.",
+   "why_wrong": [
+    "Cosy means comfortable.",
+    "Ample means plentiful.",
+    "Staunch means loyal."
+   ]
+  }
+ },
+ {
+  "id": "p4_099",
+  "word": "disparaging",
+  "type": "fill_blank",
+  "difficulty": 2,
+  "question": "Her ____ remarks about his cooking hurt his feelings.",
+  "options": [
+   "keen",
+   "cosy",
+   "ample",
+   "disparaging"
+  ],
+  "answerIndex": 3,
+  "explanation": {
+   "meaning_bn": "অপমানজনক, তাচ্ছিল্যপূর্ণ",
+   "example": "He made disparaging comments about her work.",
+   "why_correct": "Disparaging means belittling.",
+   "why_wrong": [
+    "Keen means eager.",
+    "Cosy means comfortable.",
+    "Ample means plentiful."
+   ]
+  }
+ },
+ {
+  "id": "p4_100",
+  "word": "anomaly",
+  "type": "fill_blank",
+  "difficulty": 2,
+  "question": "The data showed one strange ____ that the team could not explain.",
+  "options": [
+   "anomaly",
+   "clout",
+   "conduit",
+   "respite"
+  ],
+  "answerIndex": 0,
+  "explanation": {
+   "meaning_bn": "অসঙ্গতি",
+   "example": "The result was a statistical anomaly.",
+   "why_correct": "An anomaly is something that deviates from what is normal.",
+   "why_wrong": [
+    "Clout is influence.",
+    "A conduit is a channel.",
+    "Respite is a rest."
+   ]
+  }
+ },
+ {
+  "id": "p4_101",
+  "word": "complicit",
+  "type": "meaning",
+  "difficulty": 3,
+  "question": "Which word describes a person who is involved in wrongdoing?",
+  "options": [
+   "complicit",
+   "blameless",
+   "ironic",
+   "groggy"
+  ],
+  "answerIndex": 0,
+  "explanation": {
+   "meaning_bn": "সহযোগী (অপকর্মে)",
+   "example": "He was complicit in the cover-up.",
+   "why_correct": "Complicit means being a partner in wrongdoing.",
+   "why_wrong": [
+    "Blameless is the opposite.",
+    "Ironic means contrary to expectation.",
+    "Groggy means dazed."
+   ]
+  },
+  "note": "Learner's 'সহযোগী' is neutral; complicit specifically implies involvement in wrongdoing."
+ },
+ {
+  "id": "p4_102",
+  "word": "retain",
+  "type": "fill_blank",
+  "difficulty": 2,
+  "question": "Good schools try to ____ their best teachers with fair pay.",
+  "options": [
+   "evade",
+   "erupt",
+   "retain",
+   "digress"
+  ],
+  "answerIndex": 2,
+  "explanation": {
+   "meaning_bn": "ধরে রাখা",
+   "example": "The firm struggled to retain staff.",
+   "why_correct": "To retain is to keep.",
+   "why_wrong": [
+    "Evade means avoid.",
+    "Erupt means burst.",
+    "Digress means stray."
+   ]
+  }
+ },
+ {
+  "id": "p4_103",
+  "word": "respite",
+  "type": "fill_blank",
+  "difficulty": 2,
+  "question": "The nurses had little ____ during the epidemic.",
+  "options": [
+   "clout",
+   "testimony",
+   "respite",
+   "fate"
+  ],
+  "answerIndex": 2,
+  "explanation": {
+   "meaning_bn": "বিশ্রাম, স্বস্তি",
+   "example": "The rain brought a brief respite from the heat.",
+   "why_correct": "Respite is a short break from something difficult.",
+   "why_wrong": [
+    "Clout is influence.",
+    "Testimony is a statement.",
+    "Fate is destiny."
+   ]
+  }
+ },
+ {
+  "id": "p4_104",
+  "word": "spectacular",
+  "type": "synonym",
+  "difficulty": 1,
+  "question": "Which is closest in meaning to 'spectacular'?",
+  "options": [
+   "breathtaking",
+   "unimpressive",
+   "ordinary",
+   "modest"
+  ],
+  "answerIndex": 0,
+  "explanation": {
+   "meaning_bn": "দর্শনীয়, অসাধারণ",
+   "example": "The fireworks display was spectacular.",
+   "why_correct": "Spectacular means dramatically impressive.",
+   "why_wrong": [
+    "Unimpressive is the opposite.",
+    "Ordinary is not spectacular.",
+    "Modest is not spectacular."
+   ]
+  }
+ },
+ {
+  "id": "p4_105",
+  "word": "outcry",
+  "type": "fill_blank",
+  "difficulty": 2,
+  "question": "The decision to close the library caused a public ____.",
+  "options": [
+   "debut",
+   "glimmer",
+   "outcry",
+   "arsenal"
+  ],
+  "answerIndex": 2,
+  "explanation": {
+   "meaning_bn": "তীব্র প্রতিবাদ",
+   "example": "The new tax sparked an outcry.",
+   "why_correct": "An outcry is a strong public protest.",
+   "why_wrong": [
+    "A debut is a first appearance.",
+    "A glimmer is a faint light.",
+    "An arsenal is a weapons store."
+   ]
+  }
+ },
+ {
+  "id": "p4_106",
+  "word": "roll out",
+  "type": "fill_blank",
+  "difficulty": 2,
+  "question": "The company plans to ____ its new app in all countries by June.",
+  "options": [
+   "roll out",
+   "dangle",
+   "erupt",
+   "digress"
+  ],
+  "answerIndex": 0,
+  "explanation": {
+   "meaning_bn": "চালু করা",
+   "example": "The bank will roll out the service next month.",
+   "why_correct": "To roll out is to launch gradually.",
+   "why_wrong": [
+    "Dangle means hang loosely.",
+    "Erupt means burst.",
+    "Digress means stray."
+   ]
+  }
+ },
+ {
+  "id": "p4_107",
+  "word": "detention",
+  "type": "fill_blank",
+  "difficulty": 2,
+  "question": "The suspect was held in ____ for two days before being charged.",
+  "options": [
+   "mobilisation",
+   "detention",
+   "cohesion",
+   "ramification"
+  ],
+  "answerIndex": 1,
+  "explanation": {
+   "meaning_bn": "আটক",
+   "example": "He was in police detention overnight.",
+   "why_correct": "Detention is being held in custody.",
+   "why_wrong": [
+    "Mobilisation is gathering forces.",
+    "Cohesion is unity.",
+    "Ramification is a consequence."
+   ]
+  }
+ },
+ {
+  "id": "p4_108",
+  "word": "dangle",
+  "type": "fill_blank",
+  "difficulty": 1,
+  "question": "A single bare bulb ____ from the ceiling.",
+  "options": [
+   "erupted",
+   "evaded",
+   "regulated",
+   "dangled"
+  ],
+  "answerIndex": 3,
+  "explanation": {
+   "meaning_bn": "ঝুলে থাকা",
+   "example": "Keys dangled from his belt.",
+   "why_correct": "To dangle is to hang loosely.",
+   "why_wrong": [
+    "Erupted means burst.",
+    "Evaded means avoided.",
+    "Regulated means controlled."
+   ]
+  }
+ },
+ {
+  "id": "p4_109",
+  "word": "clout",
+  "type": "fill_blank",
+  "difficulty": 2,
+  "question": "The union has enough ____ to influence government policy.",
+  "options": [
+   "testimony",
+   "respite",
+   "gleam",
+   "clout"
+  ],
+  "answerIndex": 3,
+  "explanation": {
+   "meaning_bn": "প্রভাব, ক্ষমতা",
+   "example": "Big firms have political clout.",
+   "why_correct": "Clout is influence and power.",
+   "why_wrong": [
+    "Testimony is a statement.",
+    "Respite is a rest.",
+    "A gleam is a small light."
+   ]
+  }
+ },
+ {
+  "id": "p4_110",
+  "word": "gleam",
+  "type": "fill_blank",
+  "difficulty": 2,
+  "question": "There was a mischievous ____ in his eye.",
+  "options": [
+   "gleam",
+   "torrent",
+   "arsenal",
+   "detention"
+  ],
+  "answerIndex": 0,
+  "explanation": {
+   "meaning_bn": "ঝলক, দীপ্তি",
+   "example": "A gleam of excitement lit her face.",
+   "why_correct": "A gleam is a brief flash of light or emotion.",
+   "why_wrong": [
+    "A torrent is a rushing stream.",
+    "An arsenal is a weapons store.",
+    "Detention is custody."
+   ]
+  }
+ },
+ {
+  "id": "p4_111",
+  "word": "downbeat",
+  "type": "meaning",
+  "difficulty": 2,
+  "question": "What does 'downbeat' mean in 'He gave a downbeat assessment'?",
+  "options": [
+   "cheerful and energetic",
+   "confident and bold",
+   "angry and loud",
+   "pessimistic and subdued"
+  ],
+  "answerIndex": 3,
+  "explanation": {
+   "meaning_bn": "হতাশাব্যঞ্জক",
+   "example": "The manager was downbeat about the team's chances.",
+   "why_correct": "Downbeat means gloomy or unenthusiastic.",
+   "why_wrong": [
+    "Cheerful is the opposite.",
+    "Confident is not implied.",
+    "Anger is not implied."
+   ]
+  }
+ },
+ {
+  "id": "p4_112",
+  "word": "trait",
+  "type": "fill_blank",
+  "difficulty": 1,
+  "question": "Honesty is the most admired personality ____.",
+  "options": [
+   "trait",
+   "surge",
+   "respite",
+   "outcry"
+  ],
+  "answerIndex": 0,
+  "explanation": {
+   "meaning_bn": "বৈশিষ্ট্য",
+   "example": "Kindness is her best trait.",
+   "why_correct": "A trait is a distinguishing characteristic.",
+   "why_wrong": [
+    "A surge is a sudden increase.",
+    "Respite is a break.",
+    "An outcry is a protest."
+   ]
+  }
+ },
+ {
+  "id": "p4_113",
+  "word": "distressing",
+  "type": "fill_blank",
+  "difficulty": 1,
+  "question": "The images of the flood were deeply ____.",
+  "options": [
+   "ample",
+   "cosy",
+   "dazzling",
+   "distressing"
+  ],
+  "answerIndex": 3,
+  "explanation": {
+   "meaning_bn": "কষ্টদায়ক",
+   "example": "It was distressing to see the damage.",
+   "why_correct": "Distressing means causing pain or worry.",
+   "why_wrong": [
+    "Ample means plentiful.",
+    "Cosy means comfortable.",
+    "Dazzling means brilliant."
+   ]
+  }
+ },
+ {
+  "id": "p4_114",
+  "word": "blood-curdling",
+  "type": "meaning",
+  "difficulty": 2,
+  "question": "Which word best describes a terrifying scream?",
+  "options": [
+   "cosy",
+   "ample",
+   "blood-curdling",
+   "dull"
+  ],
+  "answerIndex": 2,
+  "explanation": {
+   "meaning_bn": "রক্ত হিম করা",
+   "example": "A blood-curdling scream came from the attic.",
+   "why_correct": "Blood-curdling means horrifying.",
+   "why_wrong": [
+    "Cosy means comfortable.",
+    "Ample means plentiful.",
+    "Dull means boring."
+   ]
+  }
+ },
+ {
+  "id": "p4_115",
+  "word": "undermine",
+  "type": "fill_blank",
+  "difficulty": 2,
+  "question": "Frequent leaks to the press can ____ a company's confidence in its own leaders.",
+  "options": [
+   "replenish",
+   "curate",
+   "undermine",
+   "imitate"
+  ],
+  "answerIndex": 2,
+  "explanation": {
+   "meaning_bn": "দুর্বল করা",
+   "example": "Corruption undermines public trust.",
+   "why_correct": "Undermine means to weaken gradually.",
+   "why_wrong": [
+    "Replenish means refill.",
+    "Curate means select and arrange.",
+    "Imitate means copy."
+   ]
+  }
+ },
+ {
+  "id": "p4_116",
+  "word": "ostensibly",
+  "type": "synonym",
+  "difficulty": 3,
+  "question": "Which is closest in meaning to 'ostensibly'?",
+  "options": [
+   "apparently",
+   "definitely",
+   "secretly",
+   "unexpectedly"
+  ],
+  "answerIndex": 0,
+  "explanation": {
+   "meaning_bn": "দৃশ্যত",
+   "example": "The meeting was ostensibly about safety.",
+   "why_correct": "Ostensibly means seemingly, as claimed.",
+   "why_wrong": [
+    "Definitely means certainly.",
+    "Secretly means hidden.",
+    "Unexpectedly means surprisingly."
+   ]
+  }
+ },
+ {
+  "id": "p4_117",
+  "word": "pervasive",
+  "type": "fill_blank",
+  "difficulty": 3,
+  "question": "The smell of smoke was ____ and reached every room of the house.",
+  "options": [
+   "pervasive",
+   "cramped",
+   "stark",
+   "standoffish"
+  ],
+  "answerIndex": 0,
+  "explanation": {
+   "meaning_bn": "সর্বব্যাপী",
+   "example": "Pervasive poverty affects the region.",
+   "why_correct": "Pervasive means spread throughout.",
+   "why_wrong": [
+    "Cramped means short of space.",
+    "Stark means harsh.",
+    "Standoffish means distant."
+   ]
+  }
+ },
+ {
+  "id": "p4_118",
+  "word": "eclectic",
+  "type": "synonym",
+  "difficulty": 3,
+  "question": "Which is closest in meaning to 'eclectic'?",
+  "options": [
+   "uniform",
+   "diverse",
+   "narrow",
+   "ordinary"
+  ],
+  "answerIndex": 1,
+  "explanation": {
+   "meaning_bn": "বিচিত্র",
+   "example": "The shop has an eclectic collection of books.",
+   "why_correct": "Eclectic means made up of varied elements.",
+   "why_wrong": [
+    "Uniform means all alike.",
+    "Narrow means limited.",
+    "Ordinary means common."
+   ]
+  }
+ },
+ {
+  "id": "p4_119",
+  "word": "cronyism",
+  "type": "fill_blank",
+  "difficulty": 3,
+  "question": "The minister was accused of ____ after appointing his old classmates to key posts.",
+  "options": [
+   "perception",
+   "cronyism",
+   "clout",
+   "cohesion"
+  ],
+  "answerIndex": 1,
+  "explanation": {
+   "meaning_bn": "স্বজনপ্রীতি",
+   "example": "Cronyism weakens public institutions.",
+   "why_correct": "Cronyism is favouring friends in appointments.",
+   "why_wrong": [
+    "Perception is understanding.",
+    "Clout is influence.",
+    "Cohesion is unity."
+   ]
+  }
+ },
+ {
+  "id": "p4_120",
+  "word": "digress",
+  "type": "synonym",
+  "difficulty": 3,
+  "question": "Which is closest in meaning to 'digress'?",
+  "options": [
+   "summarise",
+   "interrupt",
+   "wander off the subject",
+   "conclude"
+  ],
+  "answerIndex": 2,
+  "explanation": {
+   "meaning_bn": "প্রসঙ্গ থেকে সরে যাওয়া",
+   "example": "I digress, but the main point is cost.",
+   "why_correct": "Digress means to deviate from the main topic.",
+   "why_wrong": [
+    "Summarise means to shorten.",
+    "Interrupt means to break in.",
+    "Conclude means to end."
+   ]
+  }
+ },
+ {
+  "id": "p4_121",
+  "word": "anomaly",
+  "type": "synonym",
+  "difficulty": 3,
+  "question": "Which is closest in meaning to 'anomaly'?",
+  "options": [
+   "routine",
+   "average",
+   "pattern",
+   "irregularity"
+  ],
+  "answerIndex": 3,
+  "explanation": {
+   "meaning_bn": "অসঙ্গতি",
+   "example": "The anomaly in the readings puzzled scientists.",
+   "why_correct": "An anomaly is an irregularity.",
+   "why_wrong": [
+    "Routine is regular.",
+    "Average is typical.",
+    "Pattern is regular repetition."
+   ]
+  }
+ },
+ {
+  "id": "p4_122",
+  "word": "complicit",
+  "type": "fill_blank",
+  "difficulty": 3,
+  "question": "Bystanders who say nothing may become ____ in the bullying.",
+  "options": [
+   "errant",
+   "groggy",
+   "complicit",
+   "ample"
+  ],
+  "answerIndex": 2,
+  "explanation": {
+   "meaning_bn": "সহযোগী",
+   "example": "The bank was complicit in the scheme.",
+   "why_correct": "Complicit means involved in wrongdoing.",
+   "why_wrong": [
+    "Errant means straying.",
+    "Groggy means dazed.",
+    "Ample means plentiful."
+   ]
+  }
+ },
+ {
+  "id": "p4_123",
+  "word": "respite",
+  "type": "synonym",
+  "difficulty": 3,
+  "question": "Which is closest in meaning to 'respite'?",
+  "options": [
+   "burden",
+   "deadline",
+   "strain",
+   "breather"
+  ],
+  "answerIndex": 3,
+  "explanation": {
+   "meaning_bn": "স্বস্তি, বিরতি",
+   "example": "The holiday gave her respite from work.",
+   "why_correct": "Respite is a short break.",
+   "why_wrong": [
+    "Burden is a load.",
+    "Deadline is a time limit.",
+    "Strain is pressure."
+   ]
+  }
+ },
+ {
+  "id": "p4_124",
+  "word": "clout",
+  "type": "synonym",
+  "difficulty": 3,
+  "question": "Which is closest in meaning to 'clout'?",
+  "options": [
+   "fragility",
+   "influence",
+   "delay",
+   "modesty"
+  ],
+  "answerIndex": 1,
+  "explanation": {
+   "meaning_bn": "প্রভাব",
+   "example": "Her clout in the party is huge.",
+   "why_correct": "Clout means power or influence.",
+   "why_wrong": [
+    "Fragility means weakness.",
+    "Delay is slowness.",
+    "Modesty is humility."
+   ]
+  }
+ },
+ {
+  "id": "p4_125",
+  "word": "disparaging",
+  "type": "antonym",
+  "difficulty": 3,
+  "question": "Which word is opposite in meaning to 'disparaging'?",
+  "options": [
+   "scornful",
+   "complimentary",
+   "dismissive",
+   "sarcastic"
+  ],
+  "answerIndex": 1,
+  "explanation": {
+   "meaning_bn": "অপমানজনক",
+   "example": "His disparaging reviews upset the author.",
+   "why_correct": "Complimentary means praising, opposite of disparaging.",
+   "why_wrong": [
+    "Scornful is similar.",
+    "Dismissive is similar.",
+    "Sarcastic is similar."
+   ]
+  }
+ }
+]

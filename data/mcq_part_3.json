@@ -1,0 +1,3011 @@
+[
+ {
+  "id": "p3_001",
+  "word": "acquisition",
+  "type": "meaning",
+  "difficulty": 1,
+  "question": "Which word means the act of gaining ownership of something, such as a company or a skill?",
+  "options": [
+   "abdication",
+   "relegation",
+   "deflection",
+   "acquisition"
+  ],
+  "answerIndex": 3,
+  "explanation": {
+   "meaning_bn": "অধিগ্রহণ, অর্জন",
+   "example": "The tech giant's acquisition of the start-up was announced on Monday.",
+   "why_correct": "Acquisition is the act of obtaining or buying something.",
+   "why_wrong": [
+    "Abdication means formally giving up power.",
+    "Relegation means moving to a lower position.",
+    "Deflection means turning something aside."
+   ]
+  }
+ },
+ {
+  "id": "p3_002",
+  "word": "intensive",
+  "type": "fill_blank",
+  "difficulty": 1,
+  "question": "The students took an ____ course in academic writing, studying six hours every day.",
+  "options": [
+   "extensive",
+   "intensive",
+   "intrusive",
+   "inclusive"
+  ],
+  "answerIndex": 1,
+  "explanation": {
+   "meaning_bn": "প্রগাঢ়, নিবিড়",
+   "example": "She joined an intensive Spanish course before moving to Madrid.",
+   "why_correct": "Intensive means involving a lot of effort in a short time.",
+   "why_wrong": [
+    "Extensive means wide-ranging, not concentrated.",
+    "Intrusive means unwelcome interference.",
+    "Inclusive means including everyone."
+   ]
+  }
+ },
+ {
+  "id": "p3_003",
+  "word": "tenants",
+  "type": "fill_blank",
+  "difficulty": 1,
+  "question": "The landlord promised to repair the heating before the new ____ moved into the flat.",
+  "options": [
+   "tutors",
+   "tenets",
+   "tourists",
+   "tenants"
+  ],
+  "answerIndex": 3,
+  "explanation": {
+   "meaning_bn": "ভাড়াটিয়া",
+   "example": "The tenants complained about the noisy neighbours upstairs.",
+   "why_correct": "Tenants are people who pay rent to occupy a property.",
+   "why_wrong": [
+    "Tutors teach; they do not rent a flat.",
+    "Tenets are principles, a similar-sounding word.",
+    "Tourists stay briefly, they do not move in."
+   ]
+  }
+ },
+ {
+  "id": "p3_004",
+  "word": "enigma",
+  "type": "meaning",
+  "difficulty": 2,
+  "question": "An 'enigma' is best described as",
+  "options": [
+   "a sudden and violent argument",
+   "a formal speech given at a ceremony",
+   "a person or thing that is puzzling and hard to understand",
+   "a small mistake in a document"
+  ],
+  "answerIndex": 2,
+  "explanation": {
+   "meaning_bn": "রহস্য, ধাঁধা",
+   "example": "The missing painting remains an enigma to the police.",
+   "why_correct": "An enigma is a mystery or puzzle that is hard to explain.",
+   "why_wrong": [
+    "That describes a quarrel, not an enigma.",
+    "That describes an address or oration.",
+    "That describes a slip or typo."
+   ]
+  }
+ },
+ {
+  "id": "p3_005",
+  "word": "obtrusive",
+  "type": "fill_blank",
+  "difficulty": 3,
+  "question": "The security cameras were small and hidden, so they were not at all ____.",
+  "options": [
+   "obsolete",
+   "obedient",
+   "obscure",
+   "obtrusive"
+  ],
+  "answerIndex": 3,
+  "explanation": {
+   "meaning_bn": "বিরক্তিকরভাবে চোখে পড়ার মতো",
+   "example": "The new billboard is so obtrusive that it spoils the view of the lake.",
+   "why_correct": "Obtrusive means noticeable in an unwelcome or intrusive way.",
+   "why_wrong": [
+    "Obsolete means out of date.",
+    "Obedient means following orders.",
+    "Obscure means unclear or little known."
+   ]
+  },
+  "note": "The note 'বাঁধা' (obstacle) is inexact; obtrusive means unpleasantly noticeable or pushy."
+ },
+ {
+  "id": "p3_006",
+  "word": "pertinent",
+  "type": "synonym",
+  "difficulty": 2,
+  "question": "Choose the word closest in meaning to 'pertinent'.",
+  "options": [
+   "reluctant",
+   "persistent",
+   "relevant",
+   "pleasant"
+  ],
+  "answerIndex": 2,
+  "explanation": {
+   "meaning_bn": "প্রাসঙ্গিক",
+   "example": "The lawyer asked only pertinent questions about the contract.",
+   "why_correct": "Pertinent means directly connected to the matter at hand, i.e. relevant.",
+   "why_wrong": [
+    "Reluctant means unwilling.",
+    "Persistent means continuing firmly.",
+    "Pleasant means enjoyable."
+   ]
+  }
+ },
+ {
+  "id": "p3_007",
+  "word": "reliance",
+  "type": "fill_blank",
+  "difficulty": 2,
+  "question": "Our country's heavy ____ on imported oil makes prices vulnerable to global events.",
+  "options": [
+   "resilience",
+   "reluctance",
+   "relevance",
+   "reliance"
+  ],
+  "answerIndex": 3,
+  "explanation": {
+   "meaning_bn": "নির্ভরতা",
+   "example": "Excessive reliance on a single supplier can be risky for a business.",
+   "why_correct": "Reliance means dependence on someone or something.",
+   "why_wrong": [
+    "Resilience is the ability to recover.",
+    "Reluctance is unwillingness.",
+    "Relevance is connection to the topic."
+   ]
+  }
+ },
+ {
+  "id": "p3_008",
+  "word": "rapport",
+  "type": "meaning",
+  "difficulty": 2,
+  "question": "If two colleagues have a good 'rapport', they",
+  "options": [
+   "compete fiercely for the same promotion",
+   "work in different departments",
+   "understand each other and communicate easily",
+   "write formal reports together"
+  ],
+  "answerIndex": 2,
+  "explanation": {
+   "meaning_bn": "সম্পর্ক, সখ্যতা",
+   "example": "The new teacher quickly built a rapport with her class.",
+   "why_correct": "Rapport is a close and harmonious relationship of mutual understanding.",
+   "why_wrong": [
+    "That describes rivalry.",
+    "Rapport is about relationship, not location.",
+    "Rapport is not about reports."
+   ]
+  }
+ },
+ {
+  "id": "p3_009",
+  "word": "adequate",
+  "type": "antonym",
+  "difficulty": 2,
+  "question": "Choose the word most nearly OPPOSITE in meaning to 'adequate'.",
+  "options": [
+   "insufficient",
+   "ample",
+   "satisfactory",
+   "abundant"
+  ],
+  "answerIndex": 0,
+  "explanation": {
+   "meaning_bn": "পর্যাপ্ত",
+   "example": "The food supplies were adequate for the whole winter.",
+   "why_correct": "Adequate means enough; its opposite is insufficient.",
+   "why_wrong": [
+    "Ample is close to adequate or more.",
+    "Satisfactory is a synonym.",
+    "Abundant means more than enough."
+   ]
+  }
+ },
+ {
+  "id": "p3_010",
+  "word": "procurement",
+  "type": "context",
+  "difficulty": 3,
+  "question": "Which department would most likely handle 'procurement' in a large company?",
+  "options": [
+   "The team that buys supplies and equipment",
+   "The team that trains new staff",
+   "The team that designs the logo",
+   "The team that answers customer calls"
+  ],
+  "answerIndex": 0,
+  "explanation": {
+   "meaning_bn": "সংগ্রহ, ক্রয়",
+   "example": "The procurement of medical equipment was delayed by paperwork.",
+   "why_correct": "Procurement is the process of obtaining goods or services for an organisation.",
+   "why_wrong": [
+    "That is human resources.",
+    "That is the design or marketing team.",
+    "That is customer service."
+   ]
+  }
+ },
+ {
+  "id": "p3_011",
+  "word": "flatter",
+  "type": "meaning",
+  "difficulty": 1,
+  "question": "To 'flatter' someone is to",
+  "options": [
+   "praise them excessively, often insincerely",
+   "criticise them harshly",
+   "ignore them completely",
+   "tell them an important secret"
+  ],
+  "answerIndex": 0,
+  "explanation": {
+   "meaning_bn": "তোষামোদ করা",
+   "example": "He tried to flatter the manager to get a day off.",
+   "why_correct": "Flatter means to give insincere or excessive praise to win favour.",
+   "why_wrong": [
+    "That is the opposite.",
+    "Flattery involves attention and praise.",
+    "That has no link to praise."
+   ]
+  }
+ },
+ {
+  "id": "p3_012",
+  "word": "quietly",
+  "type": "fill_blank",
+  "difficulty": 1,
+  "question": "The nurse closed the door ____ so she would not wake the sleeping patient.",
+  "options": [
+   "loudly",
+   "carelessly",
+   "angrily",
+   "quietly"
+  ],
+  "answerIndex": 3,
+  "explanation": {
+   "meaning_bn": "শান্তভাবে, নিঃশব্দে",
+   "example": "She quietly slipped out of the meeting room.",
+   "why_correct": "Quietly means making little or no noise, which fits not waking someone.",
+   "why_wrong": [
+    "Loudly would wake the patient.",
+    "Carelessly does not fit the purpose clause.",
+    "Angrily does not suit the caring purpose."
+   ]
+  }
+ },
+ {
+  "id": "p3_013",
+  "word": "pour",
+  "type": "fill_blank",
+  "difficulty": 1,
+  "question": "Could you ____ me a glass of water, please?",
+  "options": [
+   "pour",
+   "pore",
+   "poor",
+   "pull"
+  ],
+  "answerIndex": 0,
+  "explanation": {
+   "meaning_bn": "ঢালা",
+   "example": "Pour the milk slowly into the bowl.",
+   "why_correct": "Pour means to make a liquid flow from a container.",
+   "why_wrong": [
+    "Pore is a homophone-like noun or verb meaning study closely.",
+    "Poor means lacking money.",
+    "Pull does not fit with liquid."
+   ]
+  }
+ },
+ {
+  "id": "p3_014",
+  "word": "decent",
+  "type": "synonym",
+  "difficulty": 2,
+  "question": "Choose the closest meaning of 'decent' in 'a decent salary'.",
+  "options": [
+   "lavish",
+   "reasonable",
+   "meagre",
+   "unstable"
+  ],
+  "answerIndex": 1,
+  "explanation": {
+   "meaning_bn": "শালীন, ভদ্র, ঠিকঠাক",
+   "example": "He earns a decent salary and lives comfortably.",
+   "why_correct": "Decent can mean of an acceptable standard, close to reasonable.",
+   "why_wrong": [
+    "Lavish means extravagant.",
+    "Meagre means very small.",
+    "Unstable means not steady."
+   ]
+  }
+ },
+ {
+  "id": "p3_015",
+  "word": "traction",
+  "type": "context",
+  "difficulty": 3,
+  "question": "In business, if a new app 'gains traction', it",
+  "options": [
+   "suddenly stops working",
+   "starts to attract users and make progress",
+   "becomes more expensive to buy",
+   "is copied by competitors"
+  ],
+  "answerIndex": 1,
+  "explanation": {
+   "meaning_bn": "টান, গতি/সমর্থন",
+   "example": "The campaign finally gained traction on social media.",
+   "why_correct": "Gain traction means to start to be accepted or to make progress.",
+   "why_wrong": [
+    "That is the opposite of gaining momentum.",
+    "Traction is not about price.",
+    "That is imitation, not traction."
+   ]
+  }
+ },
+ {
+  "id": "p3_016",
+  "word": "utterly",
+  "type": "fill_blank",
+  "difficulty": 1,
+  "question": "The film was ____ boring; I nearly fell asleep halfway through.",
+  "options": [
+   "barely",
+   "utterly",
+   "slightly",
+   "partially"
+  ],
+  "answerIndex": 1,
+  "explanation": {
+   "meaning_bn": "সম্পূর্ণরূপে",
+   "example": "The plan was utterly impossible given the budget.",
+   "why_correct": "Utterly means completely or absolutely.",
+   "why_wrong": [
+    "Barely means hardly, which weakens the meaning.",
+    "Slightly is too weak for 'nearly fell asleep'.",
+    "Partially suggests only in part."
+   ]
+  }
+ },
+ {
+  "id": "p3_017",
+  "word": "detrimental",
+  "type": "antonym",
+  "difficulty": 2,
+  "question": "Choose the word OPPOSITE in meaning to 'detrimental'.",
+  "options": [
+   "harmful",
+   "damaging",
+   "hazardous",
+   "beneficial"
+  ],
+  "answerIndex": 3,
+  "explanation": {
+   "meaning_bn": "ক্ষতিকর",
+   "example": "Lack of sleep is detrimental to your health.",
+   "why_correct": "Detrimental means harmful; beneficial means helpful.",
+   "why_wrong": [
+    "Harmful is a synonym.",
+    "Damaging is a synonym.",
+    "Hazardous is a synonym."
+   ]
+  }
+ },
+ {
+  "id": "p3_018",
+  "word": "endorsed",
+  "type": "fill_blank",
+  "difficulty": 2,
+  "question": "The committee formally ____ the proposal, allowing the project to begin.",
+  "options": [
+   "endorsed",
+   "contested",
+   "withdrew",
+   "postponed"
+  ],
+  "answerIndex": 0,
+  "explanation": {
+   "meaning_bn": "অনুমোদন করা, সমর্থন করা",
+   "example": "The famous athlete endorsed the new sports brand.",
+   "why_correct": "Endorsed means publicly approved or supported.",
+   "why_wrong": [
+    "Contested means challenged.",
+    "Withdrew means removed.",
+    "Postponed means delayed."
+   ]
+  }
+ },
+ {
+  "id": "p3_019",
+  "word": "holistic",
+  "type": "meaning",
+  "difficulty": 3,
+  "question": "A 'holistic' approach to health considers",
+  "options": [
+   "only the most serious symptom",
+   "the whole person, not just individual symptoms",
+   "only the cost of treatment",
+   "the opinions of one doctor"
+  ],
+  "answerIndex": 1,
+  "explanation": {
+   "meaning_bn": "সামগ্রিক",
+   "example": "The school adopted a holistic approach to student wellbeing.",
+   "why_correct": "Holistic means dealing with the whole of something rather than separate parts.",
+   "why_wrong": [
+    "That is the opposite of holistic.",
+    "Holistic is not about cost.",
+    "It is not about number of doctors."
+   ]
+  }
+ },
+ {
+  "id": "p3_020",
+  "word": "swift",
+  "type": "synonym",
+  "difficulty": 1,
+  "question": "Choose the word closest in meaning to 'swift'.",
+  "options": [
+   "rapid",
+   "sluggish",
+   "stubborn",
+   "silent"
+  ],
+  "answerIndex": 0,
+  "explanation": {
+   "meaning_bn": "ক্ষিপ্র, দ্রুত",
+   "example": "The firefighters' swift response saved the building.",
+   "why_correct": "Swift means happening quickly, i.e. rapid.",
+   "why_wrong": [
+    "Sluggish means slow.",
+    "Stubborn means unwilling to change.",
+    "Silent means making no noise."
+   ]
+  }
+ },
+ {
+  "id": "p3_021",
+  "word": "endure",
+  "type": "fill_blank",
+  "difficulty": 2,
+  "question": "Refugees often ____ extreme hardship on their journey to safety.",
+  "options": [
+   "enjoy",
+   "evade",
+   "endure",
+   "enforce"
+  ],
+  "answerIndex": 2,
+  "explanation": {
+   "meaning_bn": "সহ্য করা",
+   "example": "Marathon runners must endure pain over many hours.",
+   "why_correct": "Endure means to suffer something difficult patiently.",
+   "why_wrong": [
+    "Enjoy does not fit hardship.",
+    "Evade means avoid, the opposite idea.",
+    "Enforce means make obeyed."
+   ]
+  }
+ },
+ {
+  "id": "p3_022",
+  "word": "invariably",
+  "type": "fill_blank",
+  "difficulty": 2,
+  "question": "My bus is ____ late on Mondays; I cannot remember it ever being on time.",
+  "options": [
+   "occasionally",
+   "invariably",
+   "rarely",
+   "suddenly"
+  ],
+  "answerIndex": 1,
+  "explanation": {
+   "meaning_bn": "সর্বদা, ব্যতিক্রমহীনভাবে",
+   "example": "Winter invariably brings fog to the valley.",
+   "why_correct": "Invariably means always, without exception.",
+   "why_wrong": [
+    "Occasionally contradicts 'ever on time'.",
+    "Rarely contradicts the sentence.",
+    "Suddenly does not describe a habit."
+   ]
+  },
+  "note": "The note 'অবিচ্ছিন্নভাবে' is close; the standard sense is 'always, without exception'."
+ },
+ {
+  "id": "p3_023",
+  "word": "insist",
+  "type": "fill_blank",
+  "difficulty": 1,
+  "question": "The doctor will ____ that you rest for at least a week.",
+  "options": [
+   "resist",
+   "insist",
+   "consist",
+   "persist"
+  ],
+  "answerIndex": 1,
+  "explanation": {
+   "meaning_bn": "জোর দেওয়া",
+   "example": "I insist on paying for dinner tonight.",
+   "why_correct": "Insist means to demand something firmly.",
+   "why_wrong": [
+    "Resist means oppose.",
+    "Consist means be made up of.",
+    "Persist means continue, and takes a different structure."
+   ]
+  }
+ },
+ {
+  "id": "p3_024",
+  "word": "unhinged",
+  "type": "meaning",
+  "difficulty": 3,
+  "question": "If someone is described as 'unhinged', they are",
+  "options": [
+   "mentally unbalanced or behaving wildly",
+   "extremely wealthy",
+   "calm and well organised",
+   "legally responsible"
+  ],
+  "answerIndex": 0,
+  "explanation": {
+   "meaning_bn": "মানসিকভাবে ভারসাম্যহীন",
+   "example": "The shouting man seemed completely unhinged.",
+   "why_correct": "Unhinged means mentally disturbed or out of control.",
+   "why_wrong": [
+    "Unhinged has nothing to do with money.",
+    "That is the opposite.",
+    "It is not a legal term."
+   ]
+  },
+  "note": "The note 'বিপর্যস্ত করা' is imprecise; as an adjective it means mentally unbalanced."
+ },
+ {
+  "id": "p3_025",
+  "word": "paradigm",
+  "type": "context",
+  "difficulty": 3,
+  "question": "Which sentence uses 'paradigm' correctly?",
+  "options": [
+   "She paid the paradigm at the shop counter.",
+   "The paradigm of the road was blocked by rubble.",
+   "The discovery of DNA caused a paradigm shift in biology.",
+   "He cooked a paradigm for twelve guests."
+  ],
+  "answerIndex": 2,
+  "explanation": {
+   "meaning_bn": "আদর্শ নমুনা, দৃষ্টান্ত",
+   "example": "Online learning has changed the paradigm of education.",
+   "why_correct": "Paradigm means a model or framework of ideas, often in 'paradigm shift'.",
+   "why_wrong": [
+    "Paradigm is not a payment.",
+    "Paradigm is not an object blocking a road.",
+    "Paradigm is not food."
+   ]
+  }
+ },
+ {
+  "id": "p3_026",
+  "word": "ubiquity",
+  "type": "meaning",
+  "difficulty": 3,
+  "question": "The 'ubiquity' of smartphones means they are",
+  "options": [
+   "extremely expensive",
+   "found everywhere",
+   "hard to repair",
+   "banned in many places"
+  ],
+  "answerIndex": 1,
+  "explanation": {
+   "meaning_bn": "সর্বব্যাপিতা",
+   "example": "The ubiquity of coffee shops in the city amazes tourists.",
+   "why_correct": "Ubiquity is the state of being present everywhere.",
+   "why_wrong": [
+    "Ubiquity is not about price.",
+    "It is not about repair.",
+    "That would be the opposite."
+   ]
+  }
+ },
+ {
+  "id": "p3_027",
+  "word": "dodges",
+  "type": "synonym",
+  "difficulty": 2,
+  "question": "In 'He dodges every difficult question', 'dodges' is closest in meaning to",
+  "options": [
+   "avoids",
+   "answers",
+   "repeats",
+   "enjoys"
+  ],
+  "answerIndex": 0,
+  "explanation": {
+   "meaning_bn": "এড়িয়ে যাওয়া",
+   "example": "The minister dodges awkward questions from reporters.",
+   "why_correct": "Dodge means to avoid something by cleverly moving or evading.",
+   "why_wrong": [
+    "That is the opposite.",
+    "Dodging is not repeating.",
+    "Dodging is avoiding, not enjoying."
+   ]
+  }
+ },
+ {
+  "id": "p3_028",
+  "word": "strain",
+  "type": "fill_blank",
+  "difficulty": 2,
+  "question": "Years of overwork put a heavy ____ on his marriage.",
+  "options": [
+   "strain",
+   "strait",
+   "stain",
+   "stream"
+  ],
+  "answerIndex": 0,
+  "explanation": {
+   "meaning_bn": "চাপ, টানাপোড়েন",
+   "example": "The constant noise was a strain on her nerves.",
+   "why_correct": "Strain means pressure or tension on a person or relationship.",
+   "why_wrong": [
+    "Strait is a narrow waterway.",
+    "Stain is a mark.",
+    "Stream is a small river."
+   ]
+  }
+ },
+ {
+  "id": "p3_029",
+  "word": "obfuscate",
+  "type": "meaning",
+  "difficulty": 3,
+  "question": "To 'obfuscate' a message is to",
+  "options": [
+   "translate it into another language",
+   "deliver it quickly",
+   "print it in large letters",
+   "make it deliberately unclear or confusing"
+  ],
+  "answerIndex": 3,
+  "explanation": {
+   "meaning_bn": "অস্পষ্ট করা",
+   "example": "Politicians sometimes obfuscate the facts with complicated jargon.",
+   "why_correct": "Obfuscate means to make something hard to understand on purpose.",
+   "why_wrong": [
+    "That is translation.",
+    "It does not concern speed.",
+    "It does not concern size."
+   ]
+  }
+ },
+ {
+  "id": "p3_030",
+  "word": "rack up",
+  "type": "context",
+  "difficulty": 3,
+  "question": "If a traveller 'racks up' huge hotel bills, the bills",
+  "options": [
+   "are paid in full immediately",
+   "are cancelled by the hotel",
+   "accumulate steadily over time",
+   "are never delivered"
+  ],
+  "answerIndex": 2,
+  "explanation": {
+   "meaning_bn": "জমানো, ধীরে ধীরে অর্জন করা",
+   "example": "She racked up thousands of air miles last year.",
+   "why_correct": "Rack up means to accumulate something such as points, debt or wins.",
+   "why_wrong": [
+    "Rack up means accumulate, not pay off.",
+    "That is the opposite.",
+    "Racking up means they exist and grow."
+   ]
+  }
+ },
+ {
+  "id": "p3_031",
+  "word": "righteousness",
+  "type": "meaning",
+  "difficulty": 3,
+  "question": "'Righteousness' refers to",
+  "options": [
+   "extreme anger at a mistake",
+   "skill in sports",
+   "a love of luxury",
+   "behaviour that is morally right and just"
+  ],
+  "answerIndex": 3,
+  "explanation": {
+   "meaning_bn": "ন্যায়পরায়ণতা",
+   "example": "He spoke with righteousness about protecting the poor.",
+   "why_correct": "Righteousness means moral goodness and justice.",
+   "why_wrong": [
+    "That is rage.",
+    "It is unrelated to athletics.",
+    "It is not about luxury."
+   ]
+  }
+ },
+ {
+  "id": "p3_032",
+  "word": "restraint",
+  "type": "antonym",
+  "difficulty": 2,
+  "question": "Choose the word most nearly OPPOSITE in meaning to 'restraint'.",
+  "options": [
+   "recklessness",
+   "moderation",
+   "self-control",
+   "discipline"
+  ],
+  "answerIndex": 0,
+  "explanation": {
+   "meaning_bn": "সংযম",
+   "example": "The police showed great restraint during the protest.",
+   "why_correct": "Restraint is self-control; recklessness is its opposite.",
+   "why_wrong": [
+    "Moderation is a synonym.",
+    "Self-control is a synonym.",
+    "Discipline is a synonym."
+   ]
+  }
+ },
+ {
+  "id": "p3_033",
+  "word": "wield",
+  "type": "fill_blank",
+  "difficulty": 2,
+  "question": "Large media companies ____ enormous influence over public opinion.",
+  "options": [
+   "yield",
+   "wild",
+   "wield",
+   "wilt"
+  ],
+  "answerIndex": 2,
+  "explanation": {
+   "meaning_bn": "চালনা করা, প্রয়োগ করা",
+   "example": "The knight could wield a heavy sword with ease.",
+   "why_correct": "Wield means to hold and use power or a tool effectively.",
+   "why_wrong": [
+    "Yield means give way.",
+    "Wild is an adjective.",
+    "Wilt means droop."
+   ]
+  }
+ },
+ {
+  "id": "p3_034",
+  "word": "nuance",
+  "type": "meaning",
+  "difficulty": 3,
+  "question": "A 'nuance' is",
+  "options": [
+   "a loud public complaint",
+   "a mathematical formula",
+   "a subtle difference in meaning, tone or colour",
+   "a general summary"
+  ],
+  "answerIndex": 2,
+  "explanation": {
+   "meaning_bn": "সূক্ষ্ম পার্থক্য",
+   "example": "A good translator captures every nuance of the original poem.",
+   "why_correct": "A nuance is a very slight difference or shade of meaning.",
+   "why_wrong": [
+    "That is not a nuance.",
+    "Unrelated.",
+    "A nuance is a detail, not a summary."
+   ]
+  }
+ },
+ {
+  "id": "p3_035",
+  "word": "obsessed",
+  "type": "fill_blank",
+  "difficulty": 1,
+  "question": "He is so ____ with football that he talks about nothing else.",
+  "options": [
+   "bored",
+   "annoyed",
+   "obsessed",
+   "tired"
+  ],
+  "answerIndex": 2,
+  "explanation": {
+   "meaning_bn": "আবিষ্ট, অতিমাত্রায় মগ্ন",
+   "example": "She is obsessed with collecting vintage stamps.",
+   "why_correct": "Obsessed means unable to stop thinking about something.",
+   "why_wrong": [
+    "Bored contradicts 'talks about nothing else'.",
+    "Annoyed does not fit the 'with' collocation naturally.",
+    "Tired does not fit the sense."
+   ]
+  }
+ },
+ {
+  "id": "p3_036",
+  "word": "leverage",
+  "type": "context",
+  "difficulty": 3,
+  "question": "In 'The firm used its large customer base as leverage in negotiations', 'leverage' means",
+  "options": [
+   "a physical tool for lifting",
+   "an advantage that gives influence",
+   "a legal penalty",
+   "a shared secret"
+  ],
+  "answerIndex": 1,
+  "explanation": {
+   "meaning_bn": "সুবিধা, প্রভাব খাটানোর উপায়",
+   "example": "Workers have little leverage when jobs are scarce.",
+   "why_correct": "Leverage here means power or advantage used to influence a result.",
+   "why_wrong": [
+    "That is a literal sense, not the one used here.",
+    "It is not a penalty.",
+    "Leverage is about influence, not secrets."
+   ]
+  }
+ },
+ {
+  "id": "p3_037",
+  "word": "weeds",
+  "type": "fill_blank",
+  "difficulty": 1,
+  "question": "After the rain, the garden was full of ____ that had to be pulled out.",
+  "options": [
+   "blooms",
+   "seeds",
+   "weeds",
+   "crops"
+  ],
+  "answerIndex": 2,
+  "explanation": {
+   "meaning_bn": "আগাছা",
+   "example": "Farmers spend hours removing weeds from the field.",
+   "why_correct": "Weeds are unwanted plants growing where they are not wanted.",
+   "why_wrong": [
+    "Blooms are wanted flowers.",
+    "Seeds are not pulled out as a nuisance.",
+    "Crops are grown on purpose."
+   ]
+  }
+ },
+ {
+  "id": "p3_038",
+  "word": "inference",
+  "type": "meaning",
+  "difficulty": 3,
+  "question": "An 'inference' is",
+  "options": [
+   "a direct quotation from a text",
+   "an interruption in a conversation",
+   "a conclusion drawn from evidence and reasoning",
+   "a random guess with no basis"
+  ],
+  "answerIndex": 2,
+  "explanation": {
+   "meaning_bn": "অনুমান, সিদ্ধান্ত",
+   "example": "From the wet pavement, we drew the inference that it had rained.",
+   "why_correct": "An inference is a conclusion reached through evidence rather than direct statement.",
+   "why_wrong": [
+    "That is a quotation.",
+    "That is interference.",
+    "Inference is based on evidence."
+   ]
+  }
+ },
+ {
+  "id": "p3_039",
+  "word": "shallow",
+  "type": "antonym",
+  "difficulty": 1,
+  "question": "Choose the word OPPOSITE in meaning to 'shallow' in 'a shallow river'.",
+  "options": [
+   "narrow",
+   "calm",
+   "deep",
+   "muddy"
+  ],
+  "answerIndex": 2,
+  "explanation": {
+   "meaning_bn": "অগভীর",
+   "example": "Children can safely play in the shallow end of the pool.",
+   "why_correct": "Shallow means of little depth; deep is the opposite.",
+   "why_wrong": [
+    "Narrow concerns width, not depth.",
+    "Calm concerns movement.",
+    "Muddy concerns clarity."
+   ]
+  }
+ },
+ {
+  "id": "p3_040",
+  "word": "splendid",
+  "type": "synonym",
+  "difficulty": 1,
+  "question": "Choose the word closest in meaning to 'splendid'.",
+  "options": [
+   "ordinary",
+   "modest",
+   "faded",
+   "magnificent"
+  ],
+  "answerIndex": 3,
+  "explanation": {
+   "meaning_bn": "চমৎকার, জমকালো",
+   "example": "We had a splendid view of the mountains from the hotel.",
+   "why_correct": "Splendid means impressive or excellent, close to magnificent.",
+   "why_wrong": [
+    "Ordinary is the opposite sense.",
+    "Modest means not grand.",
+    "Faded means lost brightness."
+   ]
+  }
+ },
+ {
+  "id": "p3_041",
+  "word": "scold",
+  "type": "fill_blank",
+  "difficulty": 1,
+  "question": "The teacher had to ____ the boys for running in the corridor.",
+  "options": [
+   "scold",
+   "applaud",
+   "salute",
+   "reward"
+  ],
+  "answerIndex": 0,
+  "explanation": {
+   "meaning_bn": "তিরস্কার করা",
+   "example": "Mum will scold me if I come home late again.",
+   "why_correct": "Scold means to criticise someone angrily for doing wrong.",
+   "why_wrong": [
+    "Applaud means praise.",
+    "Salute is respect shown.",
+    "Reward is the opposite of scolding."
+   ]
+  }
+ },
+ {
+  "id": "p3_042",
+  "word": "mend",
+  "type": "fill_blank",
+  "difficulty": 1,
+  "question": "Could you ____ this torn shirt before the wedding?",
+  "options": [
+   "mend",
+   "bend",
+   "lend",
+   "send"
+  ],
+  "answerIndex": 0,
+  "explanation": {
+   "meaning_bn": "মেরামত করা",
+   "example": "He used glue to mend the broken vase.",
+   "why_correct": "Mend means to repair something damaged.",
+   "why_wrong": [
+    "Bend means curve.",
+    "Lend means loan.",
+    "Send means dispatch."
+   ]
+  }
+ },
+ {
+  "id": "p3_043",
+  "word": "renovate",
+  "type": "context",
+  "difficulty": 2,
+  "question": "Which of these would you most naturally 'renovate'?",
+  "options": [
+   "a fresh idea",
+   "an old house",
+   "a short story",
+   "a promise"
+  ],
+  "answerIndex": 1,
+  "explanation": {
+   "meaning_bn": "সংস্কার করা",
+   "example": "They plan to renovate the old cinema and reopen it next year.",
+   "why_correct": "Renovate means to restore a building to good condition.",
+   "why_wrong": [
+    "Ideas are not renovated.",
+    "Stories are revised.",
+    "Promises are kept or broken."
+   ]
+  }
+ },
+ {
+  "id": "p3_044",
+  "word": "beneath",
+  "type": "fill_blank",
+  "difficulty": 1,
+  "question": "The treasure was buried ____ the roots of an old oak tree.",
+  "options": [
+   "beyond",
+   "besides",
+   "beneath",
+   "between"
+  ],
+  "answerIndex": 2,
+  "explanation": {
+   "meaning_bn": "নিচে",
+   "example": "The cat slept beneath the table.",
+   "why_correct": "Beneath means under or lower than something.",
+   "why_wrong": [
+    "Beyond means farther than.",
+    "Besides means in addition.",
+    "Between needs two points."
+   ]
+  }
+ },
+ {
+  "id": "p3_045",
+  "word": "enormous",
+  "type": "synonym",
+  "difficulty": 1,
+  "question": "Choose the word closest in meaning to 'enormous'.",
+  "options": [
+   "tiny",
+   "fragile",
+   "huge",
+   "ancient"
+  ],
+  "answerIndex": 2,
+  "explanation": {
+   "meaning_bn": "বিশাল",
+   "example": "An enormous crowd gathered outside the stadium.",
+   "why_correct": "Enormous means extremely large, i.e. huge.",
+   "why_wrong": [
+    "Tiny is the opposite.",
+    "Fragile means easily broken.",
+    "Ancient means very old."
+   ]
+  }
+ },
+ {
+  "id": "p3_046",
+  "word": "with a view to",
+  "type": "fill_blank",
+  "difficulty": 3,
+  "question": "She enrolled in evening classes with a view ____ changing careers.",
+  "options": [
+   "to",
+   "for",
+   "of",
+   "at"
+  ],
+  "answerIndex": 0,
+  "explanation": {
+   "meaning_bn": "উদ্দেশ্যে",
+   "example": "The company is cutting costs with a view to becoming profitable.",
+   "why_correct": "The fixed phrase 'with a view to' means with the aim of, followed by -ing.",
+   "why_wrong": [
+    "Wrong preposition; the fixed phrase uses 'to'.",
+    "Wrong preposition for the fixed phrase.",
+    "Wrong preposition for the fixed phrase."
+   ]
+  }
+ },
+ {
+  "id": "p3_047",
+  "word": "hostility",
+  "type": "antonym",
+  "difficulty": 2,
+  "question": "Choose the word most nearly OPPOSITE in meaning to 'hostility'.",
+  "options": [
+   "aggression",
+   "friendliness",
+   "resentment",
+   "rivalry"
+  ],
+  "answerIndex": 1,
+  "explanation": {
+   "meaning_bn": "শত্রুতা",
+   "example": "There was open hostility between the two rival gangs.",
+   "why_correct": "Hostility is unfriendliness or opposition; friendliness is its opposite.",
+   "why_wrong": [
+    "Aggression is similar to hostility.",
+    "Resentment is similar.",
+    "Rivalry is similar."
+   ]
+  }
+ },
+ {
+  "id": "p3_048",
+  "word": "eradicate",
+  "type": "fill_blank",
+  "difficulty": 2,
+  "question": "The government aims to ____ polio completely within ten years.",
+  "options": [
+   "tolerate",
+   "cultivate",
+   "imitate",
+   "eradicate"
+  ],
+  "answerIndex": 3,
+  "explanation": {
+   "meaning_bn": "নির্মূল করা",
+   "example": "Scientists hope to eradicate malaria in the coming decades.",
+   "why_correct": "Eradicate means to destroy or remove completely.",
+   "why_wrong": [
+    "Tolerate means accept.",
+    "Cultivate means grow.",
+    "Imitate means copy."
+   ]
+  }
+ },
+ {
+  "id": "p3_049",
+  "word": "in this respect",
+  "type": "fill_blank",
+  "difficulty": 3,
+  "question": "The two cities are very different, but ____ they are exactly alike: both lack public parks.",
+  "options": [
+   "in this stead",
+   "in this respect",
+   "at this respect",
+   "on this respectful"
+  ],
+  "answerIndex": 1,
+  "explanation": {
+   "meaning_bn": "এই ক্ষেত্রে",
+   "example": "In this respect, the new law is better than the old one.",
+   "why_correct": "'In this respect' means in this particular way or regard.",
+   "why_wrong": [
+    "Not a standard phrase.",
+    "Wrong preposition.",
+    "Ungrammatical form."
+   ]
+  }
+ },
+ {
+  "id": "p3_050",
+  "word": "adulteration",
+  "type": "meaning",
+  "difficulty": 3,
+  "question": "'Adulteration' of food means",
+  "options": [
+   "cooking it at a high temperature",
+   "packing it in sealed containers",
+   "adding inferior or harmful substances to it",
+   "growing it organically"
+  ],
+  "answerIndex": 2,
+  "explanation": {
+   "meaning_bn": "ভেজাল মেশানো",
+   "example": "Inspectors fined the dairy for the adulteration of milk with water.",
+   "why_correct": "Adulteration is making a product impure by adding other substances.",
+   "why_wrong": [
+    "That is cooking.",
+    "That is packaging.",
+    "That is the opposite idea."
+   ]
+  }
+ },
+ {
+  "id": "p3_051",
+  "word": "conductive",
+  "type": "fill_blank",
+  "difficulty": 3,
+  "question": "A quiet, tidy room is ____ to concentrated study.",
+  "options": [
+   "conducive",
+   "conductive",
+   "conclusive",
+   "conducting"
+  ],
+  "answerIndex": 0,
+  "explanation": {
+   "meaning_bn": "অনুকূল, সহায়ক (conducive)",
+   "example": "Fresh air is conducive to a good night's sleep.",
+   "why_correct": "The adjective 'conducive to' means making something likely to happen; conductive refers to heat or electricity.",
+   "why_wrong": [
+    "Conductive refers to carrying heat or electricity.",
+    "Conclusive means decisive.",
+    "Wrong form after 'to'."
+   ]
+  },
+  "note": "The vocab note spells it 'conductive' (উপকারী); the standard word meaning 'helpful to' is 'conducive'."
+ },
+ {
+  "id": "p3_052",
+  "word": "frugal",
+  "type": "synonym",
+  "difficulty": 2,
+  "question": "Choose the word closest in meaning to 'frugal'.",
+  "options": [
+   "generous",
+   "wasteful",
+   "greedy",
+   "thrifty"
+  ],
+  "answerIndex": 3,
+  "explanation": {
+   "meaning_bn": "মিতব্যয়ী",
+   "example": "Her frugal habits helped her save enough for a house.",
+   "why_correct": "Frugal means careful with money, i.e. thrifty.",
+   "why_wrong": [
+    "Generous means giving freely.",
+    "Wasteful is the opposite.",
+    "Greedy means wanting too much."
+   ]
+  }
+ },
+ {
+  "id": "p3_053",
+  "word": "prodigal",
+  "type": "antonym",
+  "difficulty": 3,
+  "question": "Choose the word most nearly OPPOSITE in meaning to 'prodigal'.",
+  "options": [
+   "lavish",
+   "thrifty",
+   "extravagant",
+   "reckless"
+  ],
+  "answerIndex": 1,
+  "explanation": {
+   "meaning_bn": "অপব্যয়ী",
+   "example": "The prodigal heir spent his fortune within a year.",
+   "why_correct": "Prodigal means wastefully extravagant; thrifty is the opposite.",
+   "why_wrong": [
+    "Lavish is similar to prodigal.",
+    "Extravagant is similar.",
+    "Reckless is similar in spending."
+   ]
+  }
+ },
+ {
+  "id": "p3_054",
+  "word": "notorious",
+  "type": "context",
+  "difficulty": 2,
+  "question": "Which person is most likely to be described as 'notorious'?",
+  "options": [
+   "a quiet librarian",
+   "a criminal famous for many bad deeds",
+   "a well-loved teacher",
+   "a new employee"
+  ],
+  "answerIndex": 1,
+  "explanation": {
+   "meaning_bn": "কুখ্যাত",
+   "example": "The road is notorious for its dangerous bends.",
+   "why_correct": "Notorious means famous for something bad.",
+   "why_wrong": [
+    "Not widely known for bad things.",
+    "Being loved is not notoriety.",
+    "Newness is not notoriety."
+   ]
+  }
+ },
+ {
+  "id": "p3_055",
+  "word": "extortionist",
+  "type": "meaning",
+  "difficulty": 3,
+  "question": "An 'extortionist' is a person who",
+  "options": [
+   "obtains money by threats or force",
+   "collects stamps as a hobby",
+   "lends money at fair rates",
+   "inspects tax records"
+  ],
+  "answerIndex": 0,
+  "explanation": {
+   "meaning_bn": "চাঁদাবাজ",
+   "example": "The shopkeepers reported the extortionist to the police.",
+   "why_correct": "An extortionist forces people to pay money through intimidation.",
+   "why_wrong": [
+    "Unrelated.",
+    "That is a lender.",
+    "That is an auditor."
+   ]
+  }
+ },
+ {
+  "id": "p3_056",
+  "word": "pious",
+  "type": "synonym",
+  "difficulty": 2,
+  "question": "Choose the word closest in meaning to 'pious'.",
+  "options": [
+   "cynical",
+   "pompous",
+   "careless",
+   "devout"
+  ],
+  "answerIndex": 3,
+  "explanation": {
+   "meaning_bn": "ধার্মিক",
+   "example": "The pious villagers gathered daily for prayer.",
+   "why_correct": "Pious means deeply religious, i.e. devout.",
+   "why_wrong": [
+    "Cynical means distrustful of motives.",
+    "Pompous means self-important.",
+    "Careless means not careful."
+   ]
+  }
+ },
+ {
+  "id": "p3_057",
+  "word": "deeds",
+  "type": "fill_blank",
+  "difficulty": 1,
+  "question": "He was remembered long after his death for his kind ____ to the poor.",
+  "options": [
+   "deeps",
+   "dreads",
+   "deeds",
+   "dues"
+  ],
+  "answerIndex": 2,
+  "explanation": {
+   "meaning_bn": "কৃতকর্ম",
+   "example": "Good deeds are rewarded in the end, the proverb says.",
+   "why_correct": "Deeds are actions, especially notable ones.",
+   "why_wrong": [
+    "Not a standard noun here.",
+    "Dreads are fears.",
+    "Dues are payments owed."
+   ]
+  }
+ },
+ {
+  "id": "p3_058",
+  "word": "refrain",
+  "type": "fill_blank",
+  "difficulty": 2,
+  "question": "Passengers are kindly requested to ____ from smoking on the platform.",
+  "options": [
+   "restrain",
+   "retain",
+   "remain",
+   "refrain"
+  ],
+  "answerIndex": 3,
+  "explanation": {
+   "meaning_bn": "বিরত থাকা",
+   "example": "Please refrain from using your phone during the exam.",
+   "why_correct": "Refrain from means to stop yourself from doing something.",
+   "why_wrong": [
+    "Restrain takes an object, not 'from' this way.",
+    "Retain means keep.",
+    "Remain does not take 'from smoking'."
+   ]
+  }
+ },
+ {
+  "id": "p3_059",
+  "word": "hinders",
+  "type": "synonym",
+  "difficulty": 2,
+  "question": "In 'Poor roads hinder trade', the verb 'hinder' means most nearly",
+  "options": [
+   "accelerates",
+   "funds",
+   "obstructs",
+   "records"
+  ],
+  "answerIndex": 2,
+  "explanation": {
+   "meaning_bn": "বাধা দেওয়া",
+   "example": "Lack of funding hinders scientific progress.",
+   "why_correct": "Hinder means to make progress difficult, i.e. obstruct.",
+   "why_wrong": [
+    "Accelerate is the opposite.",
+    "Funding is not hindering.",
+    "Recording is not hindering."
+   ]
+  },
+  "note": "The vocab entry 'hinders' is the verb form 'hinder'; the Bangla 'বাঁধা' means obstacle."
+ },
+ {
+  "id": "p3_060",
+  "word": "every sphere",
+  "type": "context",
+  "difficulty": 3,
+  "question": "The phrase 'in every sphere of life' means",
+  "options": [
+   "in every area or field of life",
+   "in every round object",
+   "in every season of the year",
+   "in every country of the world"
+  ],
+  "answerIndex": 0,
+  "explanation": {
+   "meaning_bn": "প্রতি ক্ষেত্রে",
+   "example": "Women now succeed in every sphere of public life.",
+   "why_correct": "Sphere means an area of activity or interest.",
+   "why_wrong": [
+    "That is the literal shape meaning.",
+    "Sphere is not time.",
+    "Sphere here is an area of activity, not geography."
+   ]
+  }
+ },
+ {
+  "id": "p3_061",
+  "word": "divine",
+  "type": "synonym",
+  "difficulty": 2,
+  "question": "Choose the word closest in meaning to 'divine'.",
+  "options": [
+   "earthly",
+   "heavenly",
+   "ordinary",
+   "hostile"
+  ],
+  "answerIndex": 1,
+  "explanation": {
+   "meaning_bn": "স্বর্গীয়, ঐশ্বরিক",
+   "example": "The choir's music sounded almost divine in the old cathedral.",
+   "why_correct": "Divine means of or like God, i.e. heavenly.",
+   "why_wrong": [
+    "Earthly is the opposite.",
+    "Ordinary is the opposite.",
+    "Hostile means unfriendly."
+   ]
+  }
+ },
+ {
+  "id": "p3_062",
+  "word": "terrific",
+  "type": "fill_blank",
+  "difficulty": 1,
+  "question": "You did a ____ job on the presentation; everyone was impressed!",
+  "options": [
+   "terrible",
+   "tolerable",
+   "terrific",
+   "terrified"
+  ],
+  "answerIndex": 2,
+  "explanation": {
+   "meaning_bn": "দারুণ",
+   "example": "We had a terrific time at the beach party.",
+   "why_correct": "In informal English terrific means excellent.",
+   "why_wrong": [
+    "Terrible means very bad.",
+    "Tolerable means barely acceptable.",
+    "Terrified means very frightened."
+   ]
+  }
+ },
+ {
+  "id": "p3_063",
+  "word": "realm",
+  "type": "meaning",
+  "difficulty": 2,
+  "question": "The word 'realm' can mean",
+  "options": [
+   "a kingdom or an area of activity",
+   "a small mistake",
+   "a heavy rainstorm",
+   "a formal complaint"
+  ],
+  "answerIndex": 0,
+  "explanation": {
+   "meaning_bn": "রাজ্য, ক্ষেত্র",
+   "example": "Such discoveries once belonged to the realm of science fiction.",
+   "why_correct": "Realm means a kingdom or a field of interest or activity.",
+   "why_wrong": [
+    "Unrelated.",
+    "Unrelated.",
+    "Unrelated."
+   ]
+  }
+ },
+ {
+  "id": "p3_064",
+  "word": "dump",
+  "type": "fill_blank",
+  "difficulty": 1,
+  "question": "It is illegal to ____ rubbish in the river.",
+  "options": [
+   "dip",
+   "dive",
+   "drum",
+   "dump"
+  ],
+  "answerIndex": 3,
+  "explanation": {
+   "meaning_bn": "ময়লা ফেলা",
+   "example": "Factories were fined for trying to dump chemicals into the lake.",
+   "why_correct": "Dump means to get rid of waste carelessly.",
+   "why_wrong": [
+    "Dip means briefly immerse.",
+    "Dive means plunge.",
+    "Drum means beat rhythmically."
+   ]
+  }
+ },
+ {
+  "id": "p3_065",
+  "word": "ghastly",
+  "type": "synonym",
+  "difficulty": 2,
+  "question": "Choose the word closest in meaning to 'ghastly'.",
+  "options": [
+   "horrible",
+   "delightful",
+   "ghostly",
+   "hasty"
+  ],
+  "answerIndex": 0,
+  "explanation": {
+   "meaning_bn": "ভয়ংকর",
+   "example": "The road accident was a ghastly sight.",
+   "why_correct": "Ghastly means shockingly horrible.",
+   "why_wrong": [
+    "Delightful is the opposite.",
+    "Ghostly means like a ghost, a confusable word.",
+    "Hasty means done too fast."
+   ]
+  }
+ },
+ {
+  "id": "p3_066",
+  "word": "enchanting",
+  "type": "fill_blank",
+  "difficulty": 2,
+  "question": "The tourists were captivated by the ____ melody of the village flute.",
+  "options": [
+   "irritating",
+   "enchanting",
+   "overlooking",
+   "enchained"
+  ],
+  "answerIndex": 1,
+  "explanation": {
+   "meaning_bn": "মোহনীয়, আকর্ষণীয়",
+   "example": "She gave an enchanting performance that charmed the audience.",
+   "why_correct": "Enchanting means delightfully charming.",
+   "why_wrong": [
+    "Irritating is the opposite effect.",
+    "Not an adjective here.",
+    "Enchained means bound in chains."
+   ]
+  }
+ },
+ {
+  "id": "p3_067",
+  "word": "relief",
+  "type": "fill_blank",
+  "difficulty": 1,
+  "question": "It was a great ____ to hear that everyone had arrived safely.",
+  "options": [
+   "belief",
+   "grief",
+   "brief",
+   "relief"
+  ],
+  "answerIndex": 3,
+  "explanation": {
+   "meaning_bn": "স্বস্তি",
+   "example": "He felt immense relief when the exam finally ended.",
+   "why_correct": "Relief is the comfort felt when worry ends.",
+   "why_wrong": [
+    "Belief is conviction.",
+    "Grief is deep sorrow.",
+    "Brief is short."
+   ]
+  }
+ },
+ {
+  "id": "p3_068",
+  "word": "meek",
+  "type": "antonym",
+  "difficulty": 2,
+  "question": "Choose the word most nearly OPPOSITE in meaning to 'meek'.",
+  "options": [
+   "gentle",
+   "submissive",
+   "assertive",
+   "timid"
+  ],
+  "answerIndex": 2,
+  "explanation": {
+   "meaning_bn": "নম্র",
+   "example": "The meek student never dared to question the teacher.",
+   "why_correct": "Meek means quiet and submissive; assertive is the opposite.",
+   "why_wrong": [
+    "Gentle is similar to meek.",
+    "Submissive is a synonym.",
+    "Timid is a synonym."
+   ]
+  }
+ },
+ {
+  "id": "p3_069",
+  "word": "immense",
+  "type": "synonym",
+  "difficulty": 1,
+  "question": "Choose the word closest in meaning to 'immense'.",
+  "options": [
+   "slight",
+   "vast",
+   "narrow",
+   "private"
+  ],
+  "answerIndex": 1,
+  "explanation": {
+   "meaning_bn": "অপরিমেয়, বিশাল",
+   "example": "The explorers crossed an immense desert.",
+   "why_correct": "Immense means extremely large, i.e. vast.",
+   "why_wrong": [
+    "Slight is the opposite.",
+    "Narrow concerns width.",
+    "Private is unrelated."
+   ]
+  }
+ },
+ {
+  "id": "p3_070",
+  "word": "subtle",
+  "type": "fill_blank",
+  "difficulty": 2,
+  "question": "There was a ____ change in her tone that only close friends noticed.",
+  "options": [
+   "blatant",
+   "subtle",
+   "sudden",
+   "drastic"
+  ],
+  "answerIndex": 1,
+  "explanation": {
+   "meaning_bn": "সূক্ষ্ম",
+   "example": "The painting uses subtle shades of grey.",
+   "why_correct": "Subtle means delicate and not obvious.",
+   "why_wrong": [
+    "Blatant means obvious.",
+    "Sudden does not fit 'only close friends noticed'.",
+    "Drastic means extreme and obvious."
+   ]
+  }
+ },
+ {
+  "id": "p3_071",
+  "word": "monarchy",
+  "type": "meaning",
+  "difficulty": 1,
+  "question": "A 'monarchy' is a system of government headed by",
+  "options": [
+   "a military council",
+   "elected citizens only",
+   "a religious court",
+   "a king or queen"
+  ],
+  "answerIndex": 3,
+  "explanation": {
+   "meaning_bn": "রাজতন্ত্র",
+   "example": "Britain is a constitutional monarchy.",
+   "why_correct": "A monarchy is a state ruled by a hereditary king or queen.",
+   "why_wrong": [
+    "That is a junta.",
+    "That is a republic or democracy.",
+    "That is a theocracy."
+   ]
+  }
+ },
+ {
+  "id": "p3_072",
+  "word": "coherent",
+  "type": "fill_blank",
+  "difficulty": 2,
+  "question": "After the injury he could barely speak, but by evening his speech was ____ again.",
+  "options": [
+   "chaotic",
+   "cohesive",
+   "coherently",
+   "coherent"
+  ],
+  "answerIndex": 3,
+  "explanation": {
+   "meaning_bn": "সুসঙ্গত",
+   "example": "The essay presented a clear and coherent argument.",
+   "why_correct": "Coherent means logical, clear and consistent.",
+   "why_wrong": [
+    "Chaotic is the opposite.",
+    "Cohesive refers to sticking together.",
+    "Adverb does not fit.'was ... again'."
+   ]
+  }
+ },
+ {
+  "id": "p3_073",
+  "word": "unanimous",
+  "type": "fill_blank",
+  "difficulty": 2,
+  "question": "The vote was ____: all twelve jurors agreed on the verdict.",
+  "options": [
+   "unanimous",
+   "divided",
+   "narrow",
+   "contested"
+  ],
+  "answerIndex": 0,
+  "explanation": {
+   "meaning_bn": "সর্বসম্মত",
+   "example": "The board's decision was unanimous.",
+   "why_correct": "Unanimous means agreed by everyone.",
+   "why_wrong": [
+    "Divided contradicts all agreeing.",
+    "Narrow suggests a small majority.",
+    "Contested suggests disagreement."
+   ]
+  }
+ },
+ {
+  "id": "p3_074",
+  "word": "deem",
+  "type": "fill_blank",
+  "difficulty": 2,
+  "question": "The judge may ____ the evidence inadmissible if it was illegally obtained.",
+  "options": [
+   "doom",
+   "dream",
+   "deny",
+   "deem"
+  ],
+  "answerIndex": 3,
+  "explanation": {
+   "meaning_bn": "বিবেচনা করা",
+   "example": "The council deemed the old bridge unsafe and closed it.",
+   "why_correct": "Deem means to consider or judge something to be a certain way.",
+   "why_wrong": [
+    "Doom means condemn to fate.",
+    "Dream does not fit.",
+    "Deny does not take an object complement this way."
+   ]
+  }
+ },
+ {
+  "id": "p3_075",
+  "word": "thrive",
+  "type": "synonym",
+  "difficulty": 2,
+  "question": "Choose the word closest in meaning to 'thrive'.",
+  "options": [
+   "wither",
+   "survive",
+   "struggle",
+   "flourish"
+  ],
+  "answerIndex": 3,
+  "explanation": {
+   "meaning_bn": "উন্নতি লাভ করা",
+   "example": "Small businesses can thrive in friendly neighbourhoods.",
+   "why_correct": "Thrive means to grow or prosper strongly, i.e. flourish.",
+   "why_wrong": [
+    "Wither is the opposite.",
+    "Survive means just stay alive.",
+    "Struggle is the opposite."
+   ]
+  }
+ },
+ {
+  "id": "p3_076",
+  "word": "contemplating",
+  "type": "fill_blank",
+  "difficulty": 2,
+  "question": "She is ____ moving abroad but has not decided yet.",
+  "options": [
+   "completing",
+   "contemplating",
+   "contesting",
+   "containing"
+  ],
+  "answerIndex": 1,
+  "explanation": {
+   "meaning_bn": "গভীরভাবে ভাবা",
+   "example": "He sat by the window, contemplating his next move.",
+   "why_correct": "Contemplating means thinking seriously about something.",
+   "why_wrong": [
+    "Completing means finishing.",
+    "Contesting means disputing.",
+    "Containing means holding."
+   ]
+  }
+ },
+ {
+  "id": "p3_077",
+  "word": "wobble",
+  "type": "fill_blank",
+  "difficulty": 1,
+  "question": "The old table began to ____ whenever someone leaned on it.",
+  "options": [
+   "wander",
+   "wonder",
+   "whisper",
+   "wobble"
+  ],
+  "answerIndex": 3,
+  "explanation": {
+   "meaning_bn": "টলমল করা",
+   "example": "The toddler's tower of blocks started to wobble and then fell.",
+   "why_correct": "Wobble means to move unsteadily from side to side.",
+   "why_wrong": [
+    "Wander means walk aimlessly.",
+    "Wonder means be curious.",
+    "Whisper means speak softly."
+   ]
+  }
+ },
+ {
+  "id": "p3_078",
+  "word": "precarious",
+  "type": "meaning",
+  "difficulty": 3,
+  "question": "A 'precarious' situation is one that is",
+  "options": [
+   "perfectly safe",
+   "very pleasant",
+   "dangerously unstable or uncertain",
+   "extremely expensive"
+  ],
+  "answerIndex": 2,
+  "explanation": {
+   "meaning_bn": "অনিশ্চিত, ঝুঁকিপূর্ণ",
+   "example": "The climber was in a precarious position on the narrow ledge.",
+   "why_correct": "Precarious means likely to fall or fail; insecure.",
+   "why_wrong": [
+    "That is the opposite.",
+    "Not related.",
+    "Not related."
+   ]
+  }
+ },
+ {
+  "id": "p3_079",
+  "word": "prepping",
+  "type": "fill_blank",
+  "difficulty": 2,
+  "question": "The chefs are ____ vegetables for tonight's banquet.",
+  "options": [
+   "pretending",
+   "preventing",
+   "presuming",
+   "prepping"
+  ],
+  "answerIndex": 3,
+  "explanation": {
+   "meaning_bn": "প্রস্তুতি নেওয়া",
+   "example": "She spent the evening prepping for tomorrow's interview.",
+   "why_correct": "Prepping is informal for preparing.",
+   "why_wrong": [
+    "Pretending means faking.",
+    "Preventing means stopping.",
+    "Presuming means assuming."
+   ]
+  }
+ },
+ {
+  "id": "p3_080",
+  "word": "shovel",
+  "type": "fill_blank",
+  "difficulty": 1,
+  "question": "After the snowfall, we used a ____ to clear the driveway.",
+  "options": [
+   "shovel",
+   "scissors",
+   "hammer",
+   "ladder"
+  ],
+  "answerIndex": 0,
+  "explanation": {
+   "meaning_bn": "বেলচা",
+   "example": "He dug the hole with a garden shovel.",
+   "why_correct": "A shovel is a tool for digging or moving loose material.",
+   "why_wrong": [
+    "Scissors cut paper.",
+    "A hammer drives nails.",
+    "A ladder is for climbing."
+   ]
+  }
+ },
+ {
+  "id": "p3_081",
+  "word": "aversion",
+  "type": "meaning",
+  "difficulty": 3,
+  "question": "If you have an 'aversion' to spicy food, you",
+  "options": [
+   "are very fond of it",
+   "are allergic to all food",
+   "strongly dislike it",
+   "cook it frequently"
+  ],
+  "answerIndex": 2,
+  "explanation": {
+   "meaning_bn": "বিমুখতা, ঘৃণা",
+   "example": "She has a strong aversion to crowded places.",
+   "why_correct": "Aversion is a strong dislike or unwillingness.",
+   "why_wrong": [
+    "That is the opposite.",
+    "Too extreme and unrelated.",
+    "Not related."
+   ]
+  }
+ },
+ {
+  "id": "p3_082",
+  "word": "debris",
+  "type": "context",
+  "difficulty": 2,
+  "question": "After the storm, workers cleared the ____ from the road, including broken branches and shattered glass.",
+  "options": [
+   "rapport",
+   "debris",
+   "legacy",
+   "prestige"
+  ],
+  "answerIndex": 1,
+  "explanation": {
+   "meaning_bn": "ধ্বংসাবশেষ",
+   "example": "Rescuers searched through the debris of the collapsed building.",
+   "why_correct": "Debris means scattered pieces of something broken or destroyed.",
+   "why_wrong": [
+    "Rapport is a relationship.",
+    "Legacy is inheritance.",
+    "Prestige is high status."
+   ]
+  }
+ },
+ {
+  "id": "p3_083",
+  "word": "persuasive",
+  "type": "fill_blank",
+  "difficulty": 2,
+  "question": "Her ____ speech convinced the board to approve the new budget.",
+  "options": [
+   "pervasive",
+   "perverse",
+   "persuasive",
+   "passive"
+  ],
+  "answerIndex": 2,
+  "explanation": {
+   "meaning_bn": "প্ররোচনামূলক, যুক্তিগ্রাহ্য",
+   "example": "The lawyer made a persuasive case for his client.",
+   "why_correct": "Persuasive means able to convince someone.",
+   "why_wrong": [
+    "Pervasive means spreading everywhere.",
+    "Perverse means deliberately contrary.",
+    "Passive means inactive."
+   ]
+  }
+ },
+ {
+  "id": "p3_084",
+  "word": "congeal",
+  "type": "meaning",
+  "difficulty": 3,
+  "question": "When blood or fat 'congeals', it",
+  "options": [
+   "turns completely clear",
+   "evaporates into the air",
+   "becomes thick and semi-solid",
+   "becomes warmer"
+  ],
+  "answerIndex": 2,
+  "explanation": {
+   "meaning_bn": "জমাট বাঁধা",
+   "example": "The gravy began to congeal as it cooled on the plate.",
+   "why_correct": "Congeal means to change from liquid to a thick, solid-like state.",
+   "why_wrong": [
+    "Not what congealing means.",
+    "That is evaporation.",
+    "Congealing relates to cooling and thickening."
+   ]
+  }
+ },
+ {
+  "id": "p3_085",
+  "word": "crumble",
+  "type": "fill_blank",
+  "difficulty": 2,
+  "question": "The ancient wall began to ____ after centuries of wind and rain.",
+  "options": [
+   "tumble",
+   "crumble",
+   "grumble",
+   "humble"
+  ],
+  "answerIndex": 1,
+  "explanation": {
+   "meaning_bn": "ভেঙে পড়া",
+   "example": "The biscuit started to crumble in my hand.",
+   "why_correct": "Crumble means to break into small pieces or gradually fall apart.",
+   "why_wrong": [
+    "Tumble means fall suddenly.",
+    "Grumble means complain.",
+    "Humble is an adjective or verb meaning lower in pride."
+   ]
+  }
+ },
+ {
+  "id": "p3_086",
+  "word": "adaptation",
+  "type": "context",
+  "difficulty": 2,
+  "question": "In biology, 'adaptation' refers to",
+  "options": [
+   "a permanent loss of species",
+   "a change that helps a species survive in its environment",
+   "a movement from one country to another",
+   "a method of counting animals"
+  ],
+  "answerIndex": 1,
+  "explanation": {
+   "meaning_bn": "অভিযোজন",
+   "example": "The thick fur of the polar bear is an adaptation to the cold.",
+   "why_correct": "Adaptation is adjustment to new conditions.",
+   "why_wrong": [
+    "That is extinction.",
+    "That is migration.",
+    "That is a census."
+   ]
+  }
+ },
+ {
+  "id": "p3_087",
+  "word": "perpetual",
+  "type": "antonym",
+  "difficulty": 3,
+  "question": "Choose the word most nearly OPPOSITE in meaning to 'perpetual'.",
+  "options": [
+   "endless",
+   "permanent",
+   "constant",
+   "temporary"
+  ],
+  "answerIndex": 3,
+  "explanation": {
+   "meaning_bn": "চিরস্থায়ী",
+   "example": "The monks lived in perpetual silence.",
+   "why_correct": "Perpetual means never-ending; temporary means lasting a short time.",
+   "why_wrong": [
+    "Endless is a synonym.",
+    "Permanent is a synonym.",
+    "Constant is a synonym."
+   ]
+  }
+ },
+ {
+  "id": "p3_088",
+  "word": "indulgence",
+  "type": "meaning",
+  "difficulty": 3,
+  "question": "'Indulgence' is best described as",
+  "options": [
+   "strict self-discipline",
+   "the act of allowing yourself to enjoy something freely",
+   "a punishment for a crime",
+   "a mathematical error"
+  ],
+  "answerIndex": 1,
+  "explanation": {
+   "meaning_bn": "ভোগবিলাস, প্রশ্রয়",
+   "example": "A weekend at the spa was her only indulgence this year.",
+   "why_correct": "Indulgence means giving in to one's desires.",
+   "why_wrong": [
+    "That is the opposite.",
+    "Not related.",
+    "Not related."
+   ]
+  }
+ },
+ {
+  "id": "p3_089",
+  "word": "embraced",
+  "type": "context",
+  "difficulty": 3,
+  "question": "In 'The company embraced the new technology', 'embraced' means",
+  "options": [
+   "physically hugged it",
+   "accepted it with enthusiasm",
+   "rejected it politely",
+   "forgot to use it"
+  ],
+  "answerIndex": 1,
+  "explanation": {
+   "meaning_bn": "আলিঙ্গন করা, সাগ্রহে গ্রহণ করা",
+   "example": "The town embraced the idea of a weekly farmers' market.",
+   "why_correct": "Embrace can mean to accept something eagerly.",
+   "why_wrong": [
+    "That is the literal sense, not used here.",
+    "That is the opposite.",
+    "Not related."
+   ]
+  }
+ },
+ {
+  "id": "p3_090",
+  "word": "reluctance",
+  "type": "fill_blank",
+  "difficulty": 2,
+  "question": "He agreed to the plan, but only with great ____.",
+  "options": [
+   "eagerness",
+   "relevance",
+   "reliance",
+   "reluctance"
+  ],
+  "answerIndex": 3,
+  "explanation": {
+   "meaning_bn": "অনিচ্ছা",
+   "example": "She signed the form with some reluctance.",
+   "why_correct": "Reluctance means unwillingness.",
+   "why_wrong": [
+    "Eagerness contradicts 'only with great'.",
+    "Relevance does not fit.",
+    "Reliance does not fit."
+   ]
+  }
+ },
+ {
+  "id": "p3_091",
+  "word": "flub",
+  "type": "meaning",
+  "difficulty": 3,
+  "question": "If an actor 'flubs' his lines, he",
+  "options": [
+   "performs them brilliantly",
+   "forgets to attend the show",
+   "changes the script on purpose",
+   "makes a mistake in delivering them"
+  ],
+  "answerIndex": 3,
+  "explanation": {
+   "meaning_bn": "তালগোল পাকানো, ভুল করা",
+   "example": "The singer flubbed the last verse of the anthem.",
+   "why_correct": "Flub is informal for to botch or mess up.",
+   "why_wrong": [
+    "That is the opposite.",
+    "That is being absent.",
+    "That is rewriting."
+   ]
+  }
+ },
+ {
+  "id": "p3_092",
+  "word": "bag of emotions",
+  "type": "context",
+  "difficulty": 3,
+  "question": "If a graduate says she felt 'a bag of emotions' on her last day, she means",
+  "options": [
+   "she carried a bag to school",
+   "she felt nothing at all",
+   "she felt many mixed feelings at once",
+   "she was very angry"
+  ],
+  "answerIndex": 2,
+  "explanation": {
+   "meaning_bn": "একরাশ আবেগ",
+   "example": "He was a bag of emotions before his daughter's wedding.",
+   "why_correct": "The idiom means a confusing mix of strong feelings.",
+   "why_wrong": [
+    "Literal reading.",
+    "That is the opposite.",
+    "It is not just anger."
+   ]
+  }
+ },
+ {
+  "id": "p3_093",
+  "word": "over the moon",
+  "type": "synonym",
+  "difficulty": 2,
+  "question": "Which expression is closest in meaning to 'over the moon'?",
+  "options": [
+   "furious",
+   "ecstatic",
+   "exhausted",
+   "puzzled"
+  ],
+  "answerIndex": 1,
+  "explanation": {
+   "meaning_bn": "অত্যন্ত আনন্দিত",
+   "example": "They were over the moon when their team won the cup.",
+   "why_correct": "'Over the moon' means extremely happy.",
+   "why_wrong": [
+    "Furious means very angry.",
+    "Exhausted means very tired.",
+    "Puzzled means confused."
+   ]
+  }
+ },
+ {
+  "id": "p3_094",
+  "word": "sweating",
+  "type": "fill_blank",
+  "difficulty": 1,
+  "question": "After running up the hill in the afternoon heat, he was ____ heavily.",
+  "options": [
+   "sweating",
+   "shivering",
+   "freezing",
+   "yawning"
+  ],
+  "answerIndex": 0,
+  "explanation": {
+   "meaning_bn": "ঘামা",
+   "example": "The cyclists were sweating by the time they reached the top.",
+   "why_correct": "Sweating means producing moisture on the skin through heat or effort.",
+   "why_wrong": [
+    "Shivering is from cold.",
+    "Freezing means very cold.",
+    "Yawning is from tiredness."
+   ]
+  }
+ },
+ {
+  "id": "p3_095",
+  "word": "faint",
+  "type": "fill_blank",
+  "difficulty": 2,
+  "question": "The patient felt dizzy and feared she might ____ in the hot waiting room.",
+  "options": [
+   "feint",
+   "faint",
+   "fade",
+   "fault"
+  ],
+  "answerIndex": 1,
+  "explanation": {
+   "meaning_bn": "অজ্ঞান হওয়া বা দুর্বল বোধ করা",
+   "example": "He nearly fainted at the sight of blood.",
+   "why_correct": "Faint means to lose consciousness briefly.",
+   "why_wrong": [
+    "Feint is a deceptive movement.",
+    "Fade means lose brightness.",
+    "Fault is a mistake."
+   ]
+  }
+ },
+ {
+  "id": "p3_096",
+  "word": "unaffiliated",
+  "type": "meaning",
+  "difficulty": 3,
+  "question": "An 'unaffiliated' voter is one who",
+  "options": [
+   "is not officially connected to any political party",
+   "votes twice in one election",
+   "supports every party",
+   "is too young to vote"
+  ],
+  "answerIndex": 0,
+  "explanation": {
+   "meaning_bn": "অসংযুক্ত, দলনিরপেক্ষ",
+   "example": "The survey included many unaffiliated voters.",
+   "why_correct": "Unaffiliated means not connected with any group or organisation.",
+   "why_wrong": [
+    "Illegal, unrelated.",
+    "Not meant.",
+    "Not related."
+   ]
+  }
+ },
+ {
+  "id": "p3_097",
+  "word": "expound on",
+  "type": "fill_blank",
+  "difficulty": 3,
+  "question": "The professor was invited to ____ on his theory at the conference.",
+  "options": [
+   "expound",
+   "expose",
+   "expand",
+   "expel"
+  ],
+  "answerIndex": 0,
+  "explanation": {
+   "meaning_bn": "বিশদ ব্যাখ্যা করা",
+   "example": "He expounded on the causes of inflation for over an hour.",
+   "why_correct": "Expound on means to explain something in detail.",
+   "why_wrong": [
+    "Expose means reveal or uncover.",
+    "Expand takes 'upon' differently and means enlarge.",
+    "Expel means force out."
+   ]
+  }
+ },
+ {
+  "id": "p3_098",
+  "word": "chiming in",
+  "type": "context",
+  "difficulty": 2,
+  "question": "If a colleague 'chimes in' during a meeting, she",
+  "options": [
+   "joins the conversation with a comment",
+   "leaves the meeting early",
+   "rings a bell",
+   "falls asleep"
+  ],
+  "answerIndex": 0,
+  "explanation": {
+   "meaning_bn": "কথার মাঝে মতামত দেওয়া",
+   "example": "My brother chimed in with his own opinion.",
+   "why_correct": "Chime in means to interrupt or add a remark to a discussion.",
+   "why_wrong": [
+    "Not related.",
+    "Literal sense.",
+    "Not related."
+   ]
+  }
+ },
+ {
+  "id": "p3_099",
+  "word": "bizarre",
+  "type": "synonym",
+  "difficulty": 2,
+  "question": "Choose the word closest in meaning to 'bizarre'.",
+  "options": [
+   "ordinary",
+   "elegant",
+   "humble",
+   "strange"
+  ],
+  "answerIndex": 3,
+  "explanation": {
+   "meaning_bn": "উদ্ভট",
+   "example": "The film had a bizarre ending that confused everybody.",
+   "why_correct": "Bizarre means very strange or unusual.",
+   "why_wrong": [
+    "Ordinary is the opposite.",
+    "Elegant means graceful.",
+    "Humble means modest."
+   ]
+  }
+ },
+ {
+  "id": "p3_100",
+  "word": "devoured",
+  "type": "fill_blank",
+  "difficulty": 2,
+  "question": "The hungry hikers ____ the entire pizza in five minutes.",
+  "options": [
+   "devoured",
+   "deviated",
+   "devised",
+   "devolved"
+  ],
+  "answerIndex": 0,
+  "explanation": {
+   "meaning_bn": "গোগ্রাসে খাওয়া",
+   "example": "The lions devoured the carcass.",
+   "why_correct": "Devour means to eat quickly and hungrily.",
+   "why_wrong": [
+    "Deviated means strayed.",
+    "Devised means invented.",
+    "Devolved means passed down."
+   ]
+  }
+ },
+ {
+  "id": "p3_101",
+  "word": "perverse",
+  "type": "meaning",
+  "difficulty": 3,
+  "question": "A 'perverse' person is one who",
+  "options": [
+   "deliberately does the opposite of what is reasonable or expected",
+   "always agrees with everyone",
+   "speaks softly and slowly",
+   "enjoys travelling alone"
+  ],
+  "answerIndex": 0,
+  "explanation": {
+   "meaning_bn": "বিকৃত, একগুঁয়ে",
+   "example": "It seems perverse to reject such a generous offer.",
+   "why_correct": "Perverse means showing a deliberate wish to behave unreasonably.",
+   "why_wrong": [
+    "That is the opposite.",
+    "Not related.",
+    "Not related."
+   ]
+  }
+ },
+ {
+  "id": "p3_102",
+  "word": "inclined",
+  "type": "fill_blank",
+  "difficulty": 2,
+  "question": "After such a long day, I am ____ to skip the party and go straight to bed.",
+  "options": [
+   "incited",
+   "insisted",
+   "inclined",
+   "inhibited"
+  ],
+  "answerIndex": 2,
+  "explanation": {
+   "meaning_bn": "ঝোঁক",
+   "example": "She is inclined to trust people too quickly.",
+   "why_correct": "Inclined to means having a tendency or preference.",
+   "why_wrong": [
+    "Incited means provoked.",
+    "Insisted does not take 'to' this way.",
+    "Inhibited means held back."
+   ]
+  }
+ },
+ {
+  "id": "p3_103",
+  "word": "downtown",
+  "type": "meaning",
+  "difficulty": 1,
+  "question": "The word 'downtown' refers to",
+  "options": [
+   "the lowest part of a river",
+   "a quiet village",
+   "the central business area of a city",
+   "an underground tunnel"
+  ],
+  "answerIndex": 2,
+  "explanation": {
+   "meaning_bn": "শহরের কেন্দ্রস্থল",
+   "example": "We met for lunch at a cafe downtown.",
+   "why_correct": "Downtown (mainly American English) means the centre of a city.",
+   "why_wrong": [
+    "Not meant.",
+    "Not meant.",
+    "Not meant."
+   ]
+  },
+  "note": "The note gives 'center'; the standard meaning is the city's central/business area."
+ },
+ {
+  "id": "p3_104",
+  "word": "unbeknownst",
+  "type": "fill_blank",
+  "difficulty": 3,
+  "question": "____ to her parents, she had already applied to the university abroad.",
+  "options": [
+   "Unbeknownst",
+   "Unlikely",
+   "Unattached",
+   "Unwilling"
+  ],
+  "answerIndex": 0,
+  "explanation": {
+   "meaning_bn": "অজানা, অগোচরে",
+   "example": "Unbeknownst to the guests, the chef had burned the cake.",
+   "why_correct": "Unbeknownst to means without the knowledge of someone.",
+   "why_wrong": [
+    "Does not fit 'to her parents'.",
+    "Does not fit.",
+    "Does not fit."
+   ]
+  }
+ },
+ {
+  "id": "p3_105",
+  "word": "mortified",
+  "type": "meaning",
+  "difficulty": 3,
+  "question": "If you are 'mortified', you feel",
+  "options": [
+   "slightly sorry",
+   "physically exhausted",
+   "extremely embarrassed and ashamed",
+   "very excited"
+  ],
+  "answerIndex": 2,
+  "explanation": {
+   "meaning_bn": "চরম লজ্জিত",
+   "example": "He was mortified when he realised he had sent the email to the whole company.",
+   "why_correct": "Mortified means filled with deep embarrassment.",
+   "why_wrong": [
+    "Too mild.",
+    "Not about tiredness.",
+    "Not related."
+   ]
+  },
+  "note": "The note 'দুঃখিত' (sorry) is too weak; mortified means deeply embarrassed or humiliated."
+ },
+ {
+  "id": "p3_106",
+  "word": "pales",
+  "type": "context",
+  "difficulty": 3,
+  "question": "In 'The cost of repairs pales in comparison with the cost of a new car', 'pales' means",
+  "options": [
+   "seems much less important",
+   "becomes more expensive",
+   "suddenly appears",
+   "stays exactly the same"
+  ],
+  "answerIndex": 0,
+  "explanation": {
+   "meaning_bn": "ফ্যাকাশে হওয়া, তুলনায় তুচ্ছ হওয়া",
+   "example": "Her singing pales beside her sister's.",
+   "why_correct": "Pale in comparison means to seem weak or unimportant when compared.",
+   "why_wrong": [
+    "Opposite.",
+    "Not meant.",
+    "Not meant."
+   ]
+  }
+ },
+ {
+  "id": "p3_107",
+  "word": "smiling from ear to ear",
+  "type": "synonym",
+  "difficulty": 2,
+  "question": "'Smiling from ear to ear' is closest in meaning to",
+  "options": [
+   "whispering softly",
+   "grinning broadly",
+   "frowning slightly",
+   "laughing silently at someone"
+  ],
+  "answerIndex": 1,
+  "explanation": {
+   "meaning_bn": "কান পর্যন্ত বিস্তৃত হাসি",
+   "example": "The winner stood there smiling from ear to ear.",
+   "why_correct": "The idiom means smiling very widely out of happiness.",
+   "why_wrong": [
+    "Not related.",
+    "Opposite.",
+    "Not the meaning."
+   ]
+  }
+ },
+ {
+  "id": "p3_108",
+  "word": "colloquial",
+  "type": "meaning",
+  "difficulty": 2,
+  "question": "A 'colloquial' expression is one that",
+  "options": [
+   "is used only in legal documents",
+   "is very old and unused",
+   "is borrowed from Latin",
+   "is used in informal everyday speech"
+  ],
+  "answerIndex": 3,
+  "explanation": {
+   "meaning_bn": "চলিত, কথ্য",
+   "example": "'Gonna' is a colloquial form of 'going to'.",
+   "why_correct": "Colloquial means characteristic of ordinary informal conversation.",
+   "why_wrong": [
+    "That is legal language.",
+    "That is archaic.",
+    "Not meant."
+   ]
+  }
+ },
+ {
+  "id": "p3_109",
+  "word": "stunning",
+  "type": "synonym",
+  "difficulty": 1,
+  "question": "Choose the word closest in meaning to 'stunning' in 'a stunning view'.",
+  "options": [
+   "disappointing",
+   "ordinary",
+   "unclear",
+   "spectacular"
+  ],
+  "answerIndex": 3,
+  "explanation": {
+   "meaning_bn": "অত্যাশ্চর্য",
+   "example": "The bride looked stunning in her red dress.",
+   "why_correct": "Stunning means extremely impressive or beautiful.",
+   "why_wrong": [
+    "Opposite.",
+    "Opposite.",
+    "Not meant."
+   ]
+  }
+ },
+ {
+  "id": "p3_110",
+  "word": "brag",
+  "type": "fill_blank",
+  "difficulty": 1,
+  "question": "He loves to ____ about his new car to anyone who will listen.",
+  "options": [
+   "brag",
+   "bargain",
+   "brake",
+   "brush"
+  ],
+  "answerIndex": 0,
+  "explanation": {
+   "meaning_bn": "বড়াই করা",
+   "example": "Don't brag about your marks in front of your classmates.",
+   "why_correct": "Brag means to boast.",
+   "why_wrong": [
+    "Bargain means negotiate.",
+    "Brake means slow a vehicle.",
+    "Brush means clean or touch lightly."
+   ]
+  }
+ },
+ {
+  "id": "p3_111",
+  "word": "dumbfounded",
+  "type": "meaning",
+  "difficulty": 2,
+  "question": "If you are 'dumbfounded', you are",
+  "options": [
+   "extremely cheerful",
+   "very sleepy",
+   "poorly informed",
+   "so shocked that you cannot speak"
+  ],
+  "answerIndex": 3,
+  "explanation": {
+   "meaning_bn": "হতবাক",
+   "example": "She was dumbfounded by the news of her promotion.",
+   "why_correct": "Dumbfounded means speechless with astonishment.",
+   "why_wrong": [
+    "Not meant.",
+    "Not meant.",
+    "Not meant."
+   ]
+  }
+ },
+ {
+  "id": "p3_112",
+  "word": "dumb",
+  "type": "meaning",
+  "difficulty": 2,
+  "question": "In its original sense, as in 'dumbfounded', the word 'dumb' means",
+  "options": [
+   "unable to speak",
+   "extremely wealthy",
+   "quick to anger",
+   "able to speak many languages"
+  ],
+  "answerIndex": 0,
+  "explanation": {
+   "meaning_bn": "বোবা, নির্বাক",
+   "example": "The shock left him dumb for a few seconds.",
+   "why_correct": "The original meaning of 'dumb' is unable to speak, not 'silent' by choice.",
+   "why_wrong": [
+    "Not meant.",
+    "Not meant.",
+    "Opposite idea."
+   ]
+  },
+  "note": "Calling a person 'dumb' to mean stupid is considered offensive; prefer 'speechless' or 'mute' in careful English."
+ },
+ {
+  "id": "p3_113",
+  "word": "hostilities",
+  "type": "meaning",
+  "difficulty": 3,
+  "question": "In news reports, 'hostilities' usually refers to",
+  "options": [
+   "friendly agreements",
+   "trade fairs",
+   "religious festivals",
+   "acts of war or open fighting"
+  ],
+  "answerIndex": 3,
+  "explanation": {
+   "meaning_bn": "যুদ্ধবিগ্রহ, লড়াই",
+   "example": "The two sides agreed to suspend hostilities during the holiday.",
+   "why_correct": "Hostilities means open warfare or fighting.",
+   "why_wrong": [
+    "Opposite.",
+    "Not meant.",
+    "Not meant."
+   ]
+  }
+ },
+ {
+  "id": "p3_114",
+  "word": "reiterated",
+  "type": "synonym",
+  "difficulty": 3,
+  "question": "In 'The coach reiterated his warning', 'reiterated' is closest to",
+  "options": [
+   "withdrew",
+   "softened",
+   "repeated",
+   "announced for the first time"
+  ],
+  "answerIndex": 2,
+  "explanation": {
+   "meaning_bn": "পুনরায় বলা",
+   "example": "The minister reiterated that the policy would not change.",
+   "why_correct": "Reiterate means to say or do something again.",
+   "why_wrong": [
+    "Not meant.",
+    "Not meant.",
+    "Reiterate means say again, not first time."
+   ]
+  }
+ },
+ {
+  "id": "p3_115",
+  "word": "escalation",
+  "type": "meaning",
+  "difficulty": 3,
+  "question": "The 'escalation' of a conflict means that it",
+  "options": [
+   "comes to a peaceful end",
+   "stays exactly the same",
+   "becomes more intense or serious",
+   "is delayed until later"
+  ],
+  "answerIndex": 2,
+  "explanation": {
+   "meaning_bn": "বৃদ্ধি, তীব্রতা বৃদ্ধি",
+   "example": "The escalation of tension worried diplomats.",
+   "why_correct": "Escalation is a gradual increase in intensity.",
+   "why_wrong": [
+    "Opposite.",
+    "Not meant.",
+    "Not meant."
+   ]
+  },
+  "note": "The note 'উদ্দীপনা' (enthusiasm) is wrong; escalation means increase or intensification."
+ },
+ {
+  "id": "p3_116",
+  "word": "enigma",
+  "type": "synonym",
+  "difficulty": 2,
+  "question": "Choose the word closest in meaning to 'enigma'.",
+  "options": [
+   "mystery",
+   "certainty",
+   "solution",
+   "routine"
+  ],
+  "answerIndex": 0,
+  "explanation": {
+   "meaning_bn": "রহস্য",
+   "example": "Her sudden disappearance remains an enigma.",
+   "why_correct": "Enigma means a puzzling or mysterious person or thing.",
+   "why_wrong": [
+    "Opposite.",
+    "Opposite.",
+    "Not meant."
+   ]
+  }
+ },
+ {
+  "id": "p3_117",
+  "word": "obfuscate",
+  "type": "fill_blank",
+  "difficulty": 3,
+  "question": "The company tried to ____ its losses by burying them in complicated accounting terms.",
+  "options": [
+   "obfuscate",
+   "clarify",
+   "celebrate",
+   "publicise"
+  ],
+  "answerIndex": 0,
+  "explanation": {
+   "meaning_bn": "অস্পষ্ট করা",
+   "example": "Some contracts obfuscate the real costs in tiny print.",
+   "why_correct": "Obfuscate means to make something deliberately unclear.",
+   "why_wrong": [
+    "Clarify means make clear, the opposite.",
+    "Celebrate does not fit hiding losses.",
+    "Publicise means make widely known."
+   ]
+  }
+ },
+ {
+  "id": "p3_118",
+  "word": "nuance",
+  "type": "fill_blank",
+  "difficulty": 3,
+  "question": "The translation missed the subtle ____ of the original poem.",
+  "options": [
+   "nuisances",
+   "nuances",
+   "novices",
+   "nominees"
+  ],
+  "answerIndex": 1,
+  "explanation": {
+   "meaning_bn": "সূক্ষ্ম পার্থক্য",
+   "example": "She explained the nuances of the contract carefully.",
+   "why_correct": "Nuances are fine shades of meaning.",
+   "why_wrong": [
+    "Nuisances are annoyances, a similar-sounding word.",
+    "Novices are beginners.",
+    "Nominees are candidates."
+   ]
+  }
+ },
+ {
+  "id": "p3_119",
+  "word": "precarious",
+  "type": "synonym",
+  "difficulty": 3,
+  "question": "Choose the word closest in meaning to 'precarious'.",
+  "options": [
+   "secure",
+   "unstable",
+   "spacious",
+   "ordinary"
+  ],
+  "answerIndex": 1,
+  "explanation": {
+   "meaning_bn": "অনিশ্চিত",
+   "example": "The family's finances were precarious after he lost his job.",
+   "why_correct": "Precarious means insecure and liable to collapse.",
+   "why_wrong": [
+    "Opposite.",
+    "Not meant.",
+    "Not meant."
+   ]
+  }
+ },
+ {
+  "id": "p3_120",
+  "word": "prodigal",
+  "type": "fill_blank",
+  "difficulty": 3,
+  "question": "The ____ son wasted his inheritance on parties and returned home penniless.",
+  "options": [
+   "frugal",
+   "pious",
+   "prodigal",
+   "meek"
+  ],
+  "answerIndex": 2,
+  "explanation": {
+   "meaning_bn": "অপব্যয়ী",
+   "example": "The prodigal tycoon bought a new yacht every year.",
+   "why_correct": "Prodigal means recklessly wasteful with money.",
+   "why_wrong": [
+    "Opposite; a frugal son would save.",
+    "Means religious.",
+    "Means gentle."
+   ]
+  }
+ },
+ {
+  "id": "p3_121",
+  "word": "unanimous",
+  "type": "antonym",
+  "difficulty": 3,
+  "question": "Choose the word most nearly OPPOSITE in meaning to 'unanimous'.",
+  "options": [
+   "agreed",
+   "united",
+   "harmonious",
+   "divided"
+  ],
+  "answerIndex": 3,
+  "explanation": {
+   "meaning_bn": "সর্বসম্মত",
+   "example": "The panel's decision was unanimous.",
+   "why_correct": "Unanimous means fully agreed; divided is the opposite.",
+   "why_wrong": [
+    "Synonym.",
+    "Synonym.",
+    "Synonym."
+   ]
+  }
+ },
+ {
+  "id": "p3_122",
+  "word": "congeal",
+  "type": "fill_blank",
+  "difficulty": 3,
+  "question": "If you leave the cooking oil in the cold garage, it may ____ into a thick paste.",
+  "options": [
+   "evaporate",
+   "dissolve",
+   "congeal",
+   "ignite"
+  ],
+  "answerIndex": 2,
+  "explanation": {
+   "meaning_bn": "জমাট বাঁধা",
+   "example": "Blood begins to congeal soon after a wound opens.",
+   "why_correct": "Congeal means to become thick or solid.",
+   "why_wrong": [
+    "Evaporate means turn to vapour.",
+    "Dissolve means mix into liquid.",
+    "Ignite means catch fire."
+   ]
+  }
+ },
+ {
+  "id": "p3_123",
+  "word": "subtle",
+  "type": "antonym",
+  "difficulty": 2,
+  "question": "Choose the word most nearly OPPOSITE in meaning to 'subtle'.",
+  "options": [
+   "delicate",
+   "faint",
+   "slight",
+   "obvious"
+  ],
+  "answerIndex": 3,
+  "explanation": {
+   "meaning_bn": "সূক্ষ্ম",
+   "example": "The flavour was subtle, with a hint of lemon.",
+   "why_correct": "Subtle means not obvious; obvious is the opposite.",
+   "why_wrong": [
+    "Close to subtle.",
+    "Close to subtle.",
+    "Close to subtle."
+   ]
+  }
+ },
+ {
+  "id": "p3_124",
+  "word": "paradigm",
+  "type": "synonym",
+  "difficulty": 3,
+  "question": "Choose the word closest in meaning to 'paradigm' in 'a paradigm for modern teaching'.",
+  "options": [
+   "rumour",
+   "model",
+   "burden",
+   "exception"
+  ],
+  "answerIndex": 1,
+  "explanation": {
+   "meaning_bn": "আদর্শ নমুনা",
+   "example": "This school is a paradigm of good management.",
+   "why_correct": "Paradigm means a typical model or pattern.",
+   "why_wrong": [
+    "Not meant.",
+    "Not meant.",
+    "Opposite sense."
+   ]
+  }
+ },
+ {
+  "id": "p3_125",
+  "word": "unhinged",
+  "type": "fill_blank",
+  "difficulty": 3,
+  "question": "After weeks without sleep, he sounded completely ____ on the phone.",
+  "options": [
+   "composed",
+   "unhinged",
+   "serene",
+   "cautious"
+  ],
+  "answerIndex": 1,
+  "explanation": {
+   "meaning_bn": "মানসিকভাবে ভারসাম্যহীন",
+   "example": "The online rant seemed unhinged.",
+   "why_correct": "Unhinged means mentally unbalanced.",
+   "why_wrong": [
+    "Opposite.",
+    "Opposite.",
+    "Not meant."
+   ]
+  }
+ }
+]

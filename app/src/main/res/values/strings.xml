@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">WordLock</string>
+    <string name="a11y_description">WordLock detects when an app you chose opens and shows a short vocabulary question first. It does not read your screen, messages or any content.</string>
+</resources>
