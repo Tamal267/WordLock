@@ -11,7 +11,6 @@ data class Settings(
     val questionsPerUnlock: Int = 1,
     /** Minutes Facebook stays unlocked after answering (sliding while you keep using it). */
     val quietMinutes: Int = 5,
-    val graceUntil: Long = 0L,
     val haptics: Boolean = true,
     /** Package names of the apps that trigger the quiz. */
     val lockedApps: Set<String> = DEFAULT_LOCKED_APPS,
@@ -31,7 +30,6 @@ class AppSettings(context: Context) {
         lockEnabled = prefs.getBoolean("lockEnabled", false),
         questionsPerUnlock = prefs.getInt("questionsPerUnlock", 1).coerceIn(1, 5),
         quietMinutes = prefs.getInt("quietMinutes", 5),
-        graceUntil = prefs.getLong("graceUntil", 0L),
         haptics = prefs.getBoolean("haptics", true),
         lockedApps = prefs.getStringSet("lockedApps", null)?.toSet() ?: DEFAULT_LOCKED_APPS,
         setupSeen = prefs.getBoolean("setupSeen", false),
@@ -45,22 +43,33 @@ class AppSettings(context: Context) {
             putBoolean("lockEnabled", s.lockEnabled)
             putInt("questionsPerUnlock", s.questionsPerUnlock)
             putInt("quietMinutes", s.quietMinutes)
-            putLong("graceUntil", s.graceUntil)
             putBoolean("haptics", s.haptics)
             putStringSet("lockedApps", s.lockedApps)
             putBoolean("setupSeen", s.setupSeen)
         }
     }
 
-    /** Called when the user finishes the quiz. A 3 s shield stops an instant re-lock even for "always". */
-    fun startGrace(now: Long = System.currentTimeMillis()) =
-        update { it.copy(graceUntil = now + it.quietMinutes * 60_000L + 3_000L) }
+    /** Until when the locked apps stay unlocked. Hot value: kept in memory, persisted occasionally. */
+    @Volatile var graceUntil: Long = prefs.getLong("graceUntil", 0L)
+        private set
+    private var persistedAt = 0L
 
-    /** Called while Facebook is in use inside the grace window: keeps sliding it forward. */
+    private fun persistGrace(now: Long) {
+        persistedAt = now
+        prefs.edit { putLong("graceUntil", graceUntil) }
+    }
+
+    /** Called when the user finishes the quiz. A 3 s shield stops an instant re-lock even for "always". */
+    fun startGrace(now: Long = System.currentTimeMillis()) {
+        graceUntil = now + _state.value.quietMinutes * 60_000L + 3_000L
+        persistGrace(now)
+    }
+
+    /** The user is active in a locked app: restart the inactivity countdown. */
     fun touchGrace(now: Long = System.currentTimeMillis()) {
-        val s = _state.value
-        if (s.quietMinutes <= 0) return
-        val target = now + s.quietMinutes * 60_000L
-        if (target - s.graceUntil > 10_000L) update { it.copy(graceUntil = target) }
+        val q = _state.value.quietMinutes
+        if (q <= 0) return
+        graceUntil = now + q * 60_000L
+        if (now - persistedAt > 15_000L) persistGrace(now)
     }
 }

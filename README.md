@@ -18,11 +18,11 @@ Native Android app: Kotlin + Jetpack Compose. Tested on Android 14.
   Each has one correct answer, three plausible distractors, a Bangla meaning, an example sentence, and a reason
   every wrong option is wrong.
 - **Lock any app.** Pick the apps from a searchable list. An accessibility service detects when one opens
-  and puts the quiz on top. It only listens for window changes and never reads screen content.
+  and puts the quiz on top. It only sees event types (app opened, tap, scroll) and never reads screen content.
 - **Spaced repetition** (Leitner boxes): words you miss come back sooner, words you know come back later.
 - **Animated, polished UI**: staggered cards, shake and pop feedback, confetti, haptics, animated background.
 - **Guided setup** that detects each permission automatically and returns you to the app when done.
-- **Configurable**: questions per unlock (1-5) and how long an app stays unlocked (always, 1, 5, 15, 30 min).
+- **Configurable**: questions per unlock (1-5) and how long an app stays unlocked after a correct answer (always, 1, 5, 15, 30 min). The timer restarts while you keep using the app and the quiz returns after that much inactivity, including after the screen was off.
 - **Light**: ~1 MB release APK (R8 + resource shrinking), no network needed.
 
 ## Install
@@ -74,4 +74,4 @@ progress too, add another `ProgressRepository` implementation; no UI code change
 ## Privacy
 
 No analytics, no ads. Progress is stored locally on the device. The accessibility service reads only the
-package name of the window that came to the front.
+package name and event type (never text or content).

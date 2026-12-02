@@ -99,7 +99,7 @@ private fun AppRoot(container: AppContainer) {
     var practiceRun by rememberSaveable { mutableIntStateOf(0) }
     // The guide opens by itself the first time (if setup isn't finished); afterwards from the home card.
     var showApps by rememberSaveable { mutableStateOf(false) }
-    var showSetup by rememberSaveable { mutableStateOf(!settings.setupSeen && !perms.ready) }
+    var showSetup by rememberSaveable { mutableStateOf(!perms.ready && (!settings.setupSeen || settings.lockEnabled)) }
     LaunchedEffect(showSetup) {
         if (showSetup) container.settings.update { it.copy(setupSeen = true) }
     }

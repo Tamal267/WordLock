@@ -216,11 +216,12 @@ private fun LockCard(
                 Text("App lock", color = Palette.TextHigh, fontSize = 18.sp, fontWeight = FontWeight.Bold)
                 Text(
                     when {
+                        !perms.ready && settings.lockEnabled -> "NOT PROTECTING YOU - Android turned the accessibility service off"
                         !perms.ready -> "Setup needed before it can work"
                         settings.lockEnabled -> "Active - a question appears when a locked app opens"
                         else -> "Off"
                     },
-                    color = if (perms.ready) Palette.TextMid else Palette.Amber, fontSize = 13.sp, lineHeight = 18.sp,
+                    color = if (perms.ready) Palette.TextMid else if (settings.lockEnabled) Palette.Red else Palette.Amber, fontSize = 13.sp, lineHeight = 18.sp,
                 )
             }
             if (perms.ready) {
@@ -237,7 +238,7 @@ private fun LockCard(
         }
         if (!perms.ready) {
             Spacer(Modifier.height(14.dp))
-            PrimaryButton("Finish setup  →", onOpenSetup)
+            PrimaryButton(if (settings.lockEnabled) "Turn it back on  →" else "Finish setup  →", onOpenSetup)
         }
     }
 }
