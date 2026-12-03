@@ -5,6 +5,7 @@ import android.content.BroadcastReceiver
 import android.content.Context
 import android.content.Intent
 import android.content.IntentFilter
+import android.media.AudioManager
 import android.os.Handler
 import android.os.Looper
 import android.os.PowerManager
@@ -124,6 +125,11 @@ class AppLockService : AccessibilityService() {
         val pkg = currentPkg
         if (pkg == null || !s.lockEnabled || pkg !in s.lockedApps) return // nothing to watch: ticker stops
         if (!(getSystemService(Context.POWER_SERVICE) as PowerManager).isInteractive) return
+
+        // Watching a video / listening counts as being active even without taps or scrolls.
+        if ((getSystemService(Context.AUDIO_SERVICE) as AudioManager).isMusicActive) {
+            settings.touchGrace()
+        }
 
         if (s.quietMinutes > 0 && !LockActivity.isShowing && System.currentTimeMillis() >= settings.graceUntil) {
             launchLock(System.currentTimeMillis())
